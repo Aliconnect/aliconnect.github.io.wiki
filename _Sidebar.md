@@ -1,7 +1,7 @@
 Aliconnect
 
 ### Reference
-- [Aliconnect](https://aliconnect.github.io/aliconnect) [Wiki](https://github.com/aliconnect/api/wiki?type=wiki)
+- [Aliconnect](https://aliconnect.github.io/aliconnect) [Wiki](https://github.com/aliconnect/aliconnect/wiki?type=wiki)
 - [SourceForce](https://aliconnect.github.io/sourceforce) [Wiki](https://github.com/aliconnect/sourceforce/wiki?type=wiki)
 - [Alicon](https://aliconnect.github.io/alicon) [Wiki](https://github.com/aliconnect/alicon/wiki?type=wiki)
 - [API](https://aliconnect.github.io/api) [Wiki](https://github.com/aliconnect/api/wiki?type=wiki)
