@@ -1,12 +1,7 @@
 Aliconnect
 
 ### Reference
-<<<<<<< Updated upstream
-- [Aliconnect](//aliconnect.nl) [Wiki](../wiki) [Search](https://github.com/aliconnect/aliconnect/wiki?type=wiki)
-
-=======
-- [Aliconnect](//aliconnect.nl) [Wiki](//aliconnect.nl/?md=https://aliconnect.nl/wiki/Home) [Search](https://github.com/aliconnect/aliconnect/wiki?type=wiki)
->>>>>>> Stashed changes
+- [Aliconnect](//aliconnect.nl) [Wiki](//aliconnect.nl/?md=https://aliconnect.nl/wiki) [Search](https://github.com/aliconnect/aliconnect/wiki?type=wiki)
 - [SourceForce](//sourceforce.aliconnect.nl) [Github](https://aliconnect.github.io/sourceforce) [Wiki](https://github.com/aliconnect/sourceforce/wiki?type=wiki) [*](//sourceforce.aliconnect.nl/wiki)
 - [Alicon](//alicon.aliconnect.nl) [Github](https://aliconnect.github.io/alicon) [Wiki](https://github.com/aliconnect/alicon/wiki?type=wiki) [*](https://alicon.aliconnect.nl/wiki)
 - [API](//aliconnect.github.io/api) [Wiki](https://github.com/aliconnect/api/wiki?type=wiki) [*](https://aliconnect.nl/api/wiki)
