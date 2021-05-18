@@ -8,9 +8,9 @@
 
 ### Learn
 - [Tutorial](Tutorial)
-- [Learn Config](Learn-Config)
-- [Learn Config Schema](Learn-Config-Schema)
-- [Learn Config Schema Basics](Learn-Config-Schema-Basics)
-- [Learn Config Schema Contact](Learn-Config-Schema-Contact)
-- [Learn Config Import Excel](Learn-Config-Import-Excel)
-- [Learn Config Rules](Learn-Config-Rules)
+- [Config Get started](Learn-Config)
+- [Config Schema](Learn-Config-Schema)
+- [Config Schema Basics](Learn-Config-Schema-Basics)
+- [Config Schema Contact](Learn-Config-Schema-Contact)
+- [Config Import Excel](Learn-Config-Import-Excel)
+- [Config Rules](Learn-Config-Rules)
