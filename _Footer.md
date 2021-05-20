@@ -1,1 +1,1 @@
-[Aliconnect](//aliconnect.github.io/aliconnect) [Wiki](//github.com/aliconnect/api/wiki?type=wiki) | [SourceForce](//aliconnect.github.io/sourceforce) [Wiki](//github.com/aliconnect/sourceforce/wiki?type=wiki) | [Alicon](//aliconnect.github.io/alicon) [Wiki](//github.com/aliconnect/sourceforce/wiki?type=wiki) | [API](//aliconnect.github.io/api) [Wiki](//github.com/aliconnect/api/wiki?type=wiki)
+Contact: [+31620068073](tel:+31620068073) | Mail: [max.van.kampen@alicon.nl](mailto:max.van.kampen@alicon.nl) | [LinkedIn](https://www.linkedin.com/in/maxvankampen/)
