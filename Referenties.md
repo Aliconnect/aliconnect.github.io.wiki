@@ -5,10 +5,10 @@
 
 # Integratoren
 
-- [Alicon](//alicon.aliconnect.nl) | [Wiki](//alicon.aliconnect.nl/wiki) | [Website](https://alicon.aliconnect.nl) | [GitHub](https://github.com/Alicon-NL/Alicon.github.io)
-- [SourceForce](//sourceforce-nl.aliconnect.nl) | [Wiki](//github.com/sourceforce-nl/sourceforce-nl.aliconnect.nl/wiki?type=wiki) | [GitHub](https://github.com/sourceforce-nl)
-- [Dynniq QNode](//dynniq-qnode.aliconnect.nl) | [Wiki](//github.com/dynniq-qnode/dynniq-qnode.aliconnect.nl/wiki?type=wiki) | [GitHub](https://github.com/dynniq-qnode)
-- [Hoogewerf](//hoogewerf.aliconnect.nl) | [Wiki](//github.com/hoogewerf/hoogewerf.aliconnect.nl/wiki?type=wiki) | [GitHub](https://github.com/hoogewerf)
+- [Alicon](https://alicon.aliconnect.nl) | [Wiki](//alicon.aliconnect.nl/wiki) | [GitHub](https://github.com/Alicon-NL/Alicon.github.io)
+- [SourceForce](https://sourceforce-nl.github.io) | [Wiki](//github.com/sourceforce-nl/sourceforce-nl.github.io/wiki?type=wiki) | [GitHub](https://github.com/sourceforce-nl)
+- [Dynniq](https://dynniq-nl.github.io) | [Wiki](//github.com/dynniq-nl/dynniq-nl.github.io/wiki?type=wiki) | [GitHub](https://github.com/dynniq-qnode)
+- [Hoogewerf](https://hoogewerf.github.io) | [Wiki](//github.com/hoogewerf/hoogewerf.github.io/wiki?type=wiki) | [GitHub](https://github.com/hoogewerf)
 
 # Referenties
 
