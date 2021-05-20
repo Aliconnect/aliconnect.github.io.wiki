@@ -14,6 +14,9 @@
 
 - [Schiphol](https://schiphol-nl.github.io) | [Wiki](//github.com/schiphol-nl/schiphol-nl.github.io/wiki) | [GitHub](https://github.com/schiphol-nl)
     - [QNode](//schiphol-nl.github.io/qnode) | [Wiki](//github.com/schiphol-nl/qnode/wiki) | [GitHub](https://github.com/schiphol-nl/qnode)
+        - [Setup](//schiphol-nl.github.io/qnode/setup)
+        - [Setup](//schiphol.aliconnect.nl/qnode/setup)
+
     - [Station J2](//schiphol-nl.github.io/j2) | [GUI](https://schiphol-nl.github.io/j2/webroot) | [GitHub](https://github.com/schiphol-nl/j2)
     - [Station P](//schiphol-nl.github.io/p) | [GUI](https://schiphol-nl.github.io/p/webroot) | [GitHub](https://github.com/schiphol-nl/p)
     - [Station T](//schiphol-nl.github.io/t) | [GUI](https://schiphol-nl.github.io/t/webroot) | [GitHub](https://github.com/schiphol-nl/t)
