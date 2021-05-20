@@ -21,7 +21,7 @@
     - [TMS](https://rws-tms.github.io/tms) | [Wiki](//rws-tms.github.io/tms/wiki?type=wiki) | [GitHub](https://github.com/rws-tms/tms)
     - [EHT](https://rws-tms.github.io/eht) | [GUI](https://rws-tms.github.io/eht/webroot) | [GitHub](https://github.com/rws-tms/eht)
 - [Tata](https://tata-nl.github.io) | [Wiki](//github.com/tata-nl/tata-nl.github.io/wiki?type=wiki) | [GitHub](https://github.com/tata-nl/tata-nl.github.io)
-- [CRM Connect](https://crmconnect.github.io) | [Wiki](//github.com/crmconnect/crmconnect.github.io/wiki?type=wiki) | [GitHub](https://github.com/crmconnect)
+- [CRM Connect](https://crmconnect.github.io) | [Wiki](//github.com/crmconnect/crmconnect.github.io/wiki?type=wiki) | [GitHub](https://github.com/CrmConnect/crmconnect.github.io)
 - [Proving](https://proving-nl.github.io) | [Wiki](//github.com/proving-nl/proving-nl.github.io/wiki?type=wiki) | [GitHub](https://github.com/proving-nl)
 - [Airo](https://airo-nl.github.io) | [Wiki](//github.com/airo-nl/airo-nl.github.io/wiki?type=wiki) | [GitHub](https://github.com/airo-nl)
 - [Gevoel in balans](https://gevoelinbalans.aliconnect.nl) | [GitHub](https://github.com/gevoelinbalans)
