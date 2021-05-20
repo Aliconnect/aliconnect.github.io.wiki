@@ -1,6 +1,6 @@
 Aliconnect
 
-- [Home](/) | [Wiki](/wiki) | [Alicon](//alicon.aliconnect.nl) | [SourceForce](//sourceforce-nl.aliconnect.nl)
+- [Home](/) | [Wiki](/wiki) | [Alicon](//alicon.aliconnect.nl)
 - Explore
     - [Terms of use](Explore-Terms-of-use)
     - [Privacy policy](Explore-Privacy-policy)
@@ -29,3 +29,5 @@ Aliconnect
             - [ControlIO](Learn-Config-Schema-ControlIO)
         - [Import Excel](Learn-Config-Import-Excel)
         - [Config Rules](Learn-Config-Rules)
+- Develop
+    - [Work with the API](//aliconnect.nl/api/wiki)
