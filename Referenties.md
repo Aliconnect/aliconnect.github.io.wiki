@@ -1,6 +1,6 @@
 # Producten
 
-- [Aliconnect](//aliconnect.nl) | [Wiki](//aliconnect.nl/wiki)
+- [Aliconnect](//aliconnect.nl) | [Wiki](//aliconnect.nl/wiki) | [GitHub](https://github.com/Aliconnect/aliconnect.github.io)
 - [Work with the API](//aliconnect.nl/api) | [Wiki](//aliconnect.nl/api/wiki) | [GitHub](https://github.com/aliconnect/api)
 
 # Integratoren
