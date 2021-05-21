@@ -1,6 +1,6 @@
 Aliconnect
 
-- [Home](/) | [Wiki](/wiki) | [Alicon](//alicon.aliconnect.nl)
+- [Home](//aliconnect.nl) | [Wiki](//aliconnect.nl/wiki) | [Alicon](//alicon.aliconnect.nl)
 - Explore
     - [Terms of use](Explore-Terms-of-use)
     - [Privacy policy](Explore-Privacy-policy)
