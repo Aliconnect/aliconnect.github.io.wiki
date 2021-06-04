@@ -1,4 +1,12 @@
 # Schema Control
+<!-- DOCGEN START -->
+Volgend artikel [Learn Config Schema ControlIO](Learn-Config-Schema-ControlIO)  
+Voorgaand artikel [Learn Config Schema ControlModule](Learn-Config-Schema-ControlModule)  
+Hoofd artikel [Learn-Config-Schema-Engineering](Learn-Config-Schema-Engineering)  
+<!-- DOCGEN END -->
+Schema Control
+
+# Config
 
 ```yaml
 components:

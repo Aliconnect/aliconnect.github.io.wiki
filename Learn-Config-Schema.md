@@ -1,106 +1,28 @@
-Basis voor een HTML file `index.html`
+# Learn Config Schema
+<!-- DOCGEN START -->
+Voorgaand artikel [Learn Config](Learn-Config)  
+Hoofd artikel [Learn](Learn)  
+<!-- DOCGEN END -->
 
-```html
-<!DOCTYPE html>
-<html>
-<head>
-  <meta charset="utf-8">
-  <link  href="../../../api/css/web_debug.css" rel="stylesheet" />
-  <script src="../../../api/js/aim_debug.js" type="text/javascript"></script>
-</head>
-<body>
-  <script>
-  (function () {
-    /** js start **/
-    const properties = {};
-    /** js end **/
-    $(document.body).append(
-      $('section').class('apv').append(
-        $('h1').text('View page'),
-        $('div').class('apv').append(
-          $('div').properties(properties),
-        ),
-        $('h1').text('Edit form'),
-        $('div').class('apv').append(
-          $('form').properties(properties),
-        ),
-      )
-    );
-  })();
-  </script>
-</body>
-</html>
-```
+<!-- CHAPTER START -->
+## [Learn Config Schema Basics](Learn-Config-Schema-Basics)
 
-# Radio
-```js
-/** js start **/
-const properties = {
-  MyNumber: {
-    legend: 'Name',
-    type: 'number',
-    format: 'radio',
-    defaultValue: 2,
-    enum: [1,2,3],
-  },
-  MyEnumColor: {
-    legend: 'Name2',
-    type: 'number',
-    format: 'radio',
-    defaultValue: 2,
-    enum: [1,2,3],
-    options: {
-      1: { title: 'Red', color: 'red' },
-      2: { title: 'Green', color: 'green' },
-      3: { title: 'Blue', color: 'blue' },
-    }
-  },
-  MyOptionsColor: {
-    type: 'number',
-    format: 'radio',
-    defaultValue: 2,
-    enum: {
-      1: { title: 'Red', color: 'red' },
-      2: { title: 'Green', color: 'green' },
-      3: { title: 'Blue', color: 'blue' },
-    }
-  },
-  MyColor: {
-    type: 'string',
-    format: 'radio',
-    defaultValue: 'red',
-    enum: {
-      red: { title: 'Red', color: 'red' },
-      green: { title: 'Green', color: 'green' },
-      blue: { title: 'Blue', color: 'blue' },
-    }
-  },
-}
-/** js end **/
-```
+Learn Config Schema Basics [Lees verder...](Learn-Config-Schema-Basics)
 
-# Text
-```js
-const properties = {
-  Prename: {
-    legend: 'Name',
-    required: true,
-  },
-  Middlename: {
-  },
-  Surname: {
-    required: true,
-    defaultValue: 'My own surname'
-  },
-  Prename2: {
-    legend: 'Name2',
-    required: true,
-  },
-  Middlename2: {
-  },
-  Surname2: {
-    required: true,
-    defaultValue: 'My own surname'
-  },
-}
-```
+## [Schema Item](Learn-Config-Schema-Item)
+
+Toelichting [Lees verder...](Learn-Config-Schema-Item)
+
+## [Schema Folder](Learn-Config-Schema-Folder)
+
+Toelichting [Lees verder...](Learn-Config-Schema-Folder)
+
+## [Learn-Config-Schema-CRM](Learn-Config-Schema-CRM)
+
+Array [Lees verder...](Learn-Config-Schema-CRM)
+
+## [Learn-Config-Schema-Enterprise](Learn-Config-Schema-Engineering)
+
+Array [Lees verder...](Learn-Config-Schema-Engineering)
+
+<!-- CHAPTER END -->

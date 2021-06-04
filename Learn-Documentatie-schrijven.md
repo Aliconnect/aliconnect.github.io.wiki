@@ -1,5 +1,8 @@
 # Hoe schrijf je documentatie
-
+<!-- DOCGEN START -->
+Voorgaand artikel [Learn Wiki Write document](Learn-Wiki-Write-document)  
+Hoofd artikel [Develop-Learn](Develop-Learn)  
+<!-- DOCGEN END -->
 # Regels
 
 - We schrijven documentatie in een text formaat zodat deze gelezen kan worden platform onafhankelijk

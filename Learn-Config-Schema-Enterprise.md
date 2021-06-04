@@ -1,4 +1,12 @@
 # Schema Enterprise
+<!-- DOCGEN START -->
+Volgend artikel [Learn Config Schema EquipmentModule](Learn-Config-Schema-EquipmentModule)  
+Voorgaand artikel [Learn Config Schema Device](Learn-Config-Schema-Device)  
+Hoofd artikel [Learn-Config-Schema](Learn-Config-Schema)  
+<!-- DOCGEN END -->
+Toelichting
+
+# Configuration
 
 ```yaml
 components:

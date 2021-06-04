@@ -1,4 +1,11 @@
 # Schema Webpage
+<!-- DOCGEN START -->
+Voorgaand artikel [Learn Config Schema Unit](Learn-Config-Schema-Unit)  
+Hoofd artikel [Learn-Config-Schema](Learn-Config-Schema)  
+<!-- DOCGEN END -->
+Toelichting
+
+# Configuration
 
 ```yaml
 components:

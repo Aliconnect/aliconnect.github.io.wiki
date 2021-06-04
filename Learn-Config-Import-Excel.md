@@ -1,5 +1,8 @@
 # Create Excel web API import
-
+<!-- DOCGEN START -->
+Volgend artikel [Learn Config Rules](Learn-Config-Rules)  
+Hoofd artikel [Develop-Learn](Develop-Learn)  
+<!-- DOCGEN END -->
 # Voor ontwikkelaars
 
 ## Create API call URL

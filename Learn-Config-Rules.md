@@ -1,11 +1,15 @@
 # YAML Rule Configuration
+<!-- DOCGEN START -->
+Volgend artikel [Learn Coding Naming conventions](Learn-Coding-Naming-conventions)  
+Voorgaand artikel [Learn Config Import Excel](Learn-Config-Import-Excel)  
+Hoofd artikel [Develop-Learn](Develop-Learn)  
+<!-- DOCGEN END -->
 
+YAML Rule Configuration
 
 ```yaml
 
 ```
-
-
 
 # State model
 
@@ -34,8 +38,6 @@ if (oldstate!=state) {
 
 ```
 
-
-
 ```yaml
 Verkeerslichten:
   states:
@@ -61,10 +63,6 @@ Verkeerslichten:
       OR state = j32_aan AND Verkeerslichten.J32[].stand = aan
       AND Verkeerslichten.timerPassed
 
-
-
-
-
       init:
         Verkeerslichten.Verkeerslicht[].stand = geel_knipperen
       j32_aan:
@@ -86,8 +84,6 @@ Verkeerslichten:
         # tijd pas starten als de gewenste stand is bereikt????
 
 
-
-
     zet_op_geel_knipperen:
       entry:
         - Verkeerslichten.Verkeerslicht[].SetStand(geel_knipperen)
@@ -99,8 +95,6 @@ Verkeerslichten:
         WAIT
         WAIT Verkeerslichten.tijd_geel_knipperen;
         this.timerSet(this.tijd_geel_knipperen); // tijd pas starten als de gewenste stand is bereikt????
-
-
 
 
       exit:

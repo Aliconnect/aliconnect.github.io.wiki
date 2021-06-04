@@ -1,5 +1,9 @@
 # Configuration Get Started
-
+<!-- DOCGEN START -->
+Volgend artikel [Learn-Config-Schema](Learn-Config-Schema)  
+Voorgaand artikel [Learn YAML Basics](Learn-YAML-Basics)  
+Hoofd artikel [Learn](Learn)  
+<!-- DOCGEN END -->
 # Client Information
 
 ```yaml

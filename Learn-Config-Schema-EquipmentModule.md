@@ -1,4 +1,12 @@
 # Schema EquipmentModule
+<!-- DOCGEN START -->
+Volgend artikel [Learn Config Schema ControlModule](Learn-Config-Schema-ControlModule)  
+Voorgaand artikel [Learn Config Schema Unit](Learn-Config-Schema-Unit)  
+Hoofd artikel [Learn-Config-Schema-Engineering](Learn-Config-Schema-Engineering)  
+<!-- DOCGEN END -->
+Toelichting
+
+# Configuration
 
 ```yaml
 components:

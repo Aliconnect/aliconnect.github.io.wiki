@@ -1,4 +1,9 @@
 # Schema Attribute
+<!-- DOCGEN START -->
+Voorgaand artikel [Learn Config Schema Device](Learn-Config-Schema-Device)  
+Hoofd artikel [Learn-Config-Schema-Engineering](Learn-Config-Schema-Engineering)  
+<!-- DOCGEN END -->
+Schema Attribute
 
 ```yaml
 components:

@@ -1,4 +1,12 @@
 # Schema Item
+<!-- DOCGEN START -->
+Volgend artikel [Learn Config Schema Folder](Learn-Config-Schema-Folder)  
+Voorgaand artikel [Learn Config Schema Basics](Learn-Config-Schema-Basics)  
+Hoofd artikel [Learn-Config-Schema](Learn-Config-Schema)  
+<!-- DOCGEN END -->
+Toelichting
+
+# Configuration
 
 ```yaml
 components:

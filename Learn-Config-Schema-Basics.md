@@ -1,3 +1,10 @@
+# Learn Config Schema Basics
+<!-- DOCGEN START -->
+Volgend artikel [Learn Config Schema Item](Learn-Config-Schema-Item)  
+Hoofd artikel [Learn-Config-Schema](Learn-Config-Schema)  
+<!-- DOCGEN END -->
+Learn Config Schema Basics
+
 ```html
 <!DOCTYPE html>
 <html>

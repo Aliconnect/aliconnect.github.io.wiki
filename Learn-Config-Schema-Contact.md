@@ -1,4 +1,10 @@
-Derived from Item
+# Schema Contact
+<!-- DOCGEN START -->
+Hoofd artikel [Learn-Config-Schema-CRM](Learn-Config-Schema-CRM)  
+<!-- DOCGEN END -->
+Schema Contact
+
+# Derived from Item
 
 ```yaml
 components:
