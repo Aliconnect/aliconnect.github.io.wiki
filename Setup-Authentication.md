@@ -1,7 +1,10 @@
 # Setting up authentication
+
 <!-- DOCGEN START -->
-Volgend artikel [Setup Development Workstation](Setup-Development-Workstation)  
-Hoofd artikel [Setup](Setup)  
+<nav class='doctop'>
+<a class='up' href='Setup' title='Setup'></a>
+<a class='next' href='Setup-Development-Workstation' title='Setup-Development-Workstation'></a>
+</nav>
 <!-- DOCGEN END -->
 
 default

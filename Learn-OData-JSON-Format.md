@@ -1,10 +1,12 @@
 # OData JSON Format
+
 <!-- DOCGEN START -->
-Volgend artikel [Learn OData Object ID Definition](Learn-OData-Object-ID-Definition)  
-Voorgaand artikel [Learn OData Basics](Learn-OData-Basics)  
-Hoofd artikel [Learn-OData](Learn-OData)  
+<nav class='doctop'>
+<a class='up' href='Learn-OData' title='Learn OData'></a>
+<a class='prev' href='Learn-OData-Basics' title='Learn OData Basics'></a>
+<a class='next' href='Learn-OData-Object-ID-Definition' title='Learn OData Object ID Definition'></a>
+</nav>
 <!-- DOCGEN END -->
-An OData JSON payload may represent:
 
 - a single primitive value
 - a collection of primitive values

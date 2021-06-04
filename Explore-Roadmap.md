@@ -1,10 +1,12 @@
 # Roadmap
+
 <!-- DOCGEN START -->
-Volgend artikel [Explore Changelog](Explore-Changelog)  
-Voorgaand artikel [Explore Copyright policy](Explore-Copyright-policy)  
-Hoofd artikel [Explore](Explore)  
+<nav class='doctop'>
+<a class='up' href='Explore' title='Explore'></a>
+<a class='prev' href='Explore-Copyright-policy' title='Explore-Copyright-policy'></a>
+<a class='next' href='Explore-Changelog' title='Explore-Changelog'></a>
+</nav>
 <!-- DOCGEN END -->
-Roadmap
 
 
 ## Security

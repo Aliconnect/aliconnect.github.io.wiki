@@ -1,6 +1,10 @@
 # Product overzicht
+
 <!-- DOCGEN START -->
-Volgend artikel [Explore-Authenticatie](Explore-Authenticatie)  
-Hoofd artikel [Explore-Overview](Explore-Overview)  
+<nav class='doctop'>
+<a class='up' href='Explore-Overview' title='Explore-Overview'></a>
+<a class='next' href='Explore-Authenticatie' title='Explore-Authenticatie'></a>
+</nav>
 <!-- DOCGEN END -->
+
 Voor iedere type klant een afgestemd product

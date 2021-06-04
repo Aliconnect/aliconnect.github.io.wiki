@@ -1,16 +1,12 @@
 # login
+
 <!-- DOCGEN START -->
-Volgend artikel [Develop Javascript Aliconnect Login](Develop-Javascript-Aliconnect-Login)  
-Voorgaand artikel [Develop Get started](Develop-Get-started)  
-Hoofd artikel [Develop](Develop)  
+<nav class='doctop'>
+<a class='up' href='Develop' title='Develop'></a>
+<a class='prev' href='Develop-Get-started' title='Develop Get started'></a>
+<a class='next' href='Develop-Javascript-Aliconnect-Login' title='Develop-Javascript-Aliconnect-Login'></a>
+</nav>
 <!-- DOCGEN END -->
-```html
-<!DOCTYPE html>
-<html>
-<head>
-  <title>App</title>
-  <script type="text/javascript" src="https://aliconnect.nl/v1/api/js/aim_debug.js"></script>
-  <script>
 
   </script>
 </head>

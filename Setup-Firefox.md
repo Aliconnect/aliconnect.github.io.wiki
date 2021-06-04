@@ -1,10 +1,12 @@
 # Setup Firefox
+
 <!-- DOCGEN START -->
-Volgend artikel [Setup Office PC](Setup-Office-PC)  
-Voorgaand artikel [Setup Development Workstation](Setup-Development-Workstation)  
-Hoofd artikel [Setup](Setup)  
+<nav class='doctop'>
+<a class='up' href='Setup' title='Setup'></a>
+<a class='prev' href='Setup-Development-Workstation' title='Setup-Development-Workstation'></a>
+<a class='next' href='Setup-Office-PC' title='Setup-Office-PC'></a>
+</nav>
 <!-- DOCGEN END -->
-## Supports multiple subdomains on localhost
 
 1. Visit `about:config` on your browser then search for `network.dns.native-is-localhost`
 1. The default value is `false`. Toggle to `true` and you'll be good to go

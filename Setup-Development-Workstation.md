@@ -1,10 +1,12 @@
 # Setup-Development-Workstation
+
 <!-- DOCGEN START -->
-Volgend artikel [Setup Firefox](Setup-Firefox)  
-Voorgaand artikel [Setup Authentication](Setup-Authentication)  
-Hoofd artikel [Setup](Setup)  
+<nav class='doctop'>
+<a class='up' href='Setup' title='Setup'></a>
+<a class='prev' href='Setup-Authentication' title='Setup-Authentication'></a>
+<a class='next' href='Setup-Firefox' title='Setup-Firefox'></a>
+</nav>
 <!-- DOCGEN END -->
-# Global gitignore
 
 ```
 git config --global core.excludesfile %USERPROFILE%\.gitignore

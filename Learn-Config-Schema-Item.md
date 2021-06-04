@@ -1,9 +1,13 @@
 # Schema Item
+
 <!-- DOCGEN START -->
-Volgend artikel [Learn Config Schema Folder](Learn-Config-Schema-Folder)  
-Voorgaand artikel [Learn Config Schema Basics](Learn-Config-Schema-Basics)  
-Hoofd artikel [Learn-Config-Schema](Learn-Config-Schema)  
+<nav class='doctop'>
+<a class='up' href='Learn-Config-Schema' title='Learn Config Schema'></a>
+<a class='prev' href='Learn-Config-Schema-Basics' title='Learn Config Schema Basics'></a>
+<a class='next' href='Learn-Config-Schema-Folder' title='Learn Config Schema Folder'></a>
+</nav>
 <!-- DOCGEN END -->
+
 Toelichting
 
 # Configuration

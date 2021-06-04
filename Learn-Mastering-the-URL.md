@@ -1,15 +1,12 @@
 # Basic request
+
 <!-- DOCGEN START -->
-Volgend artikel [Learn-OData](Learn-OData)  
-Voorgaand artikel [Learn JSON Web Token JWT](Learn-JSON-Web-Token-JWT)  
-Hoofd artikel [Develop-Learn](Develop-Learn)  
+<nav class='doctop'>
+<a class='up' href='Develop-Learn' title='Develop Learn'></a>
+<a class='prev' href='Learn-JSON-Web-Token-JWT' title='Learn-JSON-Web-Token-JWT'></a>
+<a class='next' href='Learn-OData' title='Learn OData'></a>
+</nav>
 <!-- DOCGEN END -->
-Example 2: OData URL broken down into its component parts:
-```
-method protocol://hostname:port/basePath/Product(1)/children?$top=2&$orderby=Name
-\____/ \_______________________________/\__________________/ \__________________/
-                service root URL            resource path        query options
-```
 
 url object
 - method:

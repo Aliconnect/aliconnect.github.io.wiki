@@ -1,18 +1,12 @@
 # Learn-Coding-Naming-conventions
+
 <!-- DOCGEN START -->
-Volgend artikel [Learn HTTP Error Codes](Learn-HTTP-Error-Codes)  
-Voorgaand artikel [Learn Config Rules](Learn-Config-Rules)  
-Hoofd artikel [Develop-Learn](Develop-Learn)  
+<nav class='doctop'>
+<a class='up' href='Develop-Learn' title='Develop Learn'></a>
+<a class='prev' href='Learn-Config-Rules' title='Learn-Config-Rules'></a>
+<a class='next' href='Learn-HTTP-Error-Codes' title='Learn-HTTP-Error-Codes'></a>
+</nav>
 <!-- DOCGEN END -->
-# Names
-- **Lower case**: styles as `lower case`.
-- **Upper case**: styles as `UPPER CASE`. Also known as _Capatalized_.
-- **Snake case**: styles as `snake_case`.
-- **Macro case**: styles as `MACRO_CASE`.
-- **Lower camel case**: styles as `lowerCamelCase`. Also known as _dromedary case_, _camel caps_ or more formally as _medial capitals_.
-- **Upper camel case**: styles as `UpperCamelCase`. Also known as _Pascal case_.
-- **Camel case**: is equal to _lower camel case_. Most organisations, such as Microsoft, use _camel case_ only for _lower camel case_.
-- **Hungarian notation**: adds prefix hints such as `lAccountNum` : variable is a long integer ("l").
 
 # Requirements
 - Redability: At least one study found that readers can recognize _snake case_ values more quickly than _camelCase_.

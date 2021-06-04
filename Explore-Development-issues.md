@@ -1,10 +1,11 @@
 # TODO
+
 <!-- DOCGEN START -->
-Voorgaand artikel [Explore Changelog](Explore-Changelog)  
-Hoofd artikel [Explore](Explore)  
+<nav class='doctop'>
+<a class='up' href='Explore' title='Explore'></a>
+<a class='prev' href='Explore-Changelog' title='Explore-Changelog'></a>
+</nav>
 <!-- DOCGEN END -->
-URL Rewrite module
-https://docs.microsoft.com/en-us/iis/extensions/url-rewrite-module/url-rewrite-module-configuration-reference
 
 URL Rewrite api altijd expliciet verwijzen naar index.php, anders onstaat een cors error.
 

@@ -1,8 +1,11 @@
 # Open API Standard 3.0
+
 <!-- DOCGEN START -->
-Volgend artikel [Learn Open SSL](Learn-Open-SSL)  
-Voorgaand artikel [Learn-OData](Learn-OData)  
-Hoofd artikel [Develop-Learn](Develop-Learn)  
+<nav class='doctop'>
+<a class='up' href='Develop-Learn' title='Develop Learn'></a>
+<a class='prev' href='Learn-OData' title='Learn OData'></a>
+<a class='next' href='Learn-Open-SSL' title='Learn Open SSL'></a>
+</nav>
 <!-- DOCGEN END -->
 
 ### Swagger editor example

@@ -1,8 +1,12 @@
 # Overview
+
 <!-- DOCGEN START -->
-Volgend artikel [Explore Terms of use](Explore-Terms-of-use)  
-Hoofd artikel [Explore](Explore)  
+<nav class='doctop'>
+<a class='up' href='Explore' title='Explore'></a>
+<a class='next' href='Explore-Terms-of-use' title='Explore-Terms-of-use'></a>
+</nav>
 <!-- DOCGEN END -->
+
 
 <!-- CHAPTER START -->
 ## [Product overzicht](Explore-Overview-Product)

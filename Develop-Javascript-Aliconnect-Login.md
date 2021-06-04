@@ -1,45 +1,12 @@
 # Login Local
+
 <!-- DOCGEN START -->
-Volgend artikel [Develop Javascript Cloud Mailer](Develop-Javascript-Cloud-Mailer)  
-Voorgaand artikel [Develop Javascript Aliconnect Login 2](Develop-Javascript-Aliconnect-Login-2)  
-Hoofd artikel [Develop](Develop)  
+<nav class='doctop'>
+<a class='up' href='Develop' title='Develop'></a>
+<a class='prev' href='Develop-Javascript-Aliconnect-Login-2' title='Develop-Javascript-Aliconnect-Login-2'></a>
+<a class='next' href='Develop-Javascript-Cloud-Mailer' title='Develop-Javascript-Cloud-Mailer'></a>
+</nav>
 <!-- DOCGEN END -->
-```html
-<!DOCTYPE html>
-<html>
-<head>
-  <meta charset="utf-8">
-  <title>Login Local</title>
-  <script type="text/javascript"
-          src="../../api/js/aim_debug.js"
-          ws-url="wss://aliconnect.nl:444"
-          translate="nl"
-          client-url="https://aliconnect.nl/api/"
-          libraries=""
-          scope1="name email"
-          callback="init"
-  ></script>
-</head>
-<body>
-  <div>
-    <button onclick="signIn()">login</button>
-    <button onclick="signOut()">logout</button>
-    <span id="username"></span>
-  </div>
-  <div>
-    <button onclick="signInCustomer()">login customer</button>
-  </div>
-  <div>
-    <button onclick="requestDataFromCustomer()">request data from customer 265090</button>
-  </div>
-  <main id="main"></main>
-  <script>
-  /** js start **/
-  /** js end **/
-  </script>
-</body>
-</html>
-```
 
 ```js
 const aimConfig = {

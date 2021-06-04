@@ -1,10 +1,12 @@
 # JSON Web Token JWT
+
 <!-- DOCGEN START -->
-Volgend artikel [Learn Mastering the URL](Learn-Mastering-the-URL)  
-Voorgaand artikel [Learn JSON Javascript Object Notation Schema](Learn-JSON-Javascript-Object-Notation-Schema)  
-Hoofd artikel [Develop-Learn](Develop-Learn)  
+<nav class='doctop'>
+<a class='up' href='Develop-Learn' title='Develop Learn'></a>
+<a class='prev' href='Learn-JSON-Javascript-Object-Notation-Schema' title='Learn-JSON-Javascript-Object-Notation-Schema'></a>
+<a class='next' href='Learn-Mastering-the-URL' title='Learn-Mastering-the-URL'></a>
+</nav>
 <!-- DOCGEN END -->
-4.1.1.  "iss" (Issuer) Claim
 
    The "iss" (issuer) claim identifies the principal that issued the
    JWT.  The processing of this claim is generally application specific.

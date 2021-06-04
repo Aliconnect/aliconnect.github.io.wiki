@@ -1,10 +1,14 @@
 # Schema Control
+
 <!-- DOCGEN START -->
-Volgend artikel [Learn Config Schema ControlIO](Learn-Config-Schema-ControlIO)  
-Voorgaand artikel [Learn Config Schema ControlModule](Learn-Config-Schema-ControlModule)  
-Hoofd artikel [Learn-Config-Schema-Engineering](Learn-Config-Schema-Engineering)  
+<nav class='doctop'>
+<a class='up' href='Learn-Config-Schema-Engineering' title='Learn Config Schema Engineering'></a>
+<a class='prev' href='Learn-Config-Schema-ControlModule' title='Learn Config Schema ControlModule'></a>
+<a class='next' href='Learn-Config-Schema-ControlIO' title='Learn Config Schema ControlIO'></a>
+</nav>
 <!-- DOCGEN END -->
-Schema Control
+
+Toelichting
 
 # Config
 

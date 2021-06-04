@@ -1,84 +1,175 @@
 # Develop
+
 <!-- DOCGEN START -->
-Voorgaand artikel [Learn](Learn)  
-Hoofd artikel [Home](Home)  
+<nav class='doctop'>
+<a class='up' href='Home' title='Home'></a>
+<a class='prev' href='Learn' title='Learn'></a>
+</nav>
 <!-- DOCGEN END -->
 
-<!-- CHAPTER START -->
-## [Develop-Learn](Develop-Learn)
 
-Toelichting Develop-Learn [Lees verder...](Develop-Learn)
+<!-- CHAPTER START -->
+## [Develop Learn](Develop-Learn)
+
+Toelichting [Lees verder...](Develop-Learn)
 
 ## [Get started](Develop-Get-started)
 
-1. [Login on aliconnect](https://login.aliconnect.nl)
-1. [Create personal domain](https://aliconnect.aliconnect.nl/docs/develop/get_auth_tokens/register_your_personal_domain/)
-1. [Create api-key](https://aliconnect.aliconnect.nl/docs/develop/get_auth_tokens/get_access_without_a_user/get_api_key/)
-1. Setup a NodeJS Web server [Lees verder...](Develop-Get-started)
+# Build control application
+ [Lees verder...](Develop-Get-started)
 
 ## [login](Develop-Javascript-Aliconnect-Login-2)
 
-```html
-<!DOCTYPE html>
-<html>
-<head>
-  <title>App</title>
-  <script type="text/javascript" src="https://aliconnect.nl/v1/api/js/aim_debug.js"></script>
-  <script> [Lees verder...](Develop-Javascript-Aliconnect-Login-2)
+  </script>
+</head>
+<body>
+</body>
+</html>
+``` [Lees verder...](Develop-Javascript-Aliconnect-Login-2)
 
 ## [Login Local](Develop-Javascript-Aliconnect-Login)
+
+```js
+const aimConfig = {
+  auth: {
+    clientId: 'c52aba40-11fe-4400-90b9-cee5bda2c5aa',
+    redirectUri: 'https://aliconnect.nl/graph/',
+    redirectUri: 'http://localhost:8080',
+  }
+};
+/** js start **/
+/** js end **/
+``` [Lees verder...](Develop-Javascript-Aliconnect-Login)
+
+## [Javascript Cloud Mailer](Develop-Javascript-Cloud-Mailer)
 
 ```html
 <!DOCTYPE html>
 <html>
 <head>
   <meta charset="utf-8">
-  <title>Login Local</title>
-  <script type="text/javascript"
-          src="../../api/js/aim_debug.js"
-          ws-url="wss://aliconnect.nl:444"
-          translate="nl"
-          client-url="https://aliconnect.nl/api/"
-          libraries=""
-          scope1="name email"
-          callback="init"
-  ></script>
-</head>
-<body>
-  <div>
-    <button onclick="signIn()">login</button>
-    <button onclick="signOut()">logout</button>
-    <span id="username"></span>
-  </div>
-  <div>
-    <button onclick="signInCustomer()">login customer</button>
-  </div>
-  <div>
-    <button onclick="requestDataFromCustomer()">request data from customer 265090</button>
-  </div>
-  <main id="main"></main>
+  <title>Aliconnect mailer</title>
+  <link rel="stylesheet" href="https://aliconnect.nl/api/css/web.css"/>
+  <script src="https://aliconnect.nl/api/js/aim.js"></script>
+	<script src="https://aliconnect.nl/api/js/web.js"></script>
   <script>
-  /** js start **/
-  /** js end **/
-  </script>
-</body>
-</html>
-``` [Lees verder...](Develop-Javascript-Aliconnect-Login)
-
-## [Javascript Cloud Mailer](Develop-Javascript-Cloud-Mailer)
-
-Javascript Cloud Mailer [Lees verder...](Develop-Javascript-Cloud-Mailer)
+  AIM.extend({
+    config: {
+      aim: {
+        servers: [
+          {
+            url: 'https://aliconnect.nl/api',
+          }
+        ]
+      }
+    },
+    on: {
+      init() {
+        mailButton.onclick = event => {
+          // return console.log(AIM('to').value);
+          let to = String(AIM('to').value).split(';').filter(Boolean).map(val => {
+            return val.match(/.*<.*>/) ? (()=>{ val = val.match(/(.*)<(.*)>/); return {name: val[1].trim(), address: val[2].trim()} })()  : {address: val.trim()};
+          });
+          to.forEach(to => {
+            let content = AIM('html').innerHTML.replace(/%name/g, to.name || to.address);
+            AIM.mail({
+              'send': 0,
+      				'to': to.address,
+              'track': 12345,
+      				// 'bcc': 'max.van.kampen@alicon.nl',
+      				'Subject': AIM('subject').value,
+      				// 'attachements'=> [
+      				// 	[
+      				// 		'filename'=> $_SERVER['DOCUMENT_ROOT'].'/favicon.png',
+      				// 		'name'=> '/favicon.png',
+      				// 	],
+      				// ],
+      				'chapters': [
+      					{
+      						'title': AIM('title').value,
+                  'content': content,
+                  'src':  AIM('src').value,
+                  'href':  'https://login.aliconnect.nl/?request_type=href&address=' + to.address + '&redirect_uri=' + AIM('href').value,
+      					},
+      					// {
+      					// 	'title': 'title jhghj jhgkjh',
+                //   'content': 'bla bla',
+      					// 	'src': 'https://aliconnect.nl/docs/index/2-Learn/2-Standards/ISA%20International%20Standard%20for%20Automation/images/state-diagram-unit.jpg',
+      					// },
+      					// {
+      					// 	'title': 'title2',
+      					// 	'content': 'bla bla',
+      					// 	'href': 'https://aliconnect.nl',
+      					// },
+      				], [Lees verder...](Develop-Javascript-Cloud-Mailer)
 
 ## [Javascript Cloud Printer](Develop-Javascript-Cloud-Printer)
 
-Javascript Cloud Printer [Lees verder...](Develop-Javascript-Cloud-Printer)
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Aliconnect cloud printer</title>
+  <link rel="stylesheet" href="https://aliconnect.nl/api/css/web.css"/>
+  <script src="https://aliconnect.nl/api/js/aim.js"></script>
+	<script src="https://aliconnect.nl/api/js/web.js"></script>
+  <script>
+  AIM.extend({
+    config: {
+      aim: {
+        servers: [
+          {
+            url: 'https://aliconnect.nl/api',
+          }
+        ]
+      }
+    },
+    on: {
+      init() {
+        console.log(AIM.get.printer_id, AIM.get.printer_id);
+        if (AIM.get.printer_id) {
+          AIM('printer_id').innerText = AIM.get.printer_id;
+          AIM('printer_command').innerText = '"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --kiosk-printing -incognito --app=https://aliconnect.nl?request_type=printer&printer_id=' + AIM.get.printer_id;
+          printButton.onclick = AIM('html').print.bind(this, AIM.get.printer_id);
+        } else {
+          AIM('printer_id').innerText = 'Start deze website met ?printer_id={your_printer_id}';
+        }
+      }
+    }
+  })
+  </script>
+</head>
+<body class="doc-content page">
+  <h1>Cloud printer example</h1>
+  <section>
+    <p>
+      Cloud printer example
+    </p>
+    <div id="printer_id"></div>
+    <div id="printer_command">"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --kiosk-printing -incognito --app=https://aliconnect.nl?request_type=printer&printer_id=1</div>
+  </section>
+  <section>
+    <h2>Document</h2>
+    <div id="html" contenteditable="" style="border:solid 1px gray;">
+      <div>Type hier uw tekst</div>
+    </div>
+    <div>
+      <button id="printButton">Print</button>
+    </div>
+  </section>
+</body>
+</html>
+```
+ [Lees verder...](Develop-Javascript-Cloud-Printer)
 
 ## [Form Input Draw](Develop-Javascript-Form-Input-Draw)
 
-Form Input Draw [Lees verder...](Develop-Javascript-Form-Input-Draw)
+
+# Basis voor een HTML file `index.html` [Lees verder...](Develop-Javascript-Form-Input-Draw)
 
 ## [Develop-Javascript-Notification](Develop-Javascript-Notification)
-
 
 ```html
 <!DOCTYPE html>
@@ -129,29 +220,59 @@ Form Input Draw [Lees verder...](Develop-Javascript-Form-Input-Draw)
 
 ## [PDF 2 TEXT](Develop-Javascript-PDF-to-TXT)
 
-## Html [Lees verder...](Develop-Javascript-PDF-to-TXT)
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+  <title>PDF to TXT</title>
+  <link rel="shortcut icon" href="https://aliconnect.nl/favicon.png">
+  <link rel="stylesheet" type="text/css" href="../../api/css/web_debug.css">
+  <script type="text/javascript"
+          src="../../api/js/aim_debug.js"
+          libraries=""
+  ></script>
+  <script src="//mozilla.github.io/pdf.js/build/pdf.js"></script>
+  <script src="//mozilla.github.io/pdf.js/build/pdf.worker.js" async></script>
+</head>
+<script>
+/** js start **/
+/** js end **/
+</script>
+<body>
+</body>
+</html>
+``` [Lees verder...](Develop-Javascript-PDF-to-TXT)
 
 ## [Where to find source files](Develop-Location-of-files)
 
-# Github repository [Lees verder...](Develop-Location-of-files)
+- API source files: The published API source files can be found on [api.aliconnect.nl/](https://api.aliconnect.nl/)
+- API Github repository: [//github.com/aliconnect/api](https://github.com/aliconnect/api)
+- API Wiki repository: [//github.com/aliconnect/api/wiki](https://github.com/aliconnect/api/wiki)
+ [Lees verder...](Develop-Location-of-files)
 
 ## [Hoe maak ik de app installeerbaar](Develop-Make-installable-app)
 
-Voor het maken van een  Progressive Web App zijn een aantal vereiste [Lees verder...](Develop-Make-installable-app)
+- The web app is not already installed
+- Meets a user engagement heuristic
+- Be served over HTTPS
+- Includes a `manifest.json` that includes:
+    - `short_name` or `name`
+    - `start_url`
+    - `display` - must be one of `fullscreen`, `standalone`, or `minimal-ui`
+    - `prefer_related_applications` must not be present, or be `false`
+    - `icons` - must include a 192px and a 512px icon
+- Registers a service worker with a `fetch` handler [Lees verder...](Develop-Make-installable-app)
 
 ## [Get started](Develop-PHP-SOAP)
 
-1. [Login on aliconnect](https://login.aliconnect.nl)
-1. [Create personal domain](https://aliconnect.aliconnect.nl/docs/develop/get_auth_tokens/register_your_personal_domain/)
-1. [Create api-key](https://aliconnect.aliconnect.nl/docs/develop/get_auth_tokens/get_access_without_a_user/get_api_key/)
-1. Setup a NodeJS Web server [Lees verder...](Develop-PHP-SOAP)
+# Build control application [Lees verder...](Develop-PHP-SOAP)
 
 ## [Get started](Develop-PHP)
 
-1. [Login on aliconnect](https://login.aliconnect.nl)
-1. [Create personal domain](https://aliconnect.aliconnect.nl/docs/develop/get_auth_tokens/register_your_personal_domain/)
-1. [Create api-key](https://aliconnect.aliconnect.nl/docs/develop/get_auth_tokens/get_access_without_a_user/get_api_key/)
-1. Setup a NodeJS Web server [Lees verder...](Develop-PHP)
+# Build control application
+ [Lees verder...](Develop-PHP)
 
 ## [Setup](Setup)
 

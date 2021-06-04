@@ -1,10 +1,12 @@
 # Form Input Draw
+
 <!-- DOCGEN START -->
-Volgend artikel [Develop Javascript Notification](Develop-Javascript-Notification)  
-Voorgaand artikel [Develop Javascript Cloud Printer](Develop-Javascript-Cloud-Printer)  
-Hoofd artikel [Develop](Develop)  
+<nav class='doctop'>
+<a class='up' href='Develop' title='Develop'></a>
+<a class='prev' href='Develop-Javascript-Cloud-Printer' title='Develop-Javascript-Cloud-Printer'></a>
+<a class='next' href='Develop-Javascript-Notification' title='Develop-Javascript-Notification'></a>
+</nav>
 <!-- DOCGEN END -->
-Form Input Draw
 
 
 # Basis voor een HTML file `index.html`

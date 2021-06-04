@@ -1,106 +1,21 @@
-# Configuration Get Started
+# Config
+
 <!-- DOCGEN START -->
-Volgend artikel [Learn-Config-Schema](Learn-Config-Schema)  
-Voorgaand artikel [Learn YAML Basics](Learn-YAML-Basics)  
-Hoofd artikel [Learn](Learn)  
+<nav class='doctop'>
+<a class='up' href='Learn' title='Learn'></a>
+<a class='prev' href='Learn-YAML-Basics' title='Learn-YAML-Basics'></a>
+</nav>
 <!-- DOCGEN END -->
-# Client Information
 
-```yaml
-info:
-  title: Aliconnect
-  description: One Source, One Truth
-  version: 1.0.0
-  contact:
-    email: max.van.kampen@alicon.nl
-  license:
-    name: Apache 2.0
-    url: http://www.apache.org/licenses/LICENSE-2.0.html
-```
 
-# Style
+<!-- CHAPTER START -->
+## [Get Started](Learn-Config-Get-started)
 
-## Colors
 
-```yaml
-css:
-  basebg: linear-gradient(to right, rgb(59,125,237), rgb(43,162,76))
-  basefg: white
-```
+Get Started [Lees verder...](Learn-Config-Get-started)
 
-# Domain account
+## [Schema](Learn-Config-Schema)
 
-## Requested scope
+Array [Lees verder...](Learn-Config-Schema)
 
-```yaml
-scope:
-  - name
-  - email
-```
-
-# Servers
-
-## Websocket server url
-
-```yaml
-ws:
-  url: wss://aliconnect.nl:444
-```
-
-## API Data Managent Server url
-
-```yaml
-client:
-  servers:
-    - url: https://aliconnect.nl/api
-```
-
-# Application
-
-## Menu
-
-```yaml
-menu:
-  Organisatie:
-    className: crm
-    Contacts:
-      className: contact
-      href: Contact?$top=100
-    Companies:
-      className: company
-      href: Company?$top=100
-```
-
-# Documentation
-
-## Markdown Home page
-
-```yaml
-ref:
-  home: https://alicon.aliconnect.nl
-```
-
-will load file `https://alicon.aliconnect.nl/README.md`
-
-## Markdown Wiki
-
-```yaml
-ref:
-  wiki: https://alicon.aliconnect.nl/wiki
-```
-
-will load file `https://alicon.aliconnect.nl/Home.md`
-
-# Developer
-
-## Javascript
-
-```yaml
-ref:
-  script: https://alicon.aliconnect.nl/js/client.js
-```
-
-```yaml
-ref:
-  script: https://aliconnect.github.io/alicon/js/client.js
-```
+<!-- CHAPTER END -->

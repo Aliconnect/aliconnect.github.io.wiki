@@ -1,13 +1,12 @@
 # Get started
+
 <!-- DOCGEN START -->
-Volgend artikel [Develop PHP](Develop-PHP)  
-Voorgaand artikel [Develop Make installable app](Develop-Make-installable-app)  
-Hoofd artikel [Develop](Develop)  
+<nav class='doctop'>
+<a class='up' href='Develop' title='Develop'></a>
+<a class='prev' href='Develop-Make-installable-app' title='Develop-Make-installable-app'></a>
+<a class='next' href='Develop-PHP' title='Develop-PHP'></a>
+</nav>
 <!-- DOCGEN END -->
-1. [Login on aliconnect](https://login.aliconnect.nl)
-1. [Create personal domain](https://aliconnect.aliconnect.nl/docs/develop/get_auth_tokens/register_your_personal_domain/)
-1. [Create api-key](https://aliconnect.aliconnect.nl/docs/develop/get_auth_tokens/get_access_without_a_user/get_api_key/)
-1. Setup a NodeJS Web server
 
 # Build control application
 

@@ -1,10 +1,12 @@
 # Cookiebeleid
+
 <!-- DOCGEN START -->
-Volgend artikel [Explore Copyright policy](Explore-Copyright-policy)  
-Voorgaand artikel [Explore Privacy policy](Explore-Privacy-policy)  
-Hoofd artikel [Explore](Explore)  
+<nav class='doctop'>
+<a class='up' href='Explore' title='Explore'></a>
+<a class='prev' href='Explore-Privacy-policy' title='Explore-Privacy-policy'></a>
+<a class='next' href='Explore-Copyright-policy' title='Explore-Copyright-policy'></a>
+</nav>
 <!-- DOCGEN END -->
-Bij Aliconnect geloven we in duidelijkheid en openheid in de manier waarop we gegevens over u verzamelen en gebruiken. Dit Cookiebeleid is van toepassing op alle producten of services van Aliconnect die verband houden met dit beleid of die bij verwijzing hierin zijn opgenomen. We gebruiken cookies en soortgelijke technologieën om gegevens te verzamelen en gebruiken als onderdeel van onze Services zoals gedefinieerd in ons Privacybeleid (‘Services’) en die onze websites, berichten, mobiele apps en Services buiten de website omvatten, zoals onze advertentieservices en de plug-ins of tags Solliciteren met Aliconnect en Delen met Aliconnect. Met het oog op transparantie bevat dit beleid gedetailleerde informatie over hoe en wanneer we deze technologieën gebruiken.
 
 Door onze Services te blijven bezoeken of gebruiken, stemt u in met ons gebruik van cookies en soortgelijke technologieën voor de doeleinden die we in dit beleid beschrijven.
 

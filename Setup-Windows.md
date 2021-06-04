@@ -1,81 +1,213 @@
 # Setup-Windows
+
 <!-- DOCGEN START -->
-Volgend artikel [Systeem configuratie](Systeem-configuratie)  
-Voorgaand artikel [Setup Office Word Web app](Setup-Office-Word-Web-app)  
-Hoofd artikel [Setup](Setup)  
+<nav class='doctop'>
+<a class='up' href='Setup' title='Setup'></a>
+<a class='prev' href='Setup-Office-Word-Web-app' title='Setup-Office-Word-Web-app'></a>
+<a class='next' href='Systeem-configuratie' title='Systeem-configuratie'></a>
+</nav>
 <!-- DOCGEN END -->
+
 Toelichting Setup-Windows
 <!-- CHAPTER START -->
 ## [Windows logo key  + R, type `shell:startup`, the](Setup-Windows-Auto-start-application)
 
-`shell:common startup` all users
  [Lees verder...](Setup-Windows-Auto-start-application)
 
 ## [Automatic reboot and reload control software](Setup-Windows-Automatic-reboot-and-reload)
 
-A node server or controller can be configured to load the control software at boot. Th controller can also be rebooted remotely so it wil load the most recent version of the software. [Lees verder...](Setup-Windows-Automatic-reboot-and-reload)
+## Configure automatic donwload of software. [Lees verder...](Setup-Windows-Automatic-reboot-and-reload)
 
 ## [Setup AimNode FTP](Setup-Windows-Server-FTP)
 
-# Setup Windows [Lees verder...](Setup-Windows-Server-FTP)
+## Setup Windows FTP gebruiker
+1. `Windows`+`R` Run: `compmgmt.msc`
+1. Folder `Systeemwerkset\Lokale gebruikers en groepen\Gebruikers`
+1. Right click list: `Nieuw gebruiker…`
+1. Gebruikersnaam: `Aim`
+1. Volledige naam: `Aim`
+1. Beschrijving: `Aim Gebruiker`
+1. Wachtwoord: `{zie wachtwoordlijst}`
+1. Gebruiker moet wachtwoord bij volgende aanmelding wijzigen: `no`
+1. Wachtwoord verloopt nooit: `yes`
+1. `Maken` [Lees verder...](Setup-Windows-Server-FTP)
 
 ## [Setup PHP Windows IIS Webserver](Setup-Windows-Server-IIS)
 
-## Setup Windows Firewall
-1. Run `Windows`+`R`: `wf.msc`
-1. Setup binnenkomende berichten voor
-1. Aanmaken regel `WSS`
-    1. `Protocollen en poorten`
-        1. Type protocol: `TCP`
-        1. Lokale poorten: `81,82,444,445, 1883, 1884, 8443, 8444, 161, 162`
-        1. Externe poorten: `Alle Poorten` [Lees verder...](Setup-Windows-Server-IIS)
+### Aanmaken Regels
+1. Panel left
+    1. Windows Defender Firewall ...
+        1. `Regels voor binnenkomende verbindingen`
+1. Panel right
+    1. `Acties/Nieuwe regel`
+    1. Selecteer `Poort`
+    1. `Volgende`
+    1. TBD [Lees verder...](Setup-Windows-Server-IIS)
 
 ## [Setup Windows SNMP Service](Setup-Windows-Server-SNMP-Service)
 
-## Setup Windows Firewall
-1. Run `Windows`+`R`: `wf.msc`
-1. Setup binnenkomende berichten voor
-1. Aanmaken regel `SNMP`
-    1. `Protocollen en poorten`
-        1. Type protocol: `UDP`
-        1. Lokale poorten: `161, 162`
-        1. Externe poorten: `Alle Poorten`
-1. Selecteer `SNMP Service (UDP In)`
-1. Eigenschappen SNMP Service (UDP In)
-    1. Bereik
-        1. Lokaal IP-Adres: `Elk IP-adres`
-        1. Extern IP-Adres `Elk IP-adres` [Lees verder...](Setup-Windows-Server-SNMP-Service)
+## Windows Server 2012
+1. Run `Programmas en onderdelen`
+1. `Windows onderdelen in- of uitschakelen`
+1. `/Type installatie`: `Installatie die opde functie ...`
+1. `Volgende`
+1. `/Selectie van de server`: select server
+1. `Volgende`
+1. Onderdelen: `SNMP-service`
+1. `Volgende`
+1. `Sluiten`
+1. Run `Windows`+`R`: `services.msc` als administrator
+1. Navigate to the properties of the `SNMP service`
+1. Select `Automatic` as startup type. The service always runs, even after turning your computer off and on again.
+1. For monitoring purposes, select all of the services on the `Agent` tab to have all SNMP values available. *Let op, eerst service afsluiten, anders zie je de tabs niet*
+1. Eigenschappen van SNMP Service
+    1. Tab `Beveiliging`
+        1. Verificatie-trap verzetten
+        1. SNMP-pakketten alleen van deze hosts accepteren: `localhost`
+            1. Configuratie van de SNMP-Service
+                1. Community-rechten: `ALLEEN-LEZEN`
+                1. Comunity-naam: `public`
+        1. SNMP-pakketten van een willekeurige host accepteren
+    1. Tab 'Agent`
+        1. Contactpersoon: `Naam`
+        1. Locatie: `Plaats`
+        1. Service: `alles aanvinken` [Lees verder...](Setup-Windows-Server-SNMP-Service)
 
 ## [Setup AimNode SSL](Setup-Windows-Server-SSL)
 
-# Setup Windows [Lees verder...](Setup-Windows-Server-SSL)
+## Aanvraag certificaat
+1. IIS
+  1. Server-Certificaten
+    1. Certificaat aanvraag maken
+      1. Name properties
+        1. Algemene naam: *.aliconnect.nl
+        1. Organisatie: ALicon Systems B.V.
+        1. Organisatie-eenheid: IT
+        1. Plaats: Oosterbeek
+        1. Provincie: Gelderland
+        1. Land/regio: NL
+      1. Cryptographic Service Provider Properties
+        1. Cryptographic Service Provider: Microsoft RSA SChannel Cryptographic Provider
+        1. Bit length: 2048
+      1. File name
+        1. `D:\aliconnect\cert\__aliconnect_nl.txt` [Lees verder...](Setup-Windows-Server-SSL)
 
 ## [What Are Symbolic Links?](Setup-Windows-Symbolic-Links)
 
-For example, let’s say you have a program that needs its files at C:\Program. You’d really like to store this directory at D:\Stuff, but the program requires that its files be at C:\Program. You could move the original directory from C:\Program to D:\Stuff, and then create a symbolic link at C:\Program pointing to D:\Stuff. When you relaunch the program, it will try to access its directory at C:\Program. Windows will automatically redirect it to D:\Stuff, and everything will just work as if it were in C:\Program. [Lees verder...](Setup-Windows-Symbolic-Links)
+This trick can be used for all sorts of things, including syncing any folder with programs like Dropbox, Google Drive, and OneDrive. [Lees verder...](Setup-Windows-Symbolic-Links)
 
 ## [Web.config](Setup-Windows-Web.config)
 
-- `{CACHE_URL}` `http://dms.aliconnect.nl:80/js/dms.js`
-- `{DOCUMENT_ROOT}` `C:\\aliconnect\\webroot`
-- `{HTTP_URL}` `js/dms.js`
-- `{HTTP_HOST}` `dms.aliconnect.nl`
-- `{PATH_INFO}` `js/dms.js`
-- `{PATH_TRANSLATED}` `C:\\aliconnect\\webroot\\js\\dms.js`
-- `{QUERY_STRING}` `par1=1`
-- `{REQUEST_FILENAME}` `C:\\aliconnect\\webroot\\js\\dms.js`
-- `{REQUEST_URI}` `/js/dms.js`
-- `{SCRIPT_FILENAME}` `C:\\aliconnect\\webroot\\js\\dms.js`
-- `{SCRIPT_NAME}` `/js/dms.js`
-- `{SCRIPT_TRANSLATED}` `\\\\?\\C:\\aliconnect\\webroot\\js\\dms.js`
-- `{UNENCODED_URL}` `/js/dms.js`
-- `{URL}` `/js/dms.js`
-- `{URL_PATH_INFO}` ``
-- `{APP_POOL_ID}` `DefaultAppPool`
-- `{APPL_MD_PATH}` `LM/W3SVC/1/ROOT`
-- `{APPL_PHYSICAL_PATH}` `C:\\aliconnect\\webroot\\`
-- `{GATEWAY_INTERFACE}` `CGI/1.1`
-- `{SERVER_SOFTWARE}` `Microsoft-IIS/10.0`
-- `{SSI_EXEC_DISABLED}` `` [Lees verder...](Setup-Windows-Web.config)
+# Web.config
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+	<system.web>
+		<compilation debug="true" targetFramework="4.0" />
+	</system.web>
+	<system.webServer>
+		<httpErrors errorMode="Custom" existingResponse="Replace">
+			<remove statusCode="400" subStatusCode="-1" /><error statusCode="400" responseMode="ExecuteURL" path="/node_modules/@aliconnect/node/api/error.php" />
+			<remove statusCode="401" subStatusCode="-1" /><error statusCode="401" responseMode="ExecuteURL" path="/node_modules/@aliconnect/node/api/error.php" />
+			<remove statusCode="402" subStatusCode="-1" /><error statusCode="402" responseMode="ExecuteURL" path="/node_modules/@aliconnect/node/api/error.php" />
+			<remove statusCode="403" subStatusCode="-1" /><error statusCode="403" responseMode="ExecuteURL" path="/node_modules/@aliconnect/node/api/error.php" />
+			<remove statusCode="404" subStatusCode="-1" /><error statusCode="404" responseMode="ExecuteURL" path="/node_modules/@aliconnect/node/api/error.php" />
+			<remove statusCode="405" subStatusCode="-1" /><error statusCode="405" responseMode="ExecuteURL" path="/node_modules/@aliconnect/node/api/error.php" />
+			<remove statusCode="406" subStatusCode="-1" /><error statusCode="406" responseMode="ExecuteURL" path="/node_modules/@aliconnect/node/api/error.php" />
+			<remove statusCode="409" subStatusCode="-1" /><error statusCode="409" responseMode="ExecuteURL" path="/node_modules/@aliconnect/node/api/error.php" />
+			<remove statusCode="412" subStatusCode="-1" /><error statusCode="412" responseMode="ExecuteURL" path="/node_modules/@aliconnect/node/api/error.php" />
+			<remove statusCode="422" subStatusCode="-1" /><error statusCode="422" responseMode="ExecuteURL" path="/node_modules/@aliconnect/node/api/error.php" />
+			<remove statusCode="424" subStatusCode="-1" /><error statusCode="424" responseMode="ExecuteURL" path="/node_modules/@aliconnect/node/api/error.php" />
+			<remove statusCode="500" subStatusCode="-1" /><error statusCode="500" responseMode="ExecuteURL" path="/node_modules/@aliconnect/node/api/error.php" />
+			<remove statusCode="501" subStatusCode="-1" /><error statusCode="501" responseMode="ExecuteURL" path="/node_modules/@aliconnect/node/api/error.php" />
+		</httpErrors>
+		<rewrite>
+			<rules>
+				<rule name="api2" stopProcessing="true">
+					<match url="api/|^oauth2(.*)" />
+					<conditions>
+						<add input="{REQUEST_FILENAME}" matchType="IsFile" negate="true" />
+					</conditions>
+					<action type="Rewrite" url="/index.php" appendQueryString="true" />
+				</rule>
+				<rule name="sitesIsFile" stopProcessing="true">
+					<match url="(.+)" />
+					<conditions>
+						<add input="{HTTP_HOST}" pattern="^(.+?)\." />
+						<add input="{DOCUMENT_ROOT}/sites/{C:1}/{R:1}" matchType="IsFile" />
+					</conditions>
+					<action type="Rewrite" url="/sites/{C:1}/{R:1}" appendQueryString="true" />
+				</rule>
+				<rule name="sitesIsDirectory" stopProcessing="true">
+					<match url="(.*)" />
+					<conditions>
+						<add input="{HTTP_HOST}" pattern="(.*)\.(localhost|.*\..*)" />
+						<add input="{DOCUMENT_ROOT}/sites/{C:1}/{R:1}/index.html" matchType="IsFile" />
+					</conditions>
+					<action type="Rewrite" url="/sites/{C:1}/{R:1}/index.html" appendQueryString="true" />
+				</rule>
+				<rule name="blockSecrets" patternSyntax="Wildcard" stopProcessing="true">
+					<match url="(.*)secret(.*)" />
+					<action type="CustomResponse" statusCode="403" statusReason="Forbidden: Access is denied." statusDescription="You do not have permission to view this directory or page using the credentials that you supplied." />
+				</rule>
+				<rule name="final" stopProcessing="true">
+					<match url="(.*)" />
+					<conditions>
+						<add input="{REQUEST_FILENAME}" matchType="IsFile" negate="true" />
+						<add input="{REQUEST_FILENAME}" matchType="IsDirectory" negate="true" />
+					</conditions>
+					<action type="Rewrite" url="/index.php" appendQueryString="true" />
+				</rule>
+			</rules>
+		</rewrite>
+		<security>
+			<requestFiltering>
+				<requestLimits maxAllowedContentLength="4294967295" />
+			</requestFiltering>
+		</security>
+		<httpProtocol>
+			<customHeaders>
+				<clear />
+			</customHeaders>
+		</httpProtocol>
+		<staticContent>
+			<mimeMap fileExtension=".yml" mimeType="text/plain; charset=utf-8" />
+			<mimeMap fileExtension=".yaml" mimeType="text/plain; charset=utf-8" />
+		</staticContent>
+	</system.webServer>
+	<location path="sites">
+		<system.webServer>
+			<httpProtocol>
+				<customHeaders>
+					<add name="Access-Control-Allow-Origin" value="*" />
+				</customHeaders>
+			</httpProtocol>
+		</system.webServer>
+	</location>
+	<location path="lib">
+		<system.webServer>
+			<httpProtocol>
+				<customHeaders>
+					<add name="Access-Control-Allow-Origin" value="*" />
+				</customHeaders>
+			</httpProtocol>
+		</system.webServer>
+	</location>
+	<location path="shared">
+		<system.webServer>
+			<httpProtocol>
+				<customHeaders>
+					<add name="Access-Control-Allow-Origin" value="*" />
+				</customHeaders>
+			</httpProtocol>
+			<handlers>
+				<clear />
+				<add name="StaticFile" path="*" verb="*" modules="StaticFileModule,DefaultDocumentModule,DirectoryListingModule" resourceType="Either" requireAccess="Read" />
+			</handlers>
+		</system.webServer>
+	</location>
+</configuration>
+```
+ [Lees verder...](Setup-Windows-Web.config)
 
 <!-- CHAPTER END -->

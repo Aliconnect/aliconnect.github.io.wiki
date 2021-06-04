@@ -1,10 +1,12 @@
 # Javascript Cloud Printer
+
 <!-- DOCGEN START -->
-Volgend artikel [Develop Javascript Form Input Draw](Develop-Javascript-Form-Input-Draw)  
-Voorgaand artikel [Develop Javascript Cloud Mailer](Develop-Javascript-Cloud-Mailer)  
-Hoofd artikel [Develop](Develop)  
+<nav class='doctop'>
+<a class='up' href='Develop' title='Develop'></a>
+<a class='prev' href='Develop-Javascript-Cloud-Mailer' title='Develop-Javascript-Cloud-Mailer'></a>
+<a class='next' href='Develop-Javascript-Form-Input-Draw' title='Develop-Javascript-Form-Input-Draw'></a>
+</nav>
 <!-- DOCGEN END -->
-Javascript Cloud Printer
 
 
 ```html

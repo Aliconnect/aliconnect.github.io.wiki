@@ -1,6 +1,10 @@
 # Authenticatie
+
 <!-- DOCGEN START -->
-Voorgaand artikel [Explore-Overview-Product](Explore-Overview-Product)  
-Hoofd artikel [Explore-Overview](Explore-Overview)  
+<nav class='doctop'>
+<a class='up' href='Explore-Overview' title='Explore-Overview'></a>
+<a class='prev' href='Explore-Overview-Product' title='Explore-Overview-Product'></a>
+</nav>
 <!-- DOCGEN END -->
+
 Authenticatie

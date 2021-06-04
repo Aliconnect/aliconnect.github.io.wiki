@@ -1,13 +1,12 @@
 # JSON Javascript Object Notation Schema getting started
+
 <!-- DOCGEN START -->
-Volgend artikel [Learn JSON Web Token JWT](Learn-JSON-Web-Token-JWT)  
-Voorgaand artikel [Learn Inline Documentation](Learn-Inline-Documentation)  
-Hoofd artikel [Develop-Learn](Develop-Learn)  
+<nav class='doctop'>
+<a class='up' href='Develop-Learn' title='Develop Learn'></a>
+<a class='prev' href='Learn-Inline-Documentation' title='Learn-Inline-Documentation'></a>
+<a class='next' href='Learn-JSON-Web-Token-JWT' title='Learn-JSON-Web-Token-JWT'></a>
+</nav>
 <!-- DOCGEN END -->
-An identifier: productId
-A product name: productName
-A selling cost for the consumer: price
-An optional set of tags: tags.
 
 
 For example:

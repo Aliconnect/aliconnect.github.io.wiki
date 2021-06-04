@@ -1,10 +1,12 @@
 # Extend aim
+
 <!-- DOCGEN START -->
-Volgend artikel [Learn OData Protocol](Learn-OData-Protocol)  
-Voorgaand artikel [Learn OData Object ID Definition](Learn-OData-Object-ID-Definition)  
-Hoofd artikel [Learn-OData](Learn-OData)  
+<nav class='doctop'>
+<a class='up' href='Learn-OData' title='Learn OData'></a>
+<a class='prev' href='Learn-OData-Object-ID-Definition' title='Learn OData Object ID Definition'></a>
+<a class='next' href='Learn-OData-Protocol' title='Learn OData Protocol'></a>
+</nav>
 <!-- DOCGEN END -->
-# Modify data
 
 
 ```JS

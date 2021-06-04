@@ -1,9 +1,11 @@
 # Basic Tutorial
+
 <!-- DOCGEN START -->
-Volgend artikel [Learn OData JSON Format](Learn-OData-JSON-Format)  
-Hoofd artikel [Learn-OData](Learn-OData)  
+<nav class='doctop'>
+<a class='up' href='Learn-OData' title='Learn OData'></a>
+<a class='next' href='Learn-OData-JSON-Format' title='Learn OData JSON Format'></a>
+</nav>
 <!-- DOCGEN END -->
-A cookie associated with a cross-site resource at http://auth.aliconnect.nl/ was set without the `SameSite` attribute. A future release of Chrome will only deliver cookies with cross-site requests if they are set with `SameSite=None` and `Secure`. You can review cookies in developer tools under Application>Storage>Cookies and see more details at https://www.chromestatus.com/feature/5088147346030592 and https://www.chromestatus.com/feature/5633521622188032.
 
 
 The Open Data Protocol (OData) is a data access protocol built on core protocols like HTTP and commonly accepted methodologies like REST for the web. There are various kinds of libraries and tools can be used to consume OData services. But for beginners and those who want to write their own libraries, the pure HTTP requests and responses are also very important. This documentation will not cover every feature details for OData V4 services but will try to cover various typical scenarios. If you want to have a more detailed understanding, please refer to OData Documentation.

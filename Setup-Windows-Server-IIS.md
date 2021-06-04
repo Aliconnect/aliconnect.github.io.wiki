@@ -1,17 +1,12 @@
 # Setup PHP Windows IIS Webserver
+
 <!-- DOCGEN START -->
-Volgend artikel [Setup Windows Server SNMP Service](Setup-Windows-Server-SNMP-Service)  
-Voorgaand artikel [Setup Windows Server FTP](Setup-Windows-Server-FTP)  
-Hoofd artikel [Setup-Windows](Setup-Windows)  
+<nav class='doctop'>
+<a class='up' href='Setup-Windows' title='Setup-Windows'></a>
+<a class='prev' href='Setup-Windows-Server-FTP' title='Setup-Windows-Server-FTP'></a>
+<a class='next' href='Setup-Windows-Server-SNMP-Service' title='Setup-Windows-Server-SNMP-Service'></a>
+</nav>
 <!-- DOCGEN END -->
-## Setup Windows Firewall
-1. Run `Windows`+`R`: `wf.msc`
-1. Setup binnenkomende berichten voor
-1. Aanmaken regel `WSS`
-    1. `Protocollen en poorten`
-        1. Type protocol: `TCP`
-        1. Lokale poorten: `81,82,444,445, 1883, 1884, 8443, 8444, 161, 162`
-        1. Externe poorten: `Alle Poorten`
 
 ### Aanmaken Regels
 1. Panel left

@@ -1,9 +1,12 @@
-# Schema Enterprise
+# Config Schema Enterprise
+
 <!-- DOCGEN START -->
-Volgend artikel [Learn Config Schema EquipmentModule](Learn-Config-Schema-EquipmentModule)  
-Voorgaand artikel [Learn Config Schema Device](Learn-Config-Schema-Device)  
-Hoofd artikel [Learn-Config-Schema](Learn-Config-Schema)  
+<nav class='doctop'>
+<a class='up' href='Learn-Config-Schema-Engineering' title='Learn Config Schema Engineering'></a>
+<a class='next' href='Learn-Config-Schema-Site' title='Learn Config Schema Site'></a>
+</nav>
 <!-- DOCGEN END -->
+
 Toelichting
 
 # Configuration

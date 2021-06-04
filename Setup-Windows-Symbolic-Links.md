@@ -1,10 +1,12 @@
 # What Are Symbolic Links?
+
 <!-- DOCGEN START -->
-Volgend artikel [Setup Windows Web.config](Setup-Windows-Web.config)  
-Voorgaand artikel [Setup Windows Server SSL](Setup-Windows-Server-SSL)  
-Hoofd artikel [Setup-Windows](Setup-Windows)  
+<nav class='doctop'>
+<a class='up' href='Setup-Windows' title='Setup-Windows'></a>
+<a class='prev' href='Setup-Windows-Server-SSL' title='Setup-Windows-Server-SSL'></a>
+<a class='next' href='Setup-Windows-Web.config' title='Setup-Windows-Web.config'></a>
+</nav>
 <!-- DOCGEN END -->
-For example, let’s say you have a program that needs its files at C:\Program. You’d really like to store this directory at D:\Stuff, but the program requires that its files be at C:\Program. You could move the original directory from C:\Program to D:\Stuff, and then create a symbolic link at C:\Program pointing to D:\Stuff. When you relaunch the program, it will try to access its directory at C:\Program. Windows will automatically redirect it to D:\Stuff, and everything will just work as if it were in C:\Program.
 
 This trick can be used for all sorts of things, including syncing any folder with programs like Dropbox, Google Drive, and OneDrive.
 

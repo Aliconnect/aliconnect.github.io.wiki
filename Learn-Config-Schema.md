@@ -1,13 +1,17 @@
-# Learn Config Schema
+# Schema
+
 <!-- DOCGEN START -->
-Voorgaand artikel [Learn Config](Learn-Config)  
-Hoofd artikel [Learn](Learn)  
+<nav class='doctop'>
+<a class='up' href='Learn-Config' title='Learn Config'></a>
+<a class='prev' href='Learn-Config-Get-started' title='Learn-Config-Get-started'></a>
+</nav>
 <!-- DOCGEN END -->
+
 
 <!-- CHAPTER START -->
 ## [Learn Config Schema Basics](Learn-Config-Schema-Basics)
 
-Learn Config Schema Basics [Lees verder...](Learn-Config-Schema-Basics)
+Toelichting [Lees verder...](Learn-Config-Schema-Basics)
 
 ## [Schema Item](Learn-Config-Schema-Item)
 
@@ -17,11 +21,11 @@ Toelichting [Lees verder...](Learn-Config-Schema-Item)
 
 Toelichting [Lees verder...](Learn-Config-Schema-Folder)
 
-## [Learn-Config-Schema-CRM](Learn-Config-Schema-CRM)
+## [CRM](Learn-Config-Schema-CRM)
 
 Array [Lees verder...](Learn-Config-Schema-CRM)
 
-## [Learn-Config-Schema-Enterprise](Learn-Config-Schema-Engineering)
+## [Engineering](Learn-Config-Schema-Engineering)
 
 Array [Lees verder...](Learn-Config-Schema-Engineering)
 

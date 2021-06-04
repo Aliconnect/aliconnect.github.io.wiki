@@ -1,10 +1,12 @@
 # HTTP Response codes
+
 <!-- DOCGEN START -->
-Volgend artikel [Learn Inline Documentation](Learn-Inline-Documentation)  
-Voorgaand artikel [Learn Coding Naming conventions](Learn-Coding-Naming-conventions)  
-Hoofd artikel [Develop-Learn](Develop-Learn)  
+<nav class='doctop'>
+<a class='up' href='Develop-Learn' title='Develop Learn'></a>
+<a class='prev' href='Learn-Coding-Naming-conventions' title='Learn-Coding-Naming-conventions'></a>
+<a class='next' href='Learn-Inline-Documentation' title='Learn-Inline-Documentation'></a>
+</nav>
 <!-- DOCGEN END -->
-HTTP Response codes
 
 # HTTP Response error codes
 - `400` : Bad Request

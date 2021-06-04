@@ -1,8 +1,11 @@
 # Develop-Javascript-Notification
+
 <!-- DOCGEN START -->
-Volgend artikel [Develop Javascript PDF to TXT](Develop-Javascript-PDF-to-TXT)  
-Voorgaand artikel [Develop Javascript Form Input Draw](Develop-Javascript-Form-Input-Draw)  
-Hoofd artikel [Develop](Develop)  
+<nav class='doctop'>
+<a class='up' href='Develop' title='Develop'></a>
+<a class='prev' href='Develop-Javascript-Form-Input-Draw' title='Develop-Javascript-Form-Input-Draw'></a>
+<a class='next' href='Develop-Javascript-PDF-to-TXT' title='Develop-Javascript-PDF-to-TXT'></a>
+</nav>
 <!-- DOCGEN END -->
 
 ```html

@@ -1,10 +1,12 @@
 # Setup AimNode SSL
+
 <!-- DOCGEN START -->
-Volgend artikel [Setup Windows Symbolic Links](Setup-Windows-Symbolic-Links)  
-Voorgaand artikel [Setup Windows Server SNMP Service](Setup-Windows-Server-SNMP-Service)  
-Hoofd artikel [Setup-Windows](Setup-Windows)  
+<nav class='doctop'>
+<a class='up' href='Setup-Windows' title='Setup-Windows'></a>
+<a class='prev' href='Setup-Windows-Server-SNMP-Service' title='Setup-Windows-Server-SNMP-Service'></a>
+<a class='next' href='Setup-Windows-Symbolic-Links' title='Setup-Windows-Symbolic-Links'></a>
+</nav>
 <!-- DOCGEN END -->
-# Setup Windows
 
 ## Aanvraag certificaat
 1. IIS

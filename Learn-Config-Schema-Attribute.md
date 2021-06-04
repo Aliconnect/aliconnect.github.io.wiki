@@ -1,9 +1,15 @@
 # Schema Attribute
+
 <!-- DOCGEN START -->
-Voorgaand artikel [Learn Config Schema Device](Learn-Config-Schema-Device)  
-Hoofd artikel [Learn-Config-Schema-Engineering](Learn-Config-Schema-Engineering)  
+<nav class='doctop'>
+<a class='up' href='Learn-Config-Schema-Engineering' title='Learn Config Schema Engineering'></a>
+<a class='prev' href='Learn-Config-Schema-Device' title='Learn Config Schema Device'></a>
+</nav>
 <!-- DOCGEN END -->
-Schema Attribute
+
+Toelichting
+
+# Coonfig
 
 ```yaml
 components:

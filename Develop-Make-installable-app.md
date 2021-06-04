@@ -1,10 +1,12 @@
 # Hoe maak ik de app installeerbaar
+
 <!-- DOCGEN START -->
-Volgend artikel [Develop PHP SOAP](Develop-PHP-SOAP)  
-Voorgaand artikel [Develop Location of files](Develop-Location-of-files)  
-Hoofd artikel [Develop](Develop)  
+<nav class='doctop'>
+<a class='up' href='Develop' title='Develop'></a>
+<a class='prev' href='Develop-Location-of-files' title='Develop-Location-of-files'></a>
+<a class='next' href='Develop-PHP-SOAP' title='Develop-PHP-SOAP'></a>
+</nav>
 <!-- DOCGEN END -->
-Voor het maken van een  Progressive Web App zijn een aantal vereiste
 
 - The web app is not already installed
 - Meets a user engagement heuristic

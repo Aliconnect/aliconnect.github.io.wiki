@@ -1,25 +1,31 @@
 # Learn
+
 <!-- DOCGEN START -->
-Volgend artikel [Develop](Develop)  
-Voorgaand artikel [Explore](Explore)  
-Hoofd artikel [Home](Home)  
+<nav class='doctop'>
+<a class='up' href='Home' title='Home'></a>
+<a class='prev' href='Explore' title='Explore'></a>
+<a class='next' href='Develop' title='Develop'></a>
+</nav>
 <!-- DOCGEN END -->
+
 
 <!-- CHAPTER START -->
 ## [Markdown](Learn-Markdown)
 
-Markdown is a way to style text on the web. You control the display of the document; formatting words as bold or italic, adding images, and creating lists are just a few of the things we can do with Markdown. Mostly, Markdown is just regular text with a few non-alphabetic characters thrown in, like `#` or `*`. [Lees verder...](Learn-Markdown)
+# Examples
+```
+It's very easy to make some words **bold** and other words *italic* with Markdown.
+You can even [link to Google!](http://google.com)
+```
+It's very easy to make some words **bold** and other words *italic* with Markdown.
+You can even [link to Google!](http://google.com) [Lees verder...](Learn-Markdown)
 
 ## [YAML Basics](Learn-YAML-Basics)
 
-For Ansible, nearly every YAML file starts with a list. Each item in the list is a list of key/value pairs, commonly called a “hash” or a “dictionary”. So, we need to know how to write lists and dictionaries in YAML. [Lees verder...](Learn-YAML-Basics)
+There’s another small quirk to YAML. All YAML files (regardless of their association with Ansible or not) can optionally begin with `---` and end with `...`. This is part of the YAML format and indicates the start and end of a document. [Lees verder...](Learn-YAML-Basics)
 
-## [Configuration Get Started](Learn-Config)
+## [Config](Learn-Config)
 
-# Client Information [Lees verder...](Learn-Config)
-
-## [Learn Config Schema](Learn-Config-Schema)
-
-Array [Lees verder...](Learn-Config-Schema)
+Array [Lees verder...](Learn-Config)
 
 <!-- CHAPTER END -->

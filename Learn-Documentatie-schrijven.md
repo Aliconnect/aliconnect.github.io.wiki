@@ -1,9 +1,11 @@
 # Hoe schrijf je documentatie
+
 <!-- DOCGEN START -->
-Voorgaand artikel [Learn Wiki Write document](Learn-Wiki-Write-document)  
-Hoofd artikel [Develop-Learn](Develop-Learn)  
+<nav class='doctop'>
+<a class='up' href='Develop-Learn' title='Develop Learn'></a>
+<a class='prev' href='Learn-Wiki-Write-document' title='Learn Wiki Write document'></a>
+</nav>
 <!-- DOCGEN END -->
-# Regels
 
 - We schrijven documentatie in een text formaat zodat deze gelezen kan worden platform onafhankelijk
 met een eenvoudige text editor en dus altijd te lezen. We schrijven dus niet in MS-Word.

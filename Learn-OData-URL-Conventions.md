@@ -1,9 +1,11 @@
 # Introduction
+
 <!-- DOCGEN START -->
-Voorgaand artikel [Learn OData Protocol](Learn-OData-Protocol)  
-Hoofd artikel [Learn-OData](Learn-OData)  
+<nav class='doctop'>
+<a class='up' href='Learn-OData' title='Learn OData'></a>
+<a class='prev' href='Learn-OData-Protocol' title='Learn OData Protocol'></a>
+</nav>
 <!-- DOCGEN END -->
-The [OData-JSON] document specifies the format of the resource representations that are exchanged using OData and the [OData-Protocol] document describes the actions that can be performed on the URLs (optionally constructed following the conventions defined in this document) embedded in those representations.
 
 Services are encouraged to follow the URL construction conventions defined in this specification when possible as consistency promotes an ecosystem of reusable client components and libraries.
 

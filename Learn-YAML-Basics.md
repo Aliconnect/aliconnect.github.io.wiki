@@ -1,10 +1,12 @@
 # YAML Basics
+
 <!-- DOCGEN START -->
-Volgend artikel [Learn Config](Learn-Config)  
-Voorgaand artikel [Learn Markdown](Learn-Markdown)  
-Hoofd artikel [Learn](Learn)  
+<nav class='doctop'>
+<a class='up' href='Learn' title='Learn'></a>
+<a class='prev' href='Learn-Markdown' title='Learn-Markdown'></a>
+<a class='next' href='Learn-Config' title='Learn Config'></a>
+</nav>
 <!-- DOCGEN END -->
-For Ansible, nearly every YAML file starts with a list. Each item in the list is a list of key/value pairs, commonly called a “hash” or a “dictionary”. So, we need to know how to write lists and dictionaries in YAML.
 
 There’s another small quirk to YAML. All YAML files (regardless of their association with Ansible or not) can optionally begin with `---` and end with `...`. This is part of the YAML format and indicates the start and end of a document.
 

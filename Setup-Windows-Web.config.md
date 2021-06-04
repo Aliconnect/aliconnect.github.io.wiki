@@ -1,29 +1,11 @@
 # Web.config
+
 <!-- DOCGEN START -->
-Voorgaand artikel [Setup Windows Symbolic Links](Setup-Windows-Symbolic-Links)  
-Hoofd artikel [Setup-Windows](Setup-Windows)  
+<nav class='doctop'>
+<a class='up' href='Setup-Windows' title='Setup-Windows'></a>
+<a class='prev' href='Setup-Windows-Symbolic-Links' title='Setup-Windows-Symbolic-Links'></a>
+</nav>
 <!-- DOCGEN END -->
-- `{CACHE_URL}` `http://dms.aliconnect.nl:80/js/dms.js`
-- `{DOCUMENT_ROOT}` `C:\\aliconnect\\webroot`
-- `{HTTP_URL}` `js/dms.js`
-- `{HTTP_HOST}` `dms.aliconnect.nl`
-- `{PATH_INFO}` `js/dms.js`
-- `{PATH_TRANSLATED}` `C:\\aliconnect\\webroot\\js\\dms.js`
-- `{QUERY_STRING}` `par1=1`
-- `{REQUEST_FILENAME}` `C:\\aliconnect\\webroot\\js\\dms.js`
-- `{REQUEST_URI}` `/js/dms.js`
-- `{SCRIPT_FILENAME}` `C:\\aliconnect\\webroot\\js\\dms.js`
-- `{SCRIPT_NAME}` `/js/dms.js`
-- `{SCRIPT_TRANSLATED}` `\\\\?\\C:\\aliconnect\\webroot\\js\\dms.js`
-- `{UNENCODED_URL}` `/js/dms.js`
-- `{URL}` `/js/dms.js`
-- `{URL_PATH_INFO}` ``
-- `{APP_POOL_ID}` `DefaultAppPool`
-- `{APPL_MD_PATH}` `LM/W3SVC/1/ROOT`
-- `{APPL_PHYSICAL_PATH}` `C:\\aliconnect\\webroot\\`
-- `{GATEWAY_INTERFACE}` `CGI/1.1`
-- `{SERVER_SOFTWARE}` `Microsoft-IIS/10.0`
-- `{SSI_EXEC_DISABLED}` ``
 
 # Web.config
 ```xml

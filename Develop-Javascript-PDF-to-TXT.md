@@ -1,10 +1,12 @@
 # PDF 2 TEXT
+
 <!-- DOCGEN START -->
-Volgend artikel [Develop Location of files](Develop-Location-of-files)  
-Voorgaand artikel [Develop Javascript Notification](Develop-Javascript-Notification)  
-Hoofd artikel [Develop](Develop)  
+<nav class='doctop'>
+<a class='up' href='Develop' title='Develop'></a>
+<a class='prev' href='Develop-Javascript-Notification' title='Develop-Javascript-Notification'></a>
+<a class='next' href='Develop-Location-of-files' title='Develop-Location-of-files'></a>
+</nav>
 <!-- DOCGEN END -->
-## Html
 
 ```html
 <!DOCTYPE html>

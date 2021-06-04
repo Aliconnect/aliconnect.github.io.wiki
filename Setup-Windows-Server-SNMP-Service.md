@@ -1,22 +1,12 @@
 # Setup Windows SNMP Service
+
 <!-- DOCGEN START -->
-Volgend artikel [Setup Windows Server SSL](Setup-Windows-Server-SSL)  
-Voorgaand artikel [Setup Windows Server IIS](Setup-Windows-Server-IIS)  
-Hoofd artikel [Setup-Windows](Setup-Windows)  
+<nav class='doctop'>
+<a class='up' href='Setup-Windows' title='Setup-Windows'></a>
+<a class='prev' href='Setup-Windows-Server-IIS' title='Setup-Windows-Server-IIS'></a>
+<a class='next' href='Setup-Windows-Server-SSL' title='Setup-Windows-Server-SSL'></a>
+</nav>
 <!-- DOCGEN END -->
-## Setup Windows Firewall
-1. Run `Windows`+`R`: `wf.msc`
-1. Setup binnenkomende berichten voor
-1. Aanmaken regel `SNMP`
-    1. `Protocollen en poorten`
-        1. Type protocol: `UDP`
-        1. Lokale poorten: `161, 162`
-        1. Externe poorten: `Alle Poorten`
-1. Selecteer `SNMP Service (UDP In)`
-1. Eigenschappen SNMP Service (UDP In)
-    1. Bereik
-        1. Lokaal IP-Adres: `Elk IP-adres`
-        1. Extern IP-Adres `Elk IP-adres`
 
 ## Windows Server 2012
 1. Run `Programmas en onderdelen`

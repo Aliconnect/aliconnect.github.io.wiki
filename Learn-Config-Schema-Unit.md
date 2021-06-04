@@ -1,9 +1,13 @@
 # Schema Unit
+
 <!-- DOCGEN START -->
-Volgend artikel [Learn Config Schema EquipmentModule](Learn-Config-Schema-EquipmentModule)  
-Voorgaand artikel [Learn Config Schema ProcessCell](Learn-Config-Schema-ProcessCell)  
-Hoofd artikel [Learn-Config-Schema-Engineering](Learn-Config-Schema-Engineering)  
+<nav class='doctop'>
+<a class='up' href='Learn-Config-Schema-Engineering' title='Learn Config Schema Engineering'></a>
+<a class='prev' href='Learn-Config-Schema-ProcessCell' title='Learn Config Schema ProcessCell'></a>
+<a class='next' href='Learn-Config-Schema-EquipmentModule' title='Learn Config Schema EquipmentModule'></a>
+</nav>
 <!-- DOCGEN END -->
+
 Toelichting
 
 # Configuration

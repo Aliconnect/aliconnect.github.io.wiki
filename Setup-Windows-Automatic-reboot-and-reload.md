@@ -1,10 +1,12 @@
 # Automatic reboot and reload control software
+
 <!-- DOCGEN START -->
-Volgend artikel [Setup Windows Server FTP](Setup-Windows-Server-FTP)  
-Voorgaand artikel [Setup Windows Auto start application](Setup-Windows-Auto-start-application)  
-Hoofd artikel [Setup-Windows](Setup-Windows)  
+<nav class='doctop'>
+<a class='up' href='Setup-Windows' title='Setup-Windows'></a>
+<a class='prev' href='Setup-Windows-Auto-start-application' title='Setup-Windows-Auto-start-application'></a>
+<a class='next' href='Setup-Windows-Server-FTP' title='Setup-Windows-Server-FTP'></a>
+</nav>
 <!-- DOCGEN END -->
-A node server or controller can be configured to load the control software at boot. Th controller can also be rebooted remotely so it wil load the most recent version of the software.
 
 ## Configure automatic donwload of software.
 

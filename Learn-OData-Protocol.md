@@ -1,15 +1,12 @@
 # Overview
+
 <!-- DOCGEN START -->
-Volgend artikel [Learn OData URL Conventions](Learn-OData-URL-Conventions)  
-Voorgaand artikel [Learn OData Protocol Details](Learn-OData-Protocol-Details)  
-Hoofd artikel [Learn-OData](Learn-OData)  
+<nav class='doctop'>
+<a class='up' href='Learn-OData' title='Learn OData'></a>
+<a class='prev' href='Learn-OData-Protocol-Details' title='Learn OData Protocol Details'></a>
+<a class='next' href='Learn-OData-URL-Conventions' title='Learn OData URL Conventions'></a>
+</nav>
 <!-- DOCGEN END -->
-- Metadata: a machine-readable description of the data model exposed by a particular service.
-- Data: sets of data entities and the relationships between them.
-- Querying: requesting that the service perform a set of filtering and other transformations to its data, then return the results.
-- Editing: creating, updating, and deleting data.
-- Operations: invoking custom logic
-- Vocabularies: attaching custom semantics
 
 The OData Protocol is different from other REST-based web service approaches in that it provides a uniform way to describe both the data and the data model. This improves semantic interoperability between systems and allows an ecosystem to emerge.
 
