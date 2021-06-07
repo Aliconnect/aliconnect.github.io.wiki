@@ -1,6 +1,6 @@
 # Develop PHP SOAP
 
-ArrayArrayArrayArrayArray
+ArrayArrayArrayArrayArrayArray
 Introductie
 
 # Build control application
@@ -45,4 +45,4 @@ die($result);
 ```
 
 
-ArrayArrayArrayArrayArray
+ArrayArrayArrayArrayArrayArray

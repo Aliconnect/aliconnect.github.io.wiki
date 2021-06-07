@@ -1,6 +1,6 @@
 # Schema Contact
 
-ArrayArrayArrayArrayArray
+ArrayArrayArrayArrayArrayArray
 # Derived from Item
 
 ```yaml
@@ -218,4 +218,4 @@ components:
 ```
 
 
-ArrayArrayArrayArrayArray
+ArrayArrayArrayArrayArrayArray
