@@ -5,6 +5,8 @@
 <a class='up' href='Home' title='Home'></a>
 <a class='next' href='Learn' title='Learn'></a>
 </nav>
+
+![Explore](img/Explore.png)
 <!-- DOCGEN END -->
 
 

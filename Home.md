@@ -11,6 +11,7 @@ Onze missie is om organisaties _efficiënter_ en _effectiever_ te laten samenwer
 <!-- CHAPTER START -->
 ## [Explore](Explore)
 
+[![Explore](img/Explore.png)](Explore)
 Array [Lees verder...](Explore)
 
 ## [Learn](Learn)
