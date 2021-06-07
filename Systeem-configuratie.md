@@ -1,11 +1,6 @@
 # Systeem configuratie
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Setup' title='Setup'></a>
-<a class='prev' href='Setup-Windows' title='Setup-Windows'></a>
-<a class='next' href='Tutorial' title='Tutorial'></a>
-</nav>
 <!-- DOCGEN END -->
 
 # Instellen locatie api data server

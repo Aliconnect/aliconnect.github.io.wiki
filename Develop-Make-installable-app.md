@@ -1,11 +1,6 @@
 # Hoe maak ik de app installeerbaar
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Develop' title='Develop'></a>
-<a class='prev' href='Develop-Location-of-files' title='Develop-Location-of-files'></a>
-<a class='next' href='Develop-PHP-SOAP' title='Develop-PHP-SOAP'></a>
-</nav>
 <!-- DOCGEN END -->
 
 - The web app is not already installed

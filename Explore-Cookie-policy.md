@@ -1,11 +1,6 @@
 # Cookiebeleid
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Explore' title='Explore'></a>
-<a class='prev' href='Explore-Privacy-policy' title='Explore-Privacy-policy'></a>
-<a class='next' href='Explore-Copyright-policy' title='Explore-Copyright-policy'></a>
-</nav>
 <!-- DOCGEN END -->
 
 Door onze Services te blijven bezoeken of gebruiken, stemt u in met ons gebruik van cookies en soortgelijke technologieën voor de doeleinden die we in dit beleid beschrijven.

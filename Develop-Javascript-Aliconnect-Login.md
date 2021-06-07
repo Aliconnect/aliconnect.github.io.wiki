@@ -1,11 +1,6 @@
 # Login Local
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Develop' title='Develop'></a>
-<a class='prev' href='Develop-Javascript-Aliconnect-Login-2' title='Develop-Javascript-Aliconnect-Login-2'></a>
-<a class='next' href='Develop-Javascript-Cloud-Mailer' title='Develop-Javascript-Cloud-Mailer'></a>
-</nav>
 <!-- DOCGEN END -->
 
 ```js

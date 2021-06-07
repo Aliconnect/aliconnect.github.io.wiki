@@ -1,10 +1,6 @@
 # Learn Config Schema Basics
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Learn-Config-Schema' title='Learn Config Schema'></a>
-<a class='next' href='Learn-Config-Schema-Item' title='Learn Config Schema Item'></a>
-</nav>
 <!-- DOCGEN END -->
 
 Toelichting

@@ -1,11 +1,6 @@
 # Roadmap
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Explore' title='Explore'></a>
-<a class='prev' href='Explore-Copyright-policy' title='Explore-Copyright-policy'></a>
-<a class='next' href='Explore-Changelog' title='Explore-Changelog'></a>
-</nav>
 <!-- DOCGEN END -->
 
 

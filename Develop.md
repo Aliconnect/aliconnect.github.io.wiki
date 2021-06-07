@@ -1,10 +1,6 @@
 # Develop
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Home' title='Home'></a>
-<a class='prev' href='Learn' title='Learn'></a>
-</nav>
 <!-- DOCGEN END -->
 
 

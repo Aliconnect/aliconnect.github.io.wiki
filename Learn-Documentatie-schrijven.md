@@ -1,10 +1,6 @@
 # Hoe schrijf je documentatie
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Develop-Learn' title='Develop Learn'></a>
-<a class='prev' href='Learn-Wiki-Write-document' title='Learn Wiki Write document'></a>
-</nav>
 <!-- DOCGEN END -->
 
 - We schrijven documentatie in een text formaat zodat deze gelezen kan worden platform onafhankelijk

@@ -1,11 +1,6 @@
 # Setup Windows SNMP Service
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Setup-Windows' title='Setup-Windows'></a>
-<a class='prev' href='Setup-Windows-Server-IIS' title='Setup-Windows-Server-IIS'></a>
-<a class='next' href='Setup-Windows-Server-SSL' title='Setup-Windows-Server-SSL'></a>
-</nav>
 <!-- DOCGEN END -->
 
 ## Windows Server 2012

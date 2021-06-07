@@ -1,11 +1,6 @@
 # Get started
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Develop' title='Develop'></a>
-<a class='prev' href='Develop-Make-installable-app' title='Develop-Make-installable-app'></a>
-<a class='next' href='Develop-PHP' title='Develop-PHP'></a>
-</nav>
 <!-- DOCGEN END -->
 
 # Build control application

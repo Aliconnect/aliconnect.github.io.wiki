@@ -1,11 +1,6 @@
 # PDF 2 TEXT
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Develop' title='Develop'></a>
-<a class='prev' href='Develop-Javascript-Notification' title='Develop-Javascript-Notification'></a>
-<a class='next' href='Develop-Location-of-files' title='Develop-Location-of-files'></a>
-</nav>
 <!-- DOCGEN END -->
 
 ```html

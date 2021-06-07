@@ -1,11 +1,6 @@
 # login
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Develop' title='Develop'></a>
-<a class='prev' href='Develop-Get-started' title='Develop Get started'></a>
-<a class='next' href='Develop-Javascript-Aliconnect-Login' title='Develop-Javascript-Aliconnect-Login'></a>
-</nav>
 <!-- DOCGEN END -->
 
   </script>

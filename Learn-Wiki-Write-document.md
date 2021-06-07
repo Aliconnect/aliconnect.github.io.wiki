@@ -1,11 +1,6 @@
 # How to write wiki documenten
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Develop-Learn' title='Develop Learn'></a>
-<a class='prev' href='Learn-RegEx' title='Learn RegEx'></a>
-<a class='next' href='Learn-Documentatie-schrijven' title='Learn Documentatie schrijven'></a>
-</nav>
 <!-- DOCGEN END -->
 
 Verwijzing naar bestanden in repositorie

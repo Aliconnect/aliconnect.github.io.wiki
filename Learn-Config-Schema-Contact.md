@@ -1,9 +1,6 @@
 # Schema Contact
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Learn-Config-Schema-CRM' title='Learn Config Schema CRM'></a>
-</nav>
 <!-- DOCGEN END -->
 
 # Derived from Item

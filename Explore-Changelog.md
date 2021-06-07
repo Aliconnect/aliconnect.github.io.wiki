@@ -1,11 +1,6 @@
 # Change Log
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Explore' title='Explore'></a>
-<a class='prev' href='Explore-Roadmap' title='Explore-Roadmap'></a>
-<a class='next' href='Explore-Development-issues' title='Explore-Development-issues'></a>
-</nav>
 <!-- DOCGEN END -->
 
 # 2020/08

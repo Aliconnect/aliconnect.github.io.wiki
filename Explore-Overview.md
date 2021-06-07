@@ -1,10 +1,6 @@
 # Overview
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Explore' title='Explore'></a>
-<a class='next' href='Explore-Terms-of-use' title='Explore-Terms-of-use'></a>
-</nav>
 <!-- DOCGEN END -->
 
 

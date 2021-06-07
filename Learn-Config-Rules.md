@@ -1,11 +1,6 @@
 # YAML Rule Configuration
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Develop-Learn' title='Develop Learn'></a>
-<a class='prev' href='Learn-Config-Import-Excel' title='Learn-Config-Import-Excel'></a>
-<a class='next' href='Learn-Coding-Naming-conventions' title='Learn-Coding-Naming-conventions'></a>
-</nav>
 <!-- DOCGEN END -->
 
 YAML Rule Configuration

@@ -1,10 +1,6 @@
 # Create Excel web API import
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Develop-Learn' title='Develop Learn'></a>
-<a class='next' href='Learn-Config-Rules' title='Learn-Config-Rules'></a>
-</nav>
 <!-- DOCGEN END -->
 
 ## Create API call URL

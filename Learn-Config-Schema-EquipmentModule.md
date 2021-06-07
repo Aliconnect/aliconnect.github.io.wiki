@@ -1,11 +1,6 @@
 # Schema EquipmentModule
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Learn-Config-Schema-Engineering' title='Learn Config Schema Engineering'></a>
-<a class='prev' href='Learn-Config-Schema-Unit' title='Learn Config Schema Unit'></a>
-<a class='next' href='Learn-Config-Schema-ControlModule' title='Learn Config Schema ControlModule'></a>
-</nav>
 <!-- DOCGEN END -->
 
 Toelichting

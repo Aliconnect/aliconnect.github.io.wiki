@@ -1,11 +1,6 @@
 # Schema Item
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Learn-Config-Schema' title='Learn Config Schema'></a>
-<a class='prev' href='Learn-Config-Schema-Basics' title='Learn Config Schema Basics'></a>
-<a class='next' href='Learn-Config-Schema-Folder' title='Learn Config Schema Folder'></a>
-</nav>
 <!-- DOCGEN END -->
 
 Toelichting

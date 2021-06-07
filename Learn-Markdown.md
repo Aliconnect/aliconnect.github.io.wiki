@@ -1,10 +1,6 @@
 # Markdown
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Learn' title='Learn'></a>
-<a class='next' href='Learn-YAML-Basics' title='Learn-YAML-Basics'></a>
-</nav>
 <!-- DOCGEN END -->
 
 # Examples

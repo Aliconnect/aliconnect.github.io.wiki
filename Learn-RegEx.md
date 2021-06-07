@@ -1,11 +1,6 @@
 # Regex
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Develop-Learn' title='Develop Learn'></a>
-<a class='prev' href='Learn-Open-SSL' title='Learn Open SSL'></a>
-<a class='next' href='Learn-Wiki-Write-document' title='Learn Wiki Write document'></a>
-</nav>
 <!-- DOCGEN END -->
 
 # Special Characters

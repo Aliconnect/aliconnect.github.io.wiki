@@ -1,11 +1,6 @@
 # Gebruikersvoorwaarden
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Explore' title='Explore'></a>
-<a class='prev' href='Explore-Overview' title='Explore-Overview'></a>
-<a class='next' href='Explore-Privacy-policy' title='Explore-Privacy-policy'></a>
-</nav>
 <!-- DOCGEN END -->
 
 # Contract

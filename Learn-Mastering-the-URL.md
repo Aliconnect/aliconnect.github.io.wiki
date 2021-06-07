@@ -1,11 +1,6 @@
 # Basic request
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Develop-Learn' title='Develop Learn'></a>
-<a class='prev' href='Learn-JSON-Web-Token-JWT' title='Learn-JSON-Web-Token-JWT'></a>
-<a class='next' href='Learn-OData' title='Learn OData'></a>
-</nav>
 <!-- DOCGEN END -->
 
 url object

@@ -1,11 +1,6 @@
 # Learn OData
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Develop-Learn' title='Develop Learn'></a>
-<a class='prev' href='Learn-Mastering-the-URL' title='Learn-Mastering-the-URL'></a>
-<a class='next' href='Learn-Open-API-Standard' title='Learn Open API Standard'></a>
-</nav>
 <!-- DOCGEN END -->
 
 Toelichting Learn-OData

@@ -1,10 +1,6 @@
 # Develop Learn
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Develop' title='Develop'></a>
-<a class='next' href='Develop-Get-started' title='Develop Get started'></a>
-</nav>
 <!-- DOCGEN END -->
 
 Toelichting

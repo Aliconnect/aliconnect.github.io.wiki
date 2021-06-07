@@ -1,11 +1,6 @@
 # Learn-Coding-Naming-conventions
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Develop-Learn' title='Develop Learn'></a>
-<a class='prev' href='Learn-Config-Rules' title='Learn-Config-Rules'></a>
-<a class='next' href='Learn-HTTP-Error-Codes' title='Learn-HTTP-Error-Codes'></a>
-</nav>
 <!-- DOCGEN END -->
 
 # Requirements

@@ -1,11 +1,6 @@
 # Setup-Windows
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Setup' title='Setup'></a>
-<a class='prev' href='Setup-Office-Word-Web-app' title='Setup-Office-Word-Web-app'></a>
-<a class='next' href='Systeem-configuratie' title='Systeem-configuratie'></a>
-</nav>
 <!-- DOCGEN END -->
 
 Toelichting Setup-Windows

@@ -1,10 +1,6 @@
 # Basic Tutorial
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Learn-OData' title='Learn OData'></a>
-<a class='next' href='Learn-OData-JSON-Format' title='Learn OData JSON Format'></a>
-</nav>
 <!-- DOCGEN END -->
 
 

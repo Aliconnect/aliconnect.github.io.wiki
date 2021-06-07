@@ -1,10 +1,6 @@
 # Schema
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Learn-Config' title='Learn Config'></a>
-<a class='prev' href='Learn-Config-Get-started' title='Learn-Config-Get-started'></a>
-</nav>
 <!-- DOCGEN END -->
 
 

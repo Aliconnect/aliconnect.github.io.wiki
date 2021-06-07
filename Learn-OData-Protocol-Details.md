@@ -1,11 +1,6 @@
 # Extend aim
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Learn-OData' title='Learn OData'></a>
-<a class='prev' href='Learn-OData-Object-ID-Definition' title='Learn OData Object ID Definition'></a>
-<a class='next' href='Learn-OData-Protocol' title='Learn OData Protocol'></a>
-</nav>
 <!-- DOCGEN END -->
 
 

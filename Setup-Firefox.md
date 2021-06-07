@@ -1,11 +1,6 @@
 # Setup Firefox
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Setup' title='Setup'></a>
-<a class='prev' href='Setup-Development-Workstation' title='Setup-Development-Workstation'></a>
-<a class='next' href='Setup-Office-PC' title='Setup-Office-PC'></a>
-</nav>
 <!-- DOCGEN END -->
 
 1. Visit `about:config` on your browser then search for `network.dns.native-is-localhost`

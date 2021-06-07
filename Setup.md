@@ -1,10 +1,6 @@
 # Setup
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Develop' title='Develop'></a>
-<a class='prev' href='Develop-PHP' title='Develop-PHP'></a>
-</nav>
 <!-- DOCGEN END -->
 
 

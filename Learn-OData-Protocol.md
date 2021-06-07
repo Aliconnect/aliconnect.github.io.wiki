@@ -1,11 +1,6 @@
 # Overview
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Learn-OData' title='Learn OData'></a>
-<a class='prev' href='Learn-OData-Protocol-Details' title='Learn OData Protocol Details'></a>
-<a class='next' href='Learn-OData-URL-Conventions' title='Learn OData URL Conventions'></a>
-</nav>
 <!-- DOCGEN END -->
 
 The OData Protocol is different from other REST-based web service approaches in that it provides a uniform way to describe both the data and the data model. This improves semantic interoperability between systems and allows an ecosystem to emerge.

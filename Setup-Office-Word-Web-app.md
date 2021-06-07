@@ -1,11 +1,6 @@
 # Create Word web add-in
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Setup' title='Setup'></a>
-<a class='prev' href='Setup-Office-PC' title='Setup-Office-PC'></a>
-<a class='next' href='Setup-Windows' title='Setup-Windows'></a>
-</nav>
 <!-- DOCGEN END -->
 
 ## Maak een gedeelde werkmap

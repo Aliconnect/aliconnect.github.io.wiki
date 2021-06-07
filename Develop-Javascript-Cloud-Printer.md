@@ -1,11 +1,6 @@
 # Javascript Cloud Printer
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Develop' title='Develop'></a>
-<a class='prev' href='Develop-Javascript-Cloud-Mailer' title='Develop-Javascript-Cloud-Mailer'></a>
-<a class='next' href='Develop-Javascript-Form-Input-Draw' title='Develop-Javascript-Form-Input-Draw'></a>
-</nav>
 <!-- DOCGEN END -->
 
 

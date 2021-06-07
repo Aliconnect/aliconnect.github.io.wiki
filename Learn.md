@@ -1,11 +1,6 @@
 # Learn
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Home' title='Home'></a>
-<a class='prev' href='Explore' title='Explore'></a>
-<a class='next' href='Develop' title='Develop'></a>
-</nav>
 <!-- DOCGEN END -->
 
 

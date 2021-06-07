@@ -1,10 +1,6 @@
 # Config Schema Enterprise
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Learn-Config-Schema-Engineering' title='Learn Config Schema Engineering'></a>
-<a class='next' href='Learn-Config-Schema-Site' title='Learn Config Schema Site'></a>
-</nav>
 <!-- DOCGEN END -->
 
 Toelichting

@@ -1,11 +1,6 @@
 # Javascript Cloud Mailer
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Develop' title='Develop'></a>
-<a class='prev' href='Develop-Javascript-Aliconnect-Login' title='Develop-Javascript-Aliconnect-Login'></a>
-<a class='next' href='Develop-Javascript-Cloud-Printer' title='Develop-Javascript-Cloud-Printer'></a>
-</nav>
 <!-- DOCGEN END -->
 
 ```html

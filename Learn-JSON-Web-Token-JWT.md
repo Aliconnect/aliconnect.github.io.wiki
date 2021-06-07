@@ -1,11 +1,6 @@
 # JSON Web Token JWT
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Develop-Learn' title='Develop Learn'></a>
-<a class='prev' href='Learn-JSON-Javascript-Object-Notation-Schema' title='Learn-JSON-Javascript-Object-Notation-Schema'></a>
-<a class='next' href='Learn-Mastering-the-URL' title='Learn-Mastering-the-URL'></a>
-</nav>
 <!-- DOCGEN END -->
 
    The "iss" (issuer) claim identifies the principal that issued the

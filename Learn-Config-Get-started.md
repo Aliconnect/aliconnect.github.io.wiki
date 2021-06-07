@@ -1,10 +1,6 @@
 # Get Started
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Learn-Config' title='Learn Config'></a>
-<a class='next' href='Learn-Config-Schema' title='Learn Config Schema'></a>
-</nav>
 <!-- DOCGEN END -->
 
 

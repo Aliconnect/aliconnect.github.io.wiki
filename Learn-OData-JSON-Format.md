@@ -1,11 +1,6 @@
 # OData JSON Format
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Learn-OData' title='Learn OData'></a>
-<a class='prev' href='Learn-OData-Basics' title='Learn OData Basics'></a>
-<a class='next' href='Learn-OData-Object-ID-Definition' title='Learn OData Object ID Definition'></a>
-</nav>
 <!-- DOCGEN END -->
 
 - a single primitive value

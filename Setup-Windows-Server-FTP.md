@@ -1,11 +1,6 @@
 # Setup AimNode FTP
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Setup-Windows' title='Setup-Windows'></a>
-<a class='prev' href='Setup-Windows-Automatic-reboot-and-reload' title='Setup-Windows-Automatic-reboot-and-reload'></a>
-<a class='next' href='Setup-Windows-Server-IIS' title='Setup-Windows-Server-IIS'></a>
-</nav>
 <!-- DOCGEN END -->
 
 ## Setup Windows FTP gebruiker

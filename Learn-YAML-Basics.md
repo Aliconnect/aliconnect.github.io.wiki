@@ -1,11 +1,6 @@
 # YAML Basics
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Learn' title='Learn'></a>
-<a class='prev' href='Learn-Markdown' title='Learn-Markdown'></a>
-<a class='next' href='Learn-Config' title='Learn Config'></a>
-</nav>
 <!-- DOCGEN END -->
 
 There’s another small quirk to YAML. All YAML files (regardless of their association with Ansible or not) can optionally begin with `---` and end with `...`. This is part of the YAML format and indicates the start and end of a document.

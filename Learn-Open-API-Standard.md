@@ -1,11 +1,6 @@
 # Open API Standard 3.0
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Develop-Learn' title='Develop Learn'></a>
-<a class='prev' href='Learn-OData' title='Learn OData'></a>
-<a class='next' href='Learn-Open-SSL' title='Learn Open SSL'></a>
-</nav>
 <!-- DOCGEN END -->
 
 ### Swagger editor example

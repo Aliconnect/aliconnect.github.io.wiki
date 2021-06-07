@@ -1,11 +1,6 @@
 # HTTP Response codes
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Develop-Learn' title='Develop Learn'></a>
-<a class='prev' href='Learn-Coding-Naming-conventions' title='Learn-Coding-Naming-conventions'></a>
-<a class='next' href='Learn-Inline-Documentation' title='Learn-Inline-Documentation'></a>
-</nav>
 <!-- DOCGEN END -->
 
 # HTTP Response error codes

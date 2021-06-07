@@ -1,10 +1,6 @@
 # Web.config
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-<a class='up' href='Setup-Windows' title='Setup-Windows'></a>
-<a class='prev' href='Setup-Windows-Symbolic-Links' title='Setup-Windows-Symbolic-Links'></a>
-</nav>
 <!-- DOCGEN END -->
 
 # Web.config

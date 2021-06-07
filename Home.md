@@ -1,8 +1,6 @@
 # Welkom
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
-</nav>
 
 ![Welkom](img/Home.png)
 <!-- DOCGEN END -->
