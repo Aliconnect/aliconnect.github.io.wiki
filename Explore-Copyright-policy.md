@@ -13,18 +13,6 @@ Vul ons online formulier in om contact op te nemen met de auteursrechtenagent va
 
 Of neem per post contact met ons op:
 
-Aliconnect Corporation
-
-ATTN: Copyright Agent
-
-Legal Department
-
-1000 West Maude Avenue
-
-Sunnyvale, CA 94085
-
-USA
-
 Tegenkennisgeving:
 
 Als u er van bent overtuigd dat een kennisgeving van een schending van auteursrechten incorrect werd ingediend tegen u, kunt u een tegenkennisgeving indienen overeenkomstig secties 512(g)(2) en (3) van de Digital Millennium Copyright Act. U kunt het formulier Tegenkennisgeving van inbreuk op auteursrechten indienen of anderszins een schriftelijk bericht aanleveren met de volgende informatie:
@@ -51,6 +39,4 @@ Beleid inzake misleidende profielen van Aliconnect
 
 Opmerking inzake content van Associated Press op Aliconnect: tekst, foto’s, afbeeldingen, audio en/of videomateriaal van Associated Press mag niet worden gepubliceerd, uitgezonden, herschreven voor uitzending of publicatie, of rechtstreeks of indirect opnieuw worden gedistribueerd via enig medium. Noch deze AP-materialen noch enig deel hiervan mogen worden opgeslagen op een computer, behalve voor persoonlijk, niet-commercieel gebruik. Gebruikers mogen substantiële delen van de AP-materialen op deze website niet downloaden of reproduceren. AP zal niet aansprakelijk worden gesteld voor vertragingen, onnauwkeurigheden, fouten of omissies met betrekking tot content of de verzending of bezorging hiervan, of schade die hieruit volgt.
 
-
 <!-- DOCGEN START --><nav class='doctop'><a href='Explore-Cookie-policy' class='prev'><span>←</span> <small>Explore-Cookie-policy</small></a><span> | </span><a href='Explore-Roadmap' class='next'><small>Explore-Roadmap</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
