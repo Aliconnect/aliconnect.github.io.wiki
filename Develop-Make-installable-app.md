@@ -1,12 +1,6 @@
 # Hoe maak ik de app installeerbaar
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Develop-Location-of-files'><span>←</span> <small>Develop Location of files</small></a>
-&nbsp
-<a href='Develop-PHP' style='float:right;'><small>Develop PHP</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Develop-Location-of-files' class='prev'><span>←</span> <small>Develop Location of files</small></a><span> | </span><a href='Develop-PHP' class='next'><small>Develop PHP</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 - The web app is not already installed
@@ -58,11 +52,5 @@ openemen bestand `/sw.js`
 ```
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Develop-Location-of-files'><span>←</span> <small>Develop Location of files</small></a>
-&nbsp
-<a href='Develop-PHP' style='float:right;'><small>Develop PHP</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Develop-Location-of-files' class='prev'><span>←</span> <small>Develop Location of files</small></a><span> | </span><a href='Develop-PHP' class='next'><small>Develop PHP</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

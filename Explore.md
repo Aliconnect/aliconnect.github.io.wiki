@@ -1,11 +1,6 @@
 # Explore
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-&nbsp
-<a href='Learn' style='float:right;'><small>Learn</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn' class='next'><small>Learn</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 Uitleg over explore
 <!-- DOCGEN START CHAPTER -->
@@ -47,10 +42,5 @@ Introductie [Lees verder...](Explore-Changelog)
 
 Introductie TODO [Lees verder...](Explore-Development-issues)
 
-<!-- CHAPTER DOCGEN END --><!-- DOCGEN START -->
-<nav class='doctop'>
-&nbsp
-<a href='Learn' style='float:right;'><small>Learn</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- CHAPTER DOCGEN END --><!-- DOCGEN START --><nav class='doctop'><a href='Learn' class='next'><small>Learn</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

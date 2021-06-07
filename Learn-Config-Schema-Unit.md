@@ -1,12 +1,6 @@
 # Schema Unit
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Config-Schema-ProcessCell'><span>←</span> <small>Learn Config Schema ProcessCell</small></a>
-&nbsp
-<a href='Learn-Config-Schema-EquipmentModule' style='float:right;'><small>Learn Config Schema EquipmentModule</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-ProcessCell' class='prev'><span>←</span> <small>Learn Config Schema ProcessCell</small></a><span> | </span><a href='Learn-Config-Schema-EquipmentModule' class='next'><small>Learn Config Schema EquipmentModule</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 Toelichting
@@ -23,11 +17,5 @@ components:
 ```
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Config-Schema-ProcessCell'><span>←</span> <small>Learn Config Schema ProcessCell</small></a>
-&nbsp
-<a href='Learn-Config-Schema-EquipmentModule' style='float:right;'><small>Learn Config Schema EquipmentModule</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-ProcessCell' class='prev'><span>←</span> <small>Learn Config Schema ProcessCell</small></a><span> | </span><a href='Learn-Config-Schema-EquipmentModule' class='next'><small>Learn Config Schema EquipmentModule</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

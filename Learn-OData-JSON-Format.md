@@ -1,12 +1,6 @@
 # OData JSON Format
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-OData-Basics'><span>←</span> <small>Learn OData Basics</small></a>
-&nbsp
-<a href='Learn-OData-Object-ID-Definition' style='float:right;'><small>Learn OData Object ID Definition</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-OData-Basics' class='prev'><span>←</span> <small>Learn OData Basics</small></a><span> | </span><a href='Learn-OData-Object-ID-Definition' class='next'><small>Learn OData Object ID Definition</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 - a single primitive value
@@ -2593,11 +2587,5 @@ This section is provided as a service to the application developers, information
 For JSON-relevant security implications please cf. at least the relevant subsections of [RFC8259] as starting point.
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-OData-Basics'><span>←</span> <small>Learn OData Basics</small></a>
-&nbsp
-<a href='Learn-OData-Object-ID-Definition' style='float:right;'><small>Learn OData Object ID Definition</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-OData-Basics' class='prev'><span>←</span> <small>Learn OData Basics</small></a><span> | </span><a href='Learn-OData-Object-ID-Definition' class='next'><small>Learn OData Object ID Definition</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

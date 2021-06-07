@@ -1,12 +1,6 @@
 # Create Word web add-in
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Setup-Office-PC'><span>←</span> <small>Setup Office PC</small></a>
-&nbsp
-<a href='Setup-Windows' style='float:right;'><small>Setup Windows</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Office-PC' class='prev'><span>←</span> <small>Setup Office PC</small></a><span> | </span><a href='Setup-Windows' class='next'><small>Setup Windows</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 Introductie Word web add-in
@@ -225,11 +219,5 @@ try {
 ```
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Setup-Office-PC'><span>←</span> <small>Setup Office PC</small></a>
-&nbsp
-<a href='Setup-Windows' style='float:right;'><small>Setup Windows</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Office-PC' class='prev'><span>←</span> <small>Setup Office PC</small></a><span> | </span><a href='Setup-Windows' class='next'><small>Setup Windows</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

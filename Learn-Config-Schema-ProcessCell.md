@@ -1,12 +1,6 @@
 # Schema ProcessCell
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Config-Schema-Area'><span>←</span> <small>Learn Config Schema Area</small></a>
-&nbsp
-<a href='Learn-Config-Schema-Unit' style='float:right;'><small>Learn Config Schema Unit</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-Area' class='prev'><span>←</span> <small>Learn Config Schema Area</small></a><span> | </span><a href='Learn-Config-Schema-Unit' class='next'><small>Learn Config Schema Unit</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 Schema ProcessCell
 
@@ -22,11 +16,5 @@ components:
 ```
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Config-Schema-Area'><span>←</span> <small>Learn Config Schema Area</small></a>
-&nbsp
-<a href='Learn-Config-Schema-Unit' style='float:right;'><small>Learn Config Schema Unit</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-Area' class='prev'><span>←</span> <small>Learn Config Schema Area</small></a><span> | </span><a href='Learn-Config-Schema-Unit' class='next'><small>Learn Config Schema Unit</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

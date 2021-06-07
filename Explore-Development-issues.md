@@ -1,11 +1,6 @@
 # TODO
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Explore-Changelog'><span>←</span> <small>Explore-Changelog</small></a>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Explore-Changelog' class='prev'><span>←</span> <small>Explore-Changelog</small></a></nav><!-- DOCGEN END -->
 
 
 Introductie TODO
@@ -257,10 +252,5 @@ https://aliconnect.nl/?request_type=docbuild
   ```
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Explore-Changelog'><span>←</span> <small>Explore-Changelog</small></a>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Explore-Changelog' class='prev'><span>←</span> <small>Explore-Changelog</small></a></nav><!-- DOCGEN END -->
 

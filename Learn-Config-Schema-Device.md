@@ -1,12 +1,6 @@
 # Schema Device
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Config-Schema-ControlIO'><span>←</span> <small>Learn Config Schema ControlIO</small></a>
-&nbsp
-<a href='Learn-Config-Schema-Attribute' style='float:right;'><small>Learn Config Schema Attribute</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-ControlIO' class='prev'><span>←</span> <small>Learn Config Schema ControlIO</small></a><span> | </span><a href='Learn-Config-Schema-Attribute' class='next'><small>Learn Config Schema Attribute</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 Toelichting
@@ -22,11 +16,5 @@ components:
 ```
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Config-Schema-ControlIO'><span>←</span> <small>Learn Config Schema ControlIO</small></a>
-&nbsp
-<a href='Learn-Config-Schema-Attribute' style='float:right;'><small>Learn Config Schema Attribute</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-ControlIO' class='prev'><span>←</span> <small>Learn Config Schema ControlIO</small></a><span> | </span><a href='Learn-Config-Schema-Attribute' class='next'><small>Learn Config Schema Attribute</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

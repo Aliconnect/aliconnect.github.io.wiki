@@ -1,11 +1,6 @@
 # Hoe schrijf je documentatie
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Wiki-Write-document'><span>←</span> <small>Learn Wiki Write document</small></a>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Wiki-Write-document' class='prev'><span>←</span> <small>Learn Wiki Write document</small></a></nav><!-- DOCGEN END -->
 
 
 - We schrijven documentatie in een text formaat zodat deze gelezen kan worden platform onafhankelijk
@@ -17,10 +12,5 @@ met een eenvoudige text editor en dus altijd te lezen. We schrijven dus niet in 
 - documentatie in het project is altijd geschreven in een `README.md` bestand
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Wiki-Write-document'><span>←</span> <small>Learn Wiki Write document</small></a>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Wiki-Write-document' class='prev'><span>←</span> <small>Learn Wiki Write document</small></a></nav><!-- DOCGEN END -->
 

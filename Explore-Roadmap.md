@@ -1,12 +1,6 @@
 # Roadmap
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Explore-Copyright-policy'><span>←</span> <small>Explore-Copyright-policy</small></a>
-&nbsp
-<a href='Explore-Changelog' style='float:right;'><small>Explore-Changelog</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Explore-Copyright-policy' class='prev'><span>←</span> <small>Explore-Copyright-policy</small></a><span> | </span><a href='Explore-Changelog' class='next'><small>Explore-Changelog</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 Introductie
@@ -312,11 +306,5 @@ setup
 1. URL Rewrite installeren, zoeken, add, install, accept
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Explore-Copyright-policy'><span>←</span> <small>Explore-Copyright-policy</small></a>
-&nbsp
-<a href='Explore-Changelog' style='float:right;'><small>Explore-Changelog</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Explore-Copyright-policy' class='prev'><span>←</span> <small>Explore-Copyright-policy</small></a><span> | </span><a href='Explore-Changelog' class='next'><small>Explore-Changelog</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

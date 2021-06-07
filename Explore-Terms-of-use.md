@@ -1,12 +1,6 @@
 # Gebruikersvoorwaarden
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Explore-Overview'><span>←</span> <small>Explore-Overview</small></a>
-&nbsp
-<a href='Explore-Privacy-policy' style='float:right;'><small>Explore-Privacy-policy</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Explore-Overview' class='prev'><span>←</span> <small>Explore-Overview</small></a><span> | </span><a href='Explore-Privacy-policy' class='next'><small>Explore-Privacy-policy</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 Wanneer u onze Services gebruikt, stemt u in met al deze voorwaarden. Op uw gebruik van onze Services zijn ook ons Cookiebeleid en ons Privacybeleid van toepassing. Hierin wordt beschreven hoe we uw persoonlijke gegevens verzamelen, gebruiken, delen en opslaan.
 
@@ -297,11 +291,5 @@ Onze contactgegevens. Ons Helpcentrum bevat ook informatie over onze Services.
 Indien u algemene vragen hebt, kunt u online contact met ons opnemen. Voor juridische kennisgevingen of betekening van dagvaardigingen kunt u schrijven naar deze adressen.
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Explore-Overview'><span>←</span> <small>Explore-Overview</small></a>
-&nbsp
-<a href='Explore-Privacy-policy' style='float:right;'><small>Explore-Privacy-policy</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Explore-Overview' class='prev'><span>←</span> <small>Explore-Overview</small></a><span> | </span><a href='Explore-Privacy-policy' class='next'><small>Explore-Privacy-policy</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

@@ -1,12 +1,6 @@
 # What Are Symbolic Links?
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Setup-Windows-Server-SSL'><span>←</span> <small>Setup Windows Server SSL</small></a>
-&nbsp
-<a href='Setup-Windows-Web.config' style='float:right;'><small>Setup Windows Web.config</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Server-SSL' class='prev'><span>←</span> <small>Setup Windows Server SSL</small></a><span> | </span><a href='Setup-Windows-Web.config' class='next'><small>Setup Windows Web.config</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 This trick can be used for all sorts of things, including syncing any folder with programs like Dropbox, Google Drive, and OneDrive.
@@ -55,11 +49,5 @@ How to Delete Symbolic Links
 To get rid of a symbolic link, you can simply delete it like you would any other file or directory. Just be careful to delete the link itself rather than the file or directory it’s linking to.
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Setup-Windows-Server-SSL'><span>←</span> <small>Setup Windows Server SSL</small></a>
-&nbsp
-<a href='Setup-Windows-Web.config' style='float:right;'><small>Setup Windows Web.config</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Server-SSL' class='prev'><span>←</span> <small>Setup Windows Server SSL</small></a><span> | </span><a href='Setup-Windows-Web.config' class='next'><small>Setup Windows Web.config</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

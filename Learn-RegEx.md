@@ -1,12 +1,6 @@
 # Regex
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Open-SSL'><span>←</span> <small>Learn Open SSL</small></a>
-&nbsp
-<a href='Learn-Wiki-Write-document' style='float:right;'><small>Learn Wiki Write document</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Open-SSL' class='prev'><span>←</span> <small>Learn Open SSL</small></a><span> | </span><a href='Learn-Wiki-Write-document' class='next'><small>Learn Wiki Write document</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 Introductie
@@ -36,11 +30,5 @@ Introductie
 - `\c`: matches any character that may occur after the first character in an XML name.
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Open-SSL'><span>←</span> <small>Learn Open SSL</small></a>
-&nbsp
-<a href='Learn-Wiki-Write-document' style='float:right;'><small>Learn Wiki Write document</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Open-SSL' class='prev'><span>←</span> <small>Learn Open SSL</small></a><span> | </span><a href='Learn-Wiki-Write-document' class='next'><small>Learn Wiki Write document</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

@@ -1,11 +1,6 @@
 # Engineering
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Config-Schema-CRM'><span>←</span> <small>Learn Config Schema CRM</small></a>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-CRM' class='prev'><span>←</span> <small>Learn Config Schema CRM</small></a></nav><!-- DOCGEN END -->
 
 
 <!-- DOCGEN START CHAPTER -->
@@ -61,10 +56,5 @@ Toelichting [Lees verder...](Learn-Config-Schema-Device)
 
 Toelichting [Lees verder...](Learn-Config-Schema-Attribute)
 
-<!-- CHAPTER DOCGEN END --><!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Config-Schema-CRM'><span>←</span> <small>Learn Config Schema CRM</small></a>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
+<!-- CHAPTER DOCGEN END --><!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-CRM' class='prev'><span>←</span> <small>Learn Config Schema CRM</small></a></nav><!-- DOCGEN END -->
 

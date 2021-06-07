@@ -1,11 +1,6 @@
 # Learn Config Schema Basics
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-&nbsp
-<a href='Learn-Config-Schema-Item' style='float:right;'><small>Learn Config Schema Item</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-Item' class='next'><small>Learn Config Schema Item</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 Toelichting
@@ -121,10 +116,5 @@ aim().schemas('Contact1', {
 ```
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-&nbsp
-<a href='Learn-Config-Schema-Item' style='float:right;'><small>Learn Config Schema Item</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-Item' class='next'><small>Learn Config Schema Item</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

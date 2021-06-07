@@ -1,12 +1,6 @@
 # Develop PHP SOAP
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
-
-
+ArrayArrayArrayArrayArray
 Introductie
 
 # Build control application
@@ -51,9 +45,4 @@ die($result);
 ```
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
-
+ArrayArrayArrayArrayArray

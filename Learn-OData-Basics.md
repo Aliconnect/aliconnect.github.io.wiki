@@ -1,11 +1,6 @@
 # Basic Tutorial
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-&nbsp
-<a href='Learn-OData-JSON-Format' style='float:right;'><small>Learn OData JSON Format</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-OData-JSON-Format' class='next'><small>Learn OData JSON Format</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 The Open Data Protocol (OData) is a data access protocol built on core protocols like HTTP and commonly accepted methodologies like REST for the web. There are various kinds of libraries and tools can be used to consume OData services. But for beginners and those who want to write their own libraries, the pure HTTP requests and responses are also very important. This documentation will not cover every feature details for OData V4 services but will try to cover various typical scenarios. If you want to have a more detailed understanding, please refer to OData Documentation.
 
@@ -970,10 +965,5 @@ HTTP/1.1 204 No Content
 ![Profile](images/mvankampen.jpg) <br> Max van Kampen <br> CEO, Founder, Alicon, Aliconnect <br> [max.van.kampen@alicon.nl](mailto:max.van.kampen@alicon.nl)
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-&nbsp
-<a href='Learn-OData-JSON-Format' style='float:right;'><small>Learn OData JSON Format</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-OData-JSON-Format' class='next'><small>Learn OData JSON Format</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

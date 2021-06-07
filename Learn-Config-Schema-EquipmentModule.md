@@ -1,12 +1,6 @@
 # Schema EquipmentModule
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Config-Schema-Unit'><span>←</span> <small>Learn Config Schema Unit</small></a>
-&nbsp
-<a href='Learn-Config-Schema-ControlModule' style='float:right;'><small>Learn Config Schema ControlModule</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-Unit' class='prev'><span>←</span> <small>Learn Config Schema Unit</small></a><span> | </span><a href='Learn-Config-Schema-ControlModule' class='next'><small>Learn Config Schema ControlModule</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 Toelichting
@@ -83,11 +77,5 @@ components:
 ```
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Config-Schema-Unit'><span>←</span> <small>Learn Config Schema Unit</small></a>
-&nbsp
-<a href='Learn-Config-Schema-ControlModule' style='float:right;'><small>Learn Config Schema ControlModule</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-Unit' class='prev'><span>←</span> <small>Learn Config Schema Unit</small></a><span> | </span><a href='Learn-Config-Schema-ControlModule' class='next'><small>Learn Config Schema ControlModule</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

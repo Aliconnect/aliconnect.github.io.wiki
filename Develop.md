@@ -1,11 +1,6 @@
 # Develop
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn'><span>←</span> <small>Learn</small></a>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn' class='prev'><span>←</span> <small>Learn</small></a></nav><!-- DOCGEN END -->
 
 
 <!-- DOCGEN START CHAPTER -->
@@ -51,10 +46,5 @@ Introductie [Lees verder...](Develop-PHP)
 
 Introductie [Lees verder...](Setup)
 
-<!-- CHAPTER DOCGEN END --><!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn'><span>←</span> <small>Learn</small></a>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
+<!-- CHAPTER DOCGEN END --><!-- DOCGEN START --><nav class='doctop'><a href='Learn' class='prev'><span>←</span> <small>Learn</small></a></nav><!-- DOCGEN END -->
 

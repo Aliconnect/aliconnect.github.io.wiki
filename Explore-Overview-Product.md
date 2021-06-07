@@ -1,16 +1,6 @@
 # Product overzicht
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-&nbsp
-<a href='Explore-Authenticatie' style='float:right;'><small>Explore-Authenticatie</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Explore-Authenticatie' class='next'><small>Explore-Authenticatie</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
-Voor iedere type klant een afgestemd product<!-- DOCGEN START -->
-<nav class='doctop'>
-&nbsp
-<a href='Explore-Authenticatie' style='float:right;'><small>Explore-Authenticatie</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+Voor iedere type klant een afgestemd product<!-- DOCGEN START --><nav class='doctop'><a href='Explore-Authenticatie' class='next'><small>Explore-Authenticatie</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

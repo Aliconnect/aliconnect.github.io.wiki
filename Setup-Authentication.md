@@ -1,11 +1,6 @@
 # Setting up authentication
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-&nbsp
-<a href='Setup-Development-Workstation' style='float:right;'><small>Setup Development Workstation</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Development-Workstation' class='next'><small>Setup Development Workstation</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 default
@@ -79,10 +74,5 @@ aim.login({
   - `state`
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-&nbsp
-<a href='Setup-Development-Workstation' style='float:right;'><small>Setup Development Workstation</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Development-Workstation' class='next'><small>Setup Development Workstation</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

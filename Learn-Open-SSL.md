@@ -1,12 +1,6 @@
 # Introduction
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Open-API-Standard'><span>←</span> <small>Learn Open API Standard</small></a>
-&nbsp
-<a href='Learn-RegEx' style='float:right;'><small>Learn RegEx</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Open-API-Standard' class='prev'><span>←</span> <small>Learn Open API Standard</small></a><span> | </span><a href='Learn-RegEx' class='next'><small>Learn RegEx</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 Introductie
@@ -598,11 +592,5 @@ The CRL distribution points are visible in the certificate X509v3 details.
           URI:http://example.com/intermediate.crl.pem
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Open-API-Standard'><span>←</span> <small>Learn Open API Standard</small></a>
-&nbsp
-<a href='Learn-RegEx' style='float:right;'><small>Learn RegEx</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Open-API-Standard' class='prev'><span>←</span> <small>Learn Open API Standard</small></a><span> | </span><a href='Learn-RegEx' class='next'><small>Learn RegEx</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

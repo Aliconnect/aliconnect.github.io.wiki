@@ -1,11 +1,6 @@
 # Web.config
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Setup-Windows-Symbolic-Links'><span>←</span> <small>Setup Windows Symbolic Links</small></a>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Symbolic-Links' class='prev'><span>←</span> <small>Setup Windows Symbolic Links</small></a></nav><!-- DOCGEN END -->
 
 
 # Web.config
@@ -120,10 +115,5 @@
 ```
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Setup-Windows-Symbolic-Links'><span>←</span> <small>Setup Windows Symbolic Links</small></a>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Symbolic-Links' class='prev'><span>←</span> <small>Setup Windows Symbolic Links</small></a></nav><!-- DOCGEN END -->
 

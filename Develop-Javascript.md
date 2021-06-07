@@ -1,12 +1,6 @@
 # Develop Javascript
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Develop-Get-started'><span>←</span> <small>Develop Get started</small></a>
-&nbsp
-<a href='Develop-Location-of-files' style='float:right;'><small>Develop Location of files</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Develop-Get-started' class='prev'><span>←</span> <small>Develop Get started</small></a><span> | </span><a href='Develop-Location-of-files' class='next'><small>Develop Location of files</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 Introductie
 <!-- DOCGEN START CHAPTER -->
@@ -40,11 +34,5 @@ Introductie [Lees verder...](Develop-Javascript-Notification)
 
 Introductie [Lees verder...](Develop-Javascript-PDF-to-TXT)
 
-<!-- CHAPTER DOCGEN END --><!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Develop-Get-started'><span>←</span> <small>Develop Get started</small></a>
-&nbsp
-<a href='Develop-Location-of-files' style='float:right;'><small>Develop Location of files</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- CHAPTER DOCGEN END --><!-- DOCGEN START --><nav class='doctop'><a href='Develop-Get-started' class='prev'><span>←</span> <small>Develop Get started</small></a><span> | </span><a href='Develop-Location-of-files' class='next'><small>Develop Location of files</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

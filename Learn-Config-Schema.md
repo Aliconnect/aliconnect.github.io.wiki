@@ -1,11 +1,6 @@
 # Schema
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Config-Get-started'><span>←</span> <small>Learn-Config-Get-started</small></a>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Get-started' class='prev'><span>←</span> <small>Learn-Config-Get-started</small></a></nav><!-- DOCGEN END -->
 
 
 <!-- DOCGEN START CHAPTER -->
@@ -32,10 +27,5 @@ Toelichting [Lees verder...](Learn-Config-Schema-Folder)
 
  [Lees verder...](Learn-Config-Schema-Engineering)
 
-<!-- CHAPTER DOCGEN END --><!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Config-Get-started'><span>←</span> <small>Learn-Config-Get-started</small></a>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
+<!-- CHAPTER DOCGEN END --><!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Get-started' class='prev'><span>←</span> <small>Learn-Config-Get-started</small></a></nav><!-- DOCGEN END -->
 

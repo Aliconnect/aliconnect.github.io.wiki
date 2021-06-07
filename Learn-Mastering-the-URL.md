@@ -1,12 +1,6 @@
 # Basic request
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-JSON-Web-Token-JWT'><span>←</span> <small>Learn-JSON-Web-Token-JWT</small></a>
-&nbsp
-<a href='Learn-OData' style='float:right;'><small>Learn OData</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-JSON-Web-Token-JWT' class='prev'><span>←</span> <small>Learn-JSON-Web-Token-JWT</small></a><span> | </span><a href='Learn-OData' class='next'><small>Learn OData</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 url object
@@ -387,11 +381,5 @@ components:
 ```
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-JSON-Web-Token-JWT'><span>←</span> <small>Learn-JSON-Web-Token-JWT</small></a>
-&nbsp
-<a href='Learn-OData' style='float:right;'><small>Learn OData</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-JSON-Web-Token-JWT' class='prev'><span>←</span> <small>Learn-JSON-Web-Token-JWT</small></a><span> | </span><a href='Learn-OData' class='next'><small>Learn OData</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

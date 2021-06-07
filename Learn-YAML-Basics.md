@@ -1,12 +1,6 @@
 # YAML Basics
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Markdown'><span>←</span> <small>Learn-Markdown</small></a>
-&nbsp
-<a href='Learn-Config' style='float:right;'><small>Learn Config</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Markdown' class='prev'><span>←</span> <small>Learn-Markdown</small></a><span> | </span><a href='Learn-Config' class='next'><small>Learn Config</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 YAML Basics uitleg
@@ -274,11 +268,5 @@ bar:
 What we have done there is inject a new object into foo, AND save it as an anchor, which we can then use to inject the same object into bar.
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Markdown'><span>←</span> <small>Learn-Markdown</small></a>
-&nbsp
-<a href='Learn-Config' style='float:right;'><small>Learn Config</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Markdown' class='prev'><span>←</span> <small>Learn-Markdown</small></a><span> | </span><a href='Learn-Config' class='next'><small>Learn Config</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

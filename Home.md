@@ -1,12 +1,6 @@
 # Welkom
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
-
-<!-- DOCGEN START -->
+Array<!-- DOCGEN START -->
 
 ![Welkom](img/Home.png)
 <!-- DOCGEN END -->
@@ -25,9 +19,4 @@ Uitleg over explore [Lees verder...](Explore)
 
  [Lees verder...](Develop)
 
-<!-- CHAPTER DOCGEN END --><!-- DOCGEN START -->
-<nav class='doctop'>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
-
+<!-- CHAPTER DOCGEN END -->Array

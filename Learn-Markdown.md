@@ -1,11 +1,6 @@
 # Markdown
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-&nbsp
-<a href='Learn-YAML-Basics' style='float:right;'><small>Learn-YAML-Basics</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-YAML-Basics' class='next'><small>Learn-YAML-Basics</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 Markdown uitleg
@@ -409,10 +404,5 @@ number: 1
 ```
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-&nbsp
-<a href='Learn-YAML-Basics' style='float:right;'><small>Learn-YAML-Basics</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-YAML-Basics' class='next'><small>Learn-YAML-Basics</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

@@ -1,12 +1,6 @@
 # Setup Windows
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Setup-Office-Word-Web-app'><span>←</span> <small>Setup Office Word Web app</small></a>
-&nbsp
-<a href='Systeem-configuratie' style='float:right;'><small>Systeem configuratie</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Office-Word-Web-app' class='prev'><span>←</span> <small>Setup Office Word Web app</small></a><span> | </span><a href='Systeem-configuratie' class='next'><small>Systeem configuratie</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 Toelichting Setup-Windows
 <!-- DOCGEN START CHAPTER -->
@@ -217,11 +211,5 @@ This trick can be used for all sorts of things, including syncing any folder wit
 </configuration>
 ``` [Lees verder...](Setup-Windows-Web.config)
 
-<!-- CHAPTER DOCGEN END --><!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Setup-Office-Word-Web-app'><span>←</span> <small>Setup Office Word Web app</small></a>
-&nbsp
-<a href='Systeem-configuratie' style='float:right;'><small>Systeem configuratie</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- CHAPTER DOCGEN END --><!-- DOCGEN START --><nav class='doctop'><a href='Setup-Office-Word-Web-app' class='prev'><span>←</span> <small>Setup Office Word Web app</small></a><span> | </span><a href='Systeem-configuratie' class='next'><small>Systeem configuratie</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

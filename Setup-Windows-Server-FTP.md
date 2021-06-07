@@ -1,12 +1,6 @@
 # Setup AimNode FTP
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Setup-Windows-Automatic-reboot-and-reload'><span>←</span> <small>Setup Windows Automatic reboot and reload</small></a>
-&nbsp
-<a href='Setup-Windows-Server-IIS' style='float:right;'><small>Setup Windows Server IIS</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Automatic-reboot-and-reload' class='prev'><span>←</span> <small>Setup Windows Automatic reboot and reload</small></a><span> | </span><a href='Setup-Windows-Server-IIS' class='next'><small>Setup Windows Server IIS</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 ## Setup Windows FTP gebruiker
@@ -41,11 +35,5 @@
 ![Profile](https://aliconnect.nl/api/docs/images/mvankampen.jpg) <br> Max van Kampen <br> CEO, Founder, Alicon, Aliconnect <br> [max.van.kampen@alicon.nl](mailto:max.van.kampen@alicon.nl)
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Setup-Windows-Automatic-reboot-and-reload'><span>←</span> <small>Setup Windows Automatic reboot and reload</small></a>
-&nbsp
-<a href='Setup-Windows-Server-IIS' style='float:right;'><small>Setup Windows Server IIS</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Automatic-reboot-and-reload' class='prev'><span>←</span> <small>Setup Windows Automatic reboot and reload</small></a><span> | </span><a href='Setup-Windows-Server-IIS' class='next'><small>Setup Windows Server IIS</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

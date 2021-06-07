@@ -1,12 +1,6 @@
 # Learn OData
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Mastering-the-URL'><span>←</span> <small>Learn-Mastering-the-URL</small></a>
-&nbsp
-<a href='Learn-Open-API-Standard' style='float:right;'><small>Learn Open API Standard</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Mastering-the-URL' class='prev'><span>←</span> <small>Learn-Mastering-the-URL</small></a><span> | </span><a href='Learn-Open-API-Standard' class='next'><small>Learn Open API Standard</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 Toelichting Learn-OData
 <!-- DOCGEN START CHAPTER -->
@@ -52,11 +46,5 @@ The OData Protocol is different from other REST-based web service approaches in 
 
 Services are encouraged to follow the URL construction conventions defined in this specification when possible as consistency promotes an ecosystem of reusable client components and libraries. [Lees verder...](Learn-OData-URL-Conventions)
 
-<!-- CHAPTER DOCGEN END --><!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Mastering-the-URL'><span>←</span> <small>Learn-Mastering-the-URL</small></a>
-&nbsp
-<a href='Learn-Open-API-Standard' style='float:right;'><small>Learn Open API Standard</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- CHAPTER DOCGEN END --><!-- DOCGEN START --><nav class='doctop'><a href='Learn-Mastering-the-URL' class='prev'><span>←</span> <small>Learn-Mastering-the-URL</small></a><span> | </span><a href='Learn-Open-API-Standard' class='next'><small>Learn Open API Standard</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

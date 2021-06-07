@@ -1,11 +1,6 @@
 # Schema Attribute
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Config-Schema-Device'><span>←</span> <small>Learn Config Schema Device</small></a>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-Device' class='prev'><span>←</span> <small>Learn Config Schema Device</small></a></nav><!-- DOCGEN END -->
 
 
 Toelichting
@@ -195,10 +190,5 @@ components:
 ```
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Config-Schema-Device'><span>←</span> <small>Learn Config Schema Device</small></a>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-Device' class='prev'><span>←</span> <small>Learn Config Schema Device</small></a></nav><!-- DOCGEN END -->
 

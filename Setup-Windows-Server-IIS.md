@@ -1,12 +1,6 @@
 # Setup PHP Windows IIS Webserver
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Setup-Windows-Server-FTP'><span>←</span> <small>Setup Windows Server FTP</small></a>
-&nbsp
-<a href='Setup-Windows-Server-SNMP-Service' style='float:right;'><small>Setup Windows Server SNMP Service</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Server-FTP' class='prev'><span>←</span> <small>Setup Windows Server FTP</small></a><span> | </span><a href='Setup-Windows-Server-SNMP-Service' class='next'><small>Setup Windows Server SNMP Service</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 ### Aanmaken Regels
@@ -167,11 +161,5 @@ session.save_path=D:\php\session
 ```
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Setup-Windows-Server-FTP'><span>←</span> <small>Setup Windows Server FTP</small></a>
-&nbsp
-<a href='Setup-Windows-Server-SNMP-Service' style='float:right;'><small>Setup Windows Server SNMP Service</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Server-FTP' class='prev'><span>←</span> <small>Setup Windows Server FTP</small></a><span> | </span><a href='Setup-Windows-Server-SNMP-Service' class='next'><small>Setup Windows Server SNMP Service</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

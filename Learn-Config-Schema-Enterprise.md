@@ -1,11 +1,6 @@
 # Config Schema Enterprise
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-&nbsp
-<a href='Learn-Config-Schema-Site' style='float:right;'><small>Learn Config Schema Site</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-Site' class='next'><small>Learn Config Schema Site</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 Toelichting
@@ -105,10 +100,5 @@ components:
 ```
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-&nbsp
-<a href='Learn-Config-Schema-Site' style='float:right;'><small>Learn Config Schema Site</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-Site' class='next'><small>Learn Config Schema Site</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

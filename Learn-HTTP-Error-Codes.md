@@ -1,12 +1,6 @@
 # HTTP Response codes
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Coding-Naming-conventions'><span>←</span> <small>Learn-Coding-Naming-conventions</small></a>
-&nbsp
-<a href='Learn-Inline-Documentation' style='float:right;'><small>Learn-Inline-Documentation</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Coding-Naming-conventions' class='prev'><span>←</span> <small>Learn-Coding-Naming-conventions</small></a><span> | </span><a href='Learn-Inline-Documentation' class='next'><small>Learn-Inline-Documentation</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 Introductie
@@ -72,11 +66,5 @@ Introductie
 ![Profile](images/mvankampen.jpg) <br> Max van Kampen <br> CEO, Founder, Alicon, Aliconnect <br> [max.van.kampen@alicon.nl](mailto:max.van.kampen@alicon.nl)
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Coding-Naming-conventions'><span>←</span> <small>Learn-Coding-Naming-conventions</small></a>
-&nbsp
-<a href='Learn-Inline-Documentation' style='float:right;'><small>Learn-Inline-Documentation</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Coding-Naming-conventions' class='prev'><span>←</span> <small>Learn-Coding-Naming-conventions</small></a><span> | </span><a href='Learn-Inline-Documentation' class='next'><small>Learn-Inline-Documentation</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

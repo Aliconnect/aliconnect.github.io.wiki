@@ -1,12 +1,6 @@
 # Cookiebeleid
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Explore-Privacy-policy'><span>←</span> <small>Explore-Privacy-policy</small></a>
-&nbsp
-<a href='Explore-Copyright-policy' style='float:right;'><small>Explore-Copyright-policy</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Explore-Privacy-policy' class='prev'><span>←</span> <small>Explore-Privacy-policy</small></a><span> | </span><a href='Explore-Copyright-policy' class='next'><small>Explore-Copyright-policy</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 Door onze Services te blijven bezoeken of gebruiken, stemt u in met ons gebruik van cookies en soortgelijke technologieën voor de doeleinden die we in dit beleid beschrijven.
@@ -132,11 +126,5 @@ Klik op de volgende links als u meer wilt weten over het gebruik van cookies doo
 - Internet Advertising Bureau (EU)
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Explore-Privacy-policy'><span>←</span> <small>Explore-Privacy-policy</small></a>
-&nbsp
-<a href='Explore-Copyright-policy' style='float:right;'><small>Explore-Copyright-policy</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Explore-Privacy-policy' class='prev'><span>←</span> <small>Explore-Privacy-policy</small></a><span> | </span><a href='Explore-Copyright-policy' class='next'><small>Explore-Copyright-policy</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

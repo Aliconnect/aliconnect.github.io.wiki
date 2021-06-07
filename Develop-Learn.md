@@ -1,11 +1,6 @@
 # Develop Learn
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-&nbsp
-<a href='Develop-Get-started' style='float:right;'><small>Develop Get started</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Develop-Get-started' class='next'><small>Develop Get started</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 Toelichting
 <!-- DOCGEN START CHAPTER -->
@@ -94,10 +89,5 @@ met een eenvoudige text editor en dus altijd te lezen. We schrijven dus niet in 
 - bestandsnamen hebben nooit een `_` of een ` `, alle woorden zijn gescheiden door een `-` teken.
 - documentatie in het project is altijd geschreven in een `README.md` bestand [Lees verder...](Learn-Documentatie-schrijven)
 
-<!-- CHAPTER DOCGEN END --><!-- DOCGEN START -->
-<nav class='doctop'>
-&nbsp
-<a href='Develop-Get-started' style='float:right;'><small>Develop Get started</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- CHAPTER DOCGEN END --><!-- DOCGEN START --><nav class='doctop'><a href='Develop-Get-started' class='next'><small>Develop Get started</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

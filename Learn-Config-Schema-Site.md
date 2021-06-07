@@ -1,12 +1,6 @@
 # Schema Site
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Config-Schema-Enterprise'><span>←</span> <small>Learn Config Schema Enterprise</small></a>
-&nbsp
-<a href='Learn-Config-Schema-Area' style='float:right;'><small>Learn Config Schema Area</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-Enterprise' class='prev'><span>←</span> <small>Learn Config Schema Enterprise</small></a><span> | </span><a href='Learn-Config-Schema-Area' class='next'><small>Learn Config Schema Area</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 Schema Site
 
@@ -22,11 +16,5 @@ components:
 ```
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Config-Schema-Enterprise'><span>←</span> <small>Learn Config Schema Enterprise</small></a>
-&nbsp
-<a href='Learn-Config-Schema-Area' style='float:right;'><small>Learn Config Schema Area</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-Enterprise' class='prev'><span>←</span> <small>Learn Config Schema Enterprise</small></a><span> | </span><a href='Learn-Config-Schema-Area' class='next'><small>Learn Config Schema Area</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

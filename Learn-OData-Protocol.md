@@ -1,12 +1,6 @@
 # Overview
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-OData-Protocol-Details'><span>←</span> <small>Learn OData Protocol Details</small></a>
-&nbsp
-<a href='Learn-OData-URL-Conventions' style='float:right;'><small>Learn OData URL Conventions</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-OData-Protocol-Details' class='prev'><span>←</span> <small>Learn OData Protocol Details</small></a><span> | </span><a href='Learn-OData-URL-Conventions' class='next'><small>Learn OData URL Conventions</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 The OData Protocol is different from other REST-based web service approaches in that it provides a uniform way to describe both the data and the data model. This improves semantic interoperability between systems and allows an ecosystem to emerge.
@@ -3736,11 +3730,5 @@ Optional action and function parameters
 continue-on-error for operations on collections
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-OData-Protocol-Details'><span>←</span> <small>Learn OData Protocol Details</small></a>
-&nbsp
-<a href='Learn-OData-URL-Conventions' style='float:right;'><small>Learn OData URL Conventions</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-OData-Protocol-Details' class='prev'><span>←</span> <small>Learn OData Protocol Details</small></a><span> | </span><a href='Learn-OData-URL-Conventions' class='next'><small>Learn OData URL Conventions</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

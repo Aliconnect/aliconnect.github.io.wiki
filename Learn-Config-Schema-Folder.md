@@ -1,12 +1,6 @@
 # Schema Folder
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Config-Schema-Item'><span>←</span> <small>Learn Config Schema Item</small></a>
-&nbsp
-<a href='Learn-Config-Schema-CRM' style='float:right;'><small>Learn Config Schema CRM</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-Item' class='prev'><span>←</span> <small>Learn Config Schema Item</small></a><span> | </span><a href='Learn-Config-Schema-CRM' class='next'><small>Learn Config Schema CRM</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 Toelichting
@@ -22,11 +16,5 @@ components:
 ```
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Learn-Config-Schema-Item'><span>←</span> <small>Learn Config Schema Item</small></a>
-&nbsp
-<a href='Learn-Config-Schema-CRM' style='float:right;'><small>Learn Config Schema CRM</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-Item' class='prev'><span>←</span> <small>Learn Config Schema Item</small></a><span> | </span><a href='Learn-Config-Schema-CRM' class='next'><small>Learn Config Schema CRM</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

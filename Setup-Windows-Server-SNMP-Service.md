@@ -1,12 +1,6 @@
 # Setup Windows SNMP Service
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Setup-Windows-Server-IIS'><span>←</span> <small>Setup Windows Server IIS</small></a>
-&nbsp
-<a href='Setup-Windows-Server-SSL' style='float:right;'><small>Setup Windows Server SSL</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Server-IIS' class='prev'><span>←</span> <small>Setup Windows Server IIS</small></a><span> | </span><a href='Setup-Windows-Server-SSL' class='next'><small>Setup Windows Server SSL</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 ## Windows Server 2012
@@ -41,11 +35,5 @@
 ![Profile](https://aliconnect.nl/api/docs/images/mvankampen.jpg) <br> Max van Kampen <br> CEO, Founder, Alicon, Aliconnect <br> [max.van.kampen@alicon.nl](mailto:max.van.kampen@alicon.nl)
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Setup-Windows-Server-IIS'><span>←</span> <small>Setup Windows Server IIS</small></a>
-&nbsp
-<a href='Setup-Windows-Server-SSL' style='float:right;'><small>Setup Windows Server SSL</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Server-IIS' class='prev'><span>←</span> <small>Setup Windows Server IIS</small></a><span> | </span><a href='Setup-Windows-Server-SSL' class='next'><small>Setup Windows Server SSL</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

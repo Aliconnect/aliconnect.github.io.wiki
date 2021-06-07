@@ -1,12 +1,6 @@
 # Systeem configuratie
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Setup-Windows'><span>←</span> <small>Setup Windows</small></a>
-&nbsp
-<a href='Tutorial' style='float:right;'><small>Tutorial</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows' class='prev'><span>←</span> <small>Setup Windows</small></a><span> | </span><a href='Tutorial' class='next'><small>Tutorial</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 Introductie
@@ -56,11 +50,5 @@ Data moet opgehaald worden op een server en krijgt een `@id` terug. Deze bevat e
 De origin verwijst naar een data server en bij iedere origin hoort een login certificaat.
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Setup-Windows'><span>←</span> <small>Setup Windows</small></a>
-&nbsp
-<a href='Tutorial' style='float:right;'><small>Tutorial</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows' class='prev'><span>←</span> <small>Setup Windows</small></a><span> | </span><a href='Tutorial' class='next'><small>Tutorial</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

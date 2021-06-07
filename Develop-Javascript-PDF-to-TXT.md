@@ -1,11 +1,6 @@
 # PDF 2 TEXT
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Develop-Javascript-Notification'><span>←</span> <small>Develop Javascript Notification</small></a>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Develop-Javascript-Notification' class='prev'><span>←</span> <small>Develop Javascript Notification</small></a></nav><!-- DOCGEN END -->
 
 
 Introductie
@@ -96,10 +91,5 @@ sdfasdfassdf
 asdfasdfas
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Develop-Javascript-Notification'><span>←</span> <small>Develop Javascript Notification</small></a>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Develop-Javascript-Notification' class='prev'><span>←</span> <small>Develop Javascript Notification</small></a></nav><!-- DOCGEN END -->
 

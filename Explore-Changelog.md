@@ -1,12 +1,6 @@
 # Change Log
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Explore-Roadmap'><span>←</span> <small>Explore-Roadmap</small></a>
-&nbsp
-<a href='Explore-Development-issues' style='float:right;'><small>Explore-Development-issues</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Explore-Roadmap' class='prev'><span>←</span> <small>Explore-Roadmap</small></a><span> | </span><a href='Explore-Development-issues' class='next'><small>Explore-Development-issues</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 Introductie
@@ -252,11 +246,5 @@ Introductie
 1. [x] ChildIndex
 
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Explore-Roadmap'><span>←</span> <small>Explore-Roadmap</small></a>
-&nbsp
-<a href='Explore-Development-issues' style='float:right;'><small>Explore-Development-issues</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Explore-Roadmap' class='prev'><span>←</span> <small>Explore-Roadmap</small></a><span> | </span><a href='Explore-Development-issues' class='next'><small>Explore-Development-issues</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

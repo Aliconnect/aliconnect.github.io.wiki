@@ -1,12 +1,6 @@
 # Learn
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Explore'><span>←</span> <small>Explore</small></a>
-&nbsp
-<a href='Develop' style='float:right;'><small>Develop</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Explore' class='prev'><span>←</span> <small>Explore</small></a><span> | </span><a href='Develop' class='next'><small>Develop</small> <span>→</span></a></nav><!-- DOCGEN END -->
 
 
 <!-- DOCGEN START CHAPTER -->
@@ -24,11 +18,5 @@ YAML Basics uitleg [Lees verder...](Learn-YAML-Basics)
 
  [Lees verder...](Learn-Config)
 
-<!-- CHAPTER DOCGEN END --><!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Explore'><span>←</span> <small>Explore</small></a>
-&nbsp
-<a href='Develop' style='float:right;'><small>Develop</small> <span>→</span></a>
-</nav>
-<!-- DOCGEN END -->
+<!-- CHAPTER DOCGEN END --><!-- DOCGEN START --><nav class='doctop'><a href='Explore' class='prev'><span>←</span> <small>Explore</small></a><span> | </span><a href='Develop' class='next'><small>Develop</small> <span>→</span></a></nav><!-- DOCGEN END -->
 

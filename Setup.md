@@ -1,11 +1,6 @@
 # Setup
 
-<!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Develop-PHP'><span>←</span> <small>Develop PHP</small></a>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
+<!-- DOCGEN START --><nav class='doctop'><a href='Develop-PHP' class='prev'><span>←</span> <small>Develop PHP</small></a></nav><!-- DOCGEN END -->
 
 Introductie
 <!-- DOCGEN START CHAPTER -->
@@ -55,10 +50,5 @@ Introductie [Lees verder...](Systeem-configuratie)
 
  [Lees verder...](Tutorial)
 
-<!-- CHAPTER DOCGEN END --><!-- DOCGEN START -->
-<nav class='doctop'>
-<a href='Develop-PHP'><span>←</span> <small>Develop PHP</small></a>
-&nbsp
-</nav>
-<!-- DOCGEN END -->
+<!-- CHAPTER DOCGEN END --><!-- DOCGEN START --><nav class='doctop'><a href='Develop-PHP' class='prev'><span>←</span> <small>Develop PHP</small></a></nav><!-- DOCGEN END -->
 
