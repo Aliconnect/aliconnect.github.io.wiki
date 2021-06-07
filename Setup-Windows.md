@@ -1,7 +1,5 @@
 # Setup Windows
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Office-Word-Web-app' class='prev'><span>←</span> <small>Setup Office Word Web app</small></a><span> | </span><a href='Systeem-configuratie' class='next'><small>Systeem configuratie</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 Toelichting Setup-Windows
 <!-- DOCGEN START CHAPTER -->
 ## [Windows logo key  + R, type `shell:startup`, the](Setup-Windows-Auto-start-application)

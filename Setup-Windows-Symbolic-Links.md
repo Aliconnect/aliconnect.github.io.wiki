@@ -1,7 +1,5 @@
 # What Are Symbolic Links?
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Server-SSL' class='prev'><span>←</span> <small>Setup Windows Server SSL</small></a><span> | </span><a href='Setup-Windows-Web.config' class='next'><small>Setup Windows Web.config</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 This trick can be used for all sorts of things, including syncing any folder with programs like Dropbox, Google Drive, and OneDrive.
 

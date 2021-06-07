@@ -1,7 +1,5 @@
 # Schema Control
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-ControlModule' class='prev'><span>←</span> <small>Learn Config Schema ControlModule</small></a><span> | </span><a href='Learn-Config-Schema-ControlIO' class='next'><small>Learn Config Schema ControlIO</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 Toelichting
 

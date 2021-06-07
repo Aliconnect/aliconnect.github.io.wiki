@@ -1,7 +1,5 @@
 # Create Excel web API import
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Rules' class='next'><small>Learn-Config-Rules</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 Introductie
 

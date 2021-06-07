@@ -1,7 +1,5 @@
 # Setup Windows SNMP Service
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Server-IIS' class='prev'><span>←</span> <small>Setup Windows Server IIS</small></a><span> | </span><a href='Setup-Windows-Server-SSL' class='next'><small>Setup Windows Server SSL</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 ## Windows Server 2012
 1. Run `Programmas en onderdelen`

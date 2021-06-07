@@ -1,7 +1,5 @@
 # Introduction
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Open-API-Standard' class='prev'><span>←</span> <small>Learn Open API Standard</small></a><span> | </span><a href='Learn-RegEx' class='next'><small>Learn RegEx</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 Introductie
 

@@ -1,7 +1,5 @@
 # Get Started
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema' class='next'><small>Learn Config Schema</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 Get Started
 
 # Info

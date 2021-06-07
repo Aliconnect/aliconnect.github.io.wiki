@@ -1,7 +1,5 @@
 # Markdown
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-YAML-Basics' class='next'><small>Learn-YAML-Basics</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 Markdown uitleg
 

@@ -1,7 +1,5 @@
 # Setup
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Develop-PHP' class='prev'><span>←</span> <small>Develop PHP</small></a></nav><!-- DOCGEN END -->
-
 Introductie
 <!-- DOCGEN START CHAPTER -->
 ## [Setting up authentication](Setup-Authentication)

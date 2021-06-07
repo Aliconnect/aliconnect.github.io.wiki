@@ -1,7 +1,5 @@
 # Web.config
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Symbolic-Links' class='prev'><span>←</span> <small>Setup Windows Symbolic Links</small></a></nav><!-- DOCGEN END -->
-
 
 # Web.config
 ```xml

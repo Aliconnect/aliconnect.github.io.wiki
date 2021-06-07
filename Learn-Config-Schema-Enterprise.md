@@ -1,7 +1,5 @@
 # Config Schema Enterprise
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-Site' class='next'><small>Learn Config Schema Site</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 Toelichting
 

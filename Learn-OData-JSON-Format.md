@@ -1,7 +1,5 @@
 # OData JSON Format
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-OData-Basics' class='prev'><span>←</span> <small>Learn OData Basics</small></a><span> | </span><a href='Learn-OData-Object-ID-Definition' class='next'><small>Learn OData Object ID Definition</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 - a single primitive value
 - a collection of primitive values

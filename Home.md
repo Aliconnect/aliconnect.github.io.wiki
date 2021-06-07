@@ -1,6 +1,6 @@
 # Welkom
 
-Array<!-- DOCGEN START -->
+<!-- DOCGEN START -->
 
 ![Welkom](img/Home.png)
 <!-- DOCGEN END -->

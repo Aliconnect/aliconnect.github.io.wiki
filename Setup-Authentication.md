@@ -1,7 +1,5 @@
 # Setting up authentication
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Development-Workstation' class='next'><small>Setup Development Workstation</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 default
 - authorizationUrl: https://login.aliconnect.nl/api/oauth2

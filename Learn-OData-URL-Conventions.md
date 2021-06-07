@@ -1,7 +1,5 @@
 # Introduction
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-OData-Protocol' class='prev'><span>←</span> <small>Learn OData Protocol</small></a></nav><!-- DOCGEN END -->
-
 
 Services are encouraged to follow the URL construction conventions defined in this specification when possible as consistency promotes an ecosystem of reusable client components and libraries.
 

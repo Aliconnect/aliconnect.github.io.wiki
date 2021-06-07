@@ -1,7 +1,5 @@
 # Extend aim
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-OData-Object-ID-Definition' class='prev'><span>←</span> <small>Learn OData Object ID Definition</small></a><span> | </span><a href='Learn-OData-Protocol' class='next'><small>Learn OData Protocol</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 ```JS
 Aim.load({
   api: this.schema + '(' + this.id + ')', patch: { [attributeName]: patchValue }, onload: function (event) {

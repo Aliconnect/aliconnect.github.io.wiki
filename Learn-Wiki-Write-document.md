@@ -1,7 +1,5 @@
 # How to write wiki documenten
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-RegEx' class='prev'><span>←</span> <small>Learn RegEx</small></a><span> | </span><a href='Learn-Documentatie-schrijven' class='next'><small>Learn Documentatie schrijven</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 Verwijzing naar bestanden in repositorie
 

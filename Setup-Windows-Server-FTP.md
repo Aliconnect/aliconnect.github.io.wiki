@@ -1,7 +1,5 @@
 # Setup AimNode FTP
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Automatic-reboot-and-reload' class='prev'><span>←</span> <small>Setup Windows Automatic reboot and reload</small></a><span> | </span><a href='Setup-Windows-Server-IIS' class='next'><small>Setup Windows Server IIS</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 ## Setup Windows FTP gebruiker
 1. `Windows`+`R` Run: `compmgmt.msc`

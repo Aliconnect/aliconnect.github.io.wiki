@@ -1,7 +1,5 @@
 # Learn OData
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Mastering-the-URL' class='prev'><span>←</span> <small>Learn-Mastering-the-URL</small></a><span> | </span><a href='Learn-Open-API-Standard' class='next'><small>Learn Open API Standard</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 Toelichting Learn-OData
 <!-- DOCGEN START CHAPTER -->
 ## [Basic Tutorial](Learn-OData-Basics)

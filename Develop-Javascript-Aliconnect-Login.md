@@ -1,7 +1,5 @@
 # Login Local
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Develop-Javascript-Cloud-Mailer' class='next'><small>Develop Javascript Cloud Mailer</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 Local login uitleg
 

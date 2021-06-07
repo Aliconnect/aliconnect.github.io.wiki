@@ -1,7 +1,5 @@
 # Develop Javascript
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Develop-Get-started' class='prev'><span>←</span> <small>Develop Get started</small></a><span> | </span><a href='Develop-Location-of-files' class='next'><small>Develop Location of files</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 Introductie
 <!-- DOCGEN START CHAPTER -->
 ## [Login Local](Develop-Javascript-Aliconnect-Login)

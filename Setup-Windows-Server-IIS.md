@@ -1,7 +1,5 @@
 # Setup PHP Windows IIS Webserver
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Server-FTP' class='prev'><span>←</span> <small>Setup Windows Server FTP</small></a><span> | </span><a href='Setup-Windows-Server-SNMP-Service' class='next'><small>Setup Windows Server SNMP Service</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 ### Aanmaken Regels
 1. Panel left

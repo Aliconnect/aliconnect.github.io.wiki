@@ -1,7 +1,5 @@
 # JSON Javascript Object Notation Schema getting started
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Inline-Documentation' class='prev'><span>←</span> <small>Learn-Inline-Documentation</small></a><span> | </span><a href='Learn-JSON-Web-Token-JWT' class='next'><small>Learn-JSON-Web-Token-JWT</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 For example:
 
 

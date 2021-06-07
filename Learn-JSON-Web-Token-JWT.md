@@ -1,7 +1,5 @@
 # JSON Web Token JWT
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-JSON-Javascript-Object-Notation-Schema' class='prev'><span>←</span> <small>Learn-JSON-Javascript-Object-Notation-Schema</small></a><span> | </span><a href='Learn-Mastering-the-URL' class='next'><small>Learn-Mastering-the-URL</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
    The "iss" (issuer) claim identifies the principal that issued the
    JWT.  The processing of this claim is generally application specific.

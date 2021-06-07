@@ -1,7 +1,5 @@
 # TODO
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Explore-Changelog' class='prev'><span>←</span> <small>Explore-Changelog</small></a></nav><!-- DOCGEN END -->
-
 
 Introductie TODO
 

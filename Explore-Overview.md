@@ -1,7 +1,5 @@
 # Overview
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Explore-Terms-of-use' class='next'><small>Explore-Terms-of-use</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 Uitleg over Overview
 <!-- DOCGEN START CHAPTER -->
 ## [Product overzicht](Explore-Overview-Product)

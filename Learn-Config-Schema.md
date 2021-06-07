@@ -1,7 +1,5 @@
 # Schema
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Get-started' class='prev'><span>←</span> <small>Learn-Config-Get-started</small></a></nav><!-- DOCGEN END -->
-
 
 <!-- DOCGEN START CHAPTER -->
 ## [Learn Config Schema Basics](Learn-Config-Schema-Basics)

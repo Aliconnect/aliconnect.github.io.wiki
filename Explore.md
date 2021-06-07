@@ -1,7 +1,5 @@
 # Explore
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn' class='next'><small>Learn</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 Uitleg over explore
 <!-- DOCGEN START CHAPTER -->
 ## [Overview](Explore-Overview)

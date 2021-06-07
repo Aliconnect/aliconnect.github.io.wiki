@@ -1,7 +1,5 @@
 # Systeem configuratie
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows' class='prev'><span>←</span> <small>Setup Windows</small></a><span> | </span><a href='Tutorial' class='next'><small>Tutorial</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 Introductie
 

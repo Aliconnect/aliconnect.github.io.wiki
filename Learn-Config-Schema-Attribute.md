@@ -1,7 +1,5 @@
 # Schema Attribute
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-Device' class='prev'><span>←</span> <small>Learn Config Schema Device</small></a></nav><!-- DOCGEN END -->
-
 
 Toelichting
 

@@ -1,7 +1,5 @@
 # Learn
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Explore' class='prev'><span>←</span> <small>Explore</small></a><span> | </span><a href='Develop' class='next'><small>Develop</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 <!-- DOCGEN START CHAPTER -->
 ## [Markdown](Learn-Markdown)

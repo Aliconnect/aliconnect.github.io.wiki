@@ -1,7 +1,5 @@
 # Documentation Standards
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-HTTP-Error-Codes' class='prev'><span>←</span> <small>Learn-HTTP-Error-Codes</small></a><span> | </span><a href='Learn-JSON-Javascript-Object-Notation-Schema' class='next'><small>Learn-JSON-Javascript-Object-Notation-Schema</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 In some special cases – such as AIM’ implementation of hash notations – standards are derived from the draft PSR-5 recommendations. This does not mean we are attempting to be “PSR-5 compliant” at this time, it simply means that we’ve adopted PSR-5 recommendations in part.
 

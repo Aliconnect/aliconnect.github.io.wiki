@@ -1,7 +1,5 @@
 # Setup AimNode SSL
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Server-SNMP-Service' class='prev'><span>←</span> <small>Setup Windows Server SNMP Service</small></a><span> | </span><a href='Setup-Windows-Symbolic-Links' class='next'><small>Setup Windows Symbolic Links</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 ## Aanvraag certificaat
 1. IIS

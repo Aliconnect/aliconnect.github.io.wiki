@@ -1,7 +1,5 @@
 # Open API Standard 3.0
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-OData' class='prev'><span>←</span> <small>Learn OData</small></a><span> | </span><a href='Learn-Open-SSL' class='next'><small>Learn Open SSL</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 Introductie
 

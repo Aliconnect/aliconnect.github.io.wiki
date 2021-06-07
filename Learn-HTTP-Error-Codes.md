@@ -1,7 +1,5 @@
 # HTTP Response codes
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Coding-Naming-conventions' class='prev'><span>←</span> <small>Learn-Coding-Naming-conventions</small></a><span> | </span><a href='Learn-Inline-Documentation' class='next'><small>Learn-Inline-Documentation</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 Introductie
 

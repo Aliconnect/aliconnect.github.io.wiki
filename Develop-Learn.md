@@ -1,7 +1,5 @@
 # Develop Learn
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Develop-Get-started' class='next'><small>Develop Get started</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 Toelichting
 <!-- DOCGEN START CHAPTER -->
 ## [Create Excel web API import](Learn-Config-Import-Excel)

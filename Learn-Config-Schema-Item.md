@@ -1,7 +1,5 @@
 # Schema Item
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-Basics' class='prev'><span>←</span> <small>Learn Config Schema Basics</small></a><span> | </span><a href='Learn-Config-Schema-Folder' class='next'><small>Learn Config Schema Folder</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 Toelichting
 

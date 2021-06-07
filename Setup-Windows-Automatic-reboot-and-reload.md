@@ -1,7 +1,5 @@
 # Automatic reboot and reload control software
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Auto-start-application' class='prev'><span>←</span> <small>Setup Windows Auto start application</small></a><span> | </span><a href='Setup-Windows-Server-FTP' class='next'><small>Setup Windows Server FTP</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 ## Configure automatic donwload of software.
 

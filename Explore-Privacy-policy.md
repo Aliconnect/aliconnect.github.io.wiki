@@ -1,7 +1,5 @@
 # Uw privacy is belangrijk
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Explore-Terms-of-use' class='prev'><span>←</span> <small>Explore-Terms-of-use</small></a><span> | </span><a href='Explore-Cookie-policy' class='next'><small>Explore-Cookie-policy</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 De missie van Aliconnect is om professionals van over de hele wereld met elkaar in contact te brengen, zodat ze productiever en succesvoller kunnen worden. Bij deze missie staat centraal dat we transparantie bieden over welke gegevens we over u verzamelen, hoe deze gegevens worden gebruikt en met wie de gegevens worden gedeeld.
 

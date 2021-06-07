@@ -1,7 +1,5 @@
 # Change Log
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Explore-Roadmap' class='prev'><span>←</span> <small>Explore-Roadmap</small></a><span> | </span><a href='Explore-Development-issues' class='next'><small>Explore-Development-issues</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 Introductie
 

@@ -1,7 +1,5 @@
 # Form Input Draw
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Develop-Javascript-Cloud-Printer' class='prev'><span>←</span> <small>Develop Javascript Cloud Printer</small></a><span> | </span><a href='Develop-Javascript-Notification' class='next'><small>Develop Javascript Notification</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 Introductie
 

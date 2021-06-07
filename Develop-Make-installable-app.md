@@ -1,7 +1,5 @@
 # Hoe maak ik de app installeerbaar
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Develop-Location-of-files' class='prev'><span>←</span> <small>Develop Location of files</small></a><span> | </span><a href='Develop-PHP' class='next'><small>Develop PHP</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 - The web app is not already installed
 - Meets a user engagement heuristic

@@ -1,7 +1,5 @@
 # Roadmap
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Explore-Copyright-policy' class='prev'><span>←</span> <small>Explore-Copyright-policy</small></a><span> | </span><a href='Explore-Changelog' class='next'><small>Explore-Changelog</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 Introductie
 

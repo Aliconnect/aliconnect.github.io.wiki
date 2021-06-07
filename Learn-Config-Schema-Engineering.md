@@ -1,7 +1,5 @@
 # Engineering
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-CRM' class='prev'><span>←</span> <small>Learn Config Schema CRM</small></a></nav><!-- DOCGEN END -->
-
 
 <!-- DOCGEN START CHAPTER -->
 ## [Config Schema Enterprise](Learn-Config-Schema-Enterprise)

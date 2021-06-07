@@ -1,7 +1,5 @@
 # Create Word web add-in
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Office-PC' class='prev'><span>←</span> <small>Setup Office PC</small></a><span> | </span><a href='Setup-Windows' class='next'><small>Setup Windows</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 Introductie Word web add-in
 

@@ -1,7 +1,5 @@
 # YAML Basics
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Markdown' class='prev'><span>←</span> <small>Learn-Markdown</small></a><span> | </span><a href='Learn-Config' class='next'><small>Learn Config</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 YAML Basics uitleg
 

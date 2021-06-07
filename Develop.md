@@ -1,7 +1,5 @@
 # Develop
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn' class='prev'><span>←</span> <small>Learn</small></a></nav><!-- DOCGEN END -->
-
 
 <!-- DOCGEN START CHAPTER -->
 ## [Develop Learn](Develop-Learn)

@@ -1,7 +1,5 @@
 # YAML Rule Configuration
 
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Import-Excel' class='prev'><span>←</span> <small>Learn-Config-Import-Excel</small></a><span> | </span><a href='Learn-Coding-Naming-conventions' class='next'><small>Learn-Coding-Naming-conventions</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
 
 YAML Rule Configuration
 
