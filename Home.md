@@ -4,8 +4,7 @@
 <nav class='doctop'>
 </nav>
 
-img/Home.png  
-![](img/Home.png)
+![Home](img/Home.png)
 
 <!-- DOCGEN END -->
 
