@@ -1,5 +1,7 @@
 # Change Log
 
+Introductie
+
 # 2020/08
 1. [ ] Samples
   1. [x] [Sample schema properties formulier configuratie](https://aliconnect.nl/sites/samples/form)

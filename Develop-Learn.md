@@ -4,7 +4,7 @@ Toelichting
 <!-- DOCGEN START CHAPTER -->
 ## [Create Excel web API import](Learn-Config-Import-Excel)
 
-## Create API call URL [Lees verder...](Learn-Config-Import-Excel)
+Introductie [Lees verder...](Learn-Config-Import-Excel)
 
 ## [YAML Rule Configuration](Learn-Config-Rules)
 
@@ -12,52 +12,11 @@ YAML Rule Configuration [Lees verder...](Learn-Config-Rules)
 
 ## [Learn-Coding-Naming-conventions](Learn-Coding-Naming-conventions)
 
-# Requirements
-- Redability: At least one study found that readers can recognize _snake case_ values more quickly than _camelCase_.
-- Compatibility: Languages as **PHP**, **SQL** or **ST** are case insensitive for classes, methods and functions unlike JavaScript. To be multi platform compatible we use _snake case_ for classes and operations. [Lees verder...](Learn-Coding-Naming-conventions)
+Introductie [Lees verder...](Learn-Coding-Naming-conventions)
 
 ## [HTTP Response codes](Learn-HTTP-Error-Codes)
 
-# HTTP Response error codes
-- `400` : Bad Request
-- `401` : Unauthorized
-- `402` : Payment Required
-- `403` : Forbidden
-- `404` : Not Found
-- `405` : Method Not Allowed
-- `406` : Not Acceptable
-- `407` : Proxy Authentication Required
-- `408` : Request Timeout
-- `409` : Conflict
-- `410` : Gone
-- `411` : Length Required
-- `412` : Precondition Failed
-- `413` : Request Entity Too Large
-- `414` : Request-URI Too Long
-- `415` : Unsupported Media Type
-- `416` : Requested Range Not Satisfiable
-- `417` : Expectation Failed
-- `418` : I'm a teapot
-- `419` : Authentication Timeout
-- `420` : Enhance Your Calm
-- `422` : Unprocessable Entity
-- `423` : Locked
-- `424` : Failed Dependency
-- `424` : Method Failure
-- `425` : Unordered Collection
-- `426` : Upgrade Required
-- `428` : Precondition Required
-- `429` : Too Many Requests
-- `431` : Request Header Fields Too Large
-- `444` : No Response
-- `449` : Retry With
-- `450` : Blocked by Windows Parental Controls
-- `451` : Unavailable For Legal Reasons
-- `494` : Request Header Too Large
-- `495` : Cert Error
-- `496` : No Cert
-- `497` : HTTP to HTTPS
-- `499` : Client Closed Request [Lees verder...](Learn-HTTP-Error-Codes)
+Introductie [Lees verder...](Learn-HTTP-Error-Codes)
 
 ## [Documentation Standards](Learn-Inline-Documentation)
 
@@ -93,17 +52,15 @@ Toelichting Learn-OData [Lees verder...](Learn-OData)
 
 ## [Open API Standard 3.0](Learn-Open-API-Standard)
 
-### Swagger editor example
-[Swagger editor example](https://editor.swagger.io/?_ga=2.115381190.1135941889.1569867501-574953971.1569867501)
-[Swagger editor example with OAS dmomian](https://editor.swagger.io/#/?import=http://airo.localhost/api/v1/oas3) [Lees verder...](Learn-Open-API-Standard)
+Introductie [Lees verder...](Learn-Open-API-Standard)
 
 ## [Introduction](Learn-Open-SSL)
 
-[](https://jamielinux.com/docs/openssl-certificate-authority/) [Lees verder...](Learn-Open-SSL)
+Introductie [Lees verder...](Learn-Open-SSL)
 
 ## [Regex](Learn-RegEx)
 
-# Special Characters [Lees verder...](Learn-RegEx)
+Introductie [Lees verder...](Learn-RegEx)
 
 ## [How to write wiki documenten](Learn-Wiki-Write-document)
 

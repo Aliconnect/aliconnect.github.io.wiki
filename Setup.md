@@ -1,6 +1,6 @@
 # Setup
 
-
+Introductie
 <!-- DOCGEN START CHAPTER -->
 ## [Setting up authentication](Setup-Authentication)
 
@@ -28,17 +28,15 @@ git config --global core.excludesfile %USERPROFILE%\.gitignore
 
 ## [Create Word web add-in](Setup-Office-Word-Web-app)
 
-## Maak een gedeelde werkmap
-Voor het gebruik van word add-ins dien je een gedeelde werkmap te hebben op het netwerk.
-Hierin staan configuratie bestanden van ieder web-add-in [Lees verder...](Setup-Office-Word-Web-app)
+Introductie Word web add-in [Lees verder...](Setup-Office-Word-Web-app)
 
-## [Setup-Windows](Setup-Windows)
+## [Setup Windows](Setup-Windows)
 
 Toelichting Setup-Windows [Lees verder...](Setup-Windows)
 
 ## [Systeem configuratie](Systeem-configuratie)
 
-# Instellen locatie api data server [Lees verder...](Systeem-configuratie)
+Introductie [Lees verder...](Systeem-configuratie)
 
 ## [Tutorial](Tutorial)
 

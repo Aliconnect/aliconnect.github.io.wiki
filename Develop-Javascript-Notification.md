@@ -1,4 +1,6 @@
-# Develop-Javascript-Notification
+# Develop Javascript Notification
+
+Introductie
 
 ```html
 <!DOCTYPE html>

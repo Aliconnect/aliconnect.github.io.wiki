@@ -16,10 +16,10 @@ Toelichting [Lees verder...](Learn-Config-Schema-Folder)
 
 ## [CRM](Learn-Config-Schema-CRM)
 
-Array [Lees verder...](Learn-Config-Schema-CRM)
+ [Lees verder...](Learn-Config-Schema-CRM)
 
 ## [Engineering](Learn-Config-Schema-Engineering)
 
-Array [Lees verder...](Learn-Config-Schema-Engineering)
+ [Lees verder...](Learn-Config-Schema-Engineering)
 
 <!-- CHAPTER DOCGEN END -->

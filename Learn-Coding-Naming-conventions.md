@@ -1,5 +1,7 @@
 # Learn-Coding-Naming-conventions
 
+Introductie
+
 # Requirements
 - Redability: At least one study found that readers can recognize _snake case_ values more quickly than _camelCase_.
 - Compatibility: Languages as **PHP**, **SQL** or **ST** are case insensitive for classes, methods and functions unlike JavaScript. To be multi platform compatible we use _snake case_ for classes and operations.

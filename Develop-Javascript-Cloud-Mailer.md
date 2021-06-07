@@ -1,5 +1,7 @@
 # Javascript Cloud Mailer
 
+Introductie
+
 ```html
 <!DOCTYPE html>
 <html>

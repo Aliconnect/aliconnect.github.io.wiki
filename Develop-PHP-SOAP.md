@@ -1,4 +1,6 @@
-# Get started
+# Develop PHP SOAP
+
+Introductie
 
 # Build control application
 

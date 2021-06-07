@@ -1,16 +1,15 @@
 # Explore
 
-
+Uitleg over explore
 <!-- DOCGEN START CHAPTER -->
 ## [Overview](Explore-Overview)
 
-Array [Lees verder...](Explore-Overview)
+Uitleg over Overview [Lees verder...](Explore-Overview)
 
 ## [Gebruikersvoorwaarden](Explore-Terms-of-use)
 
-[![Gebruikersvoorwaarden](img/Explore-Terms-of-use.png)](Explore-Terms-of-use)
 
-# Contract [Lees verder...](Explore-Terms-of-use)
+Wanneer u onze Services gebruikt, stemt u in met al deze voorwaarden. Op uw gebruik van onze Services zijn ook ons Cookiebeleid en ons Privacybeleid van toepassing. Hierin wordt beschreven hoe we uw persoonlijke gegevens verzamelen, gebruiken, delen en opslaan. [Lees verder...](Explore-Terms-of-use)
 
 ## [Uw privacy is belangrijk](Explore-Privacy-policy)
 
@@ -26,30 +25,14 @@ een verklaring waarin u vermeldt dat u er te goeder trouw van bent overtuigd dat
 
 ## [Roadmap](Explore-Roadmap)
 
-
-## Security
-1. [ ] Integratie van scope domain, schemas, fields, data [Lees verder...](Explore-Roadmap)
+Introductie [Lees verder...](Explore-Roadmap)
 
 ## [Change Log](Explore-Changelog)
 
-# 2020/08
-1. [ ] Samples
-  1. [x] [Sample schema properties formulier configuratie](https://aliconnect.nl/sites/samples/form)
-  1. [x] Local web applicatie sample
-  1. [x] Printer service via google chrome, sample
-  1. [x] Mailer service sample
-1. [ ] Corona app
-1. [ ] Excel to Web
-1. [ ] Authenticator
-  - scope wordt overgenomen ui config.yml (aim.auth.scope)
-  - scope admin:readwrite wordt toegevoegd als de gebruiker op aliconnect, AccountId===ContactId.
-  - scope kan worden aangepast bij login accept.
-  - scope gebruiker wordt weggeschreven onder `scope_requested`
-    - wordt verder gebrukt als `scope_id`
-1. [ ] Meenemen docs uit alle domeinen per domein [Lees verder...](Explore-Changelog)
+Introductie [Lees verder...](Explore-Changelog)
 
 ## [TODO](Explore-Development-issues)
 
-URL Rewrite api altijd expliciet verwijzen naar index.php, anders onstaat een cors error. [Lees verder...](Explore-Development-issues)
+Introductie TODO [Lees verder...](Explore-Development-issues)
 
 <!-- CHAPTER DOCGEN END -->

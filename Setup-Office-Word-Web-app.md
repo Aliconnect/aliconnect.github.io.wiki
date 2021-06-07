@@ -1,5 +1,7 @@
 # Create Word web add-in
 
+Introductie Word web add-in
+
 ## Maak een gedeelde werkmap
 Voor het gebruik van word add-ins dien je een gedeelde werkmap te hebben op het netwerk.
 Hierin staan configuratie bestanden van ieder web-add-in

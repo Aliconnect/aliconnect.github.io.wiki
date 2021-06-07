@@ -1,4 +1,4 @@
-# Setup-Windows
+# Setup Windows
 
 Toelichting Setup-Windows
 <!-- DOCGEN START CHAPTER -->

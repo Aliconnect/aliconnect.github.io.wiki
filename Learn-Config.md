@@ -9,6 +9,6 @@ Get Started [Lees verder...](Learn-Config-Get-started)
 
 ## [Schema](Learn-Config-Schema)
 
-Array [Lees verder...](Learn-Config-Schema)
+ [Lees verder...](Learn-Config-Schema)
 
 <!-- CHAPTER DOCGEN END -->

@@ -1,21 +1,15 @@
 # Gebruikersvoorwaarden
 
-<!-- DOCGEN START -->
-
-![Gebruikersvoorwaarden](img/Explore-Terms-of-use.png)
-<!-- DOCGEN END -->
-
-# Contract
 
 Wanneer u onze Services gebruikt, stemt u in met al deze voorwaarden. Op uw gebruik van onze Services zijn ook ons Cookiebeleid en ons Privacybeleid van toepassing. Hierin wordt beschreven hoe we uw persoonlijke gegevens verzamelen, gebruiken, delen en opslaan.
 
 Indien u op Nu lid worden, Lid worden van Aliconnect, Inschrijven of een soortgelijke link klikt of zich registreert voor, zich toegang verschaft tot of gebruikmaakt van onze services (zie onderstaande beschrijving), stemt u ermee in dat u een juridisch bindend contract aangaat met Aliconnect (zelfs indien u onze Services namens een bedrijf gebruikt). Wanneer u niet instemt met dit contact (‘Contract’ of ‘Gebruikersovereenkomst’), dient u niet op Nu lid worden (of een soortgelijke link) te klikken en dient u zich geen toegang te verschaffen tot de Services of deze anderszins te gebruiken. Als u dit contract wilt beëindigen, kunt u dit op elk gewenst moment doen door uw account te sluiten en onze Services niet langer te openen of te gebruiken.
 
-Services
+# Services
 
 Dit Contract is van toepassing op Aliconnect.com, apps van Aliconnect, Slideshare, Aliconnect Learning en andere Aliconnect-websites, apps, berichten en andere services waarin wordt aangegeven dat ze worden aangeboden onder dit Contract (‘Services’), inclusief gegevensverzameling voor deze Services buiten de website, zoals advertenties en de plug-ins Solliciteren met Aliconnect en Delen met Aliconnect. Geregistreerde gebruikers van onze Services zijn ‘Leden’ en niet-geregistreerde gebruikers zijn ‘Bezoekers’.
 
-Aliconnect
+# Aliconnect
 
 U gaat dit Contract aan met Aliconnect (waarnaar ook met ‘we’ en ‘ons’ wordt verwezen).
 
