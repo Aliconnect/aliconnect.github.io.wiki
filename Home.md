@@ -3,7 +3,7 @@
 <!-- DOCGEN START -->
 <nav class='doctop'>
 </nav>
-![Welkom](img/Home.png)
+![Welkom](/img/Home.png)
 <!-- DOCGEN END -->
 
 Onze missie is om organisaties _efficiënter_ en _effectiever_ te laten samenwerken en de strategie daarvoor is te zorgen voor de _hoogste kwaliteit_ van informatie binnen een organisatie. De absolute waarheid, overal en op ieder moment.
