@@ -3,7 +3,7 @@
 <!-- DOCGEN START -->
 <nav class='doctop'>
 <a href='Explore-Privacy-policy'><span>←</span> <small>Explore-Privacy-policy</small></a>
-&nbsp
+<span>
 <a href='Explore-Copyright-policy' style='float:right;'><small>Explore-Copyright-policy</small> <span>→</span></a>
 </nav>
 <!-- DOCGEN END -->
