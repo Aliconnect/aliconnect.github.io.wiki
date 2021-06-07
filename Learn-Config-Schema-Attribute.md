@@ -1,8 +1,5 @@
 # Schema Attribute
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 Toelichting
 
 # Coonfig

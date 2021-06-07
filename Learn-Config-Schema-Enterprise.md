@@ -1,8 +1,5 @@
 # Config Schema Enterprise
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 Toelichting
 
 # Configuration

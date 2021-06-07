@@ -1,8 +1,5 @@
 # Setup AimNode SSL
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 ## Aanvraag certificaat
 1. IIS
   1. Server-Certificaten

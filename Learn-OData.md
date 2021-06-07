@@ -1,10 +1,7 @@
 # Learn OData
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 Toelichting Learn-OData
-<!-- CHAPTER START -->
+<!-- DOCGEN START CHAPTER -->
 ## [Basic Tutorial](Learn-OData-Basics)
 
 
@@ -48,4 +45,4 @@ The OData Protocol is different from other REST-based web service approaches in 
 
 Services are encouraged to follow the URL construction conventions defined in this specification when possible as consistency promotes an ecosystem of reusable client components and libraries. [Lees verder...](Learn-OData-URL-Conventions)
 
-<!-- CHAPTER END -->
+<!-- CHAPTER DOCGEN END -->

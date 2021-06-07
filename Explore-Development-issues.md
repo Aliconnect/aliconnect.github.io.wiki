@@ -1,8 +1,5 @@
 # TODO
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 URL Rewrite api altijd expliciet verwijzen naar index.php, anders onstaat een cors error.
 
 # Listview download msExcel

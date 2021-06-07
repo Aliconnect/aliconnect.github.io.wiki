@@ -1,8 +1,5 @@
 # Setup Windows SNMP Service
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 ## Windows Server 2012
 1. Run `Programmas en onderdelen`
 1. `Windows onderdelen in- of uitschakelen`

@@ -1,8 +1,5 @@
 # Schema Folder
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 Toelichting
 
 # Configuration

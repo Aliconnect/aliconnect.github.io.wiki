@@ -1,8 +1,5 @@
 # Schema ControlIO
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 Toelichting
 
 # Configuration

@@ -1,8 +1,5 @@
 # Schema EquipmentModule
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 Toelichting
 
 # Configuration

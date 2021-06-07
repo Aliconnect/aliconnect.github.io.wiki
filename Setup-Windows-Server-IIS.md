@@ -1,8 +1,5 @@
 # Setup PHP Windows IIS Webserver
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 ### Aanmaken Regels
 1. Panel left
     1. Windows Defender Firewall ...

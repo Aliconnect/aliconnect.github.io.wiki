@@ -1,8 +1,5 @@
 # Learn Config Schema Basics
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 Toelichting
 
 # Basic HTML

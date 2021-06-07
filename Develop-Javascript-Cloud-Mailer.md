@@ -1,8 +1,5 @@
 # Javascript Cloud Mailer
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 ```html
 <!DOCTYPE html>
 <html>

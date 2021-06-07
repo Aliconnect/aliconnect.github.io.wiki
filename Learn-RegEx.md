@@ -1,8 +1,5 @@
 # Regex
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 # Special Characters
 
 - `\`: escape

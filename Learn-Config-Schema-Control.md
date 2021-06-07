@@ -1,8 +1,5 @@
 # Schema Control
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 Toelichting
 
 # Config

@@ -1,8 +1,5 @@
 # Hoe maak ik de app installeerbaar
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 - The web app is not already installed
 - Meets a user engagement heuristic
 - Be served over HTTPS

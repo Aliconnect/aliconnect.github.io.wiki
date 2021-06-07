@@ -1,8 +1,5 @@
 # Get Started
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 
 Get Started
 

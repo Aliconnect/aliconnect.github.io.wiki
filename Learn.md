@@ -1,10 +1,7 @@
 # Learn
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
 
-
-<!-- CHAPTER START -->
+<!-- DOCGEN START CHAPTER -->
 ## [Markdown](Learn-Markdown)
 
 # Examples
@@ -23,4 +20,4 @@ There’s another small quirk to YAML. All YAML files (regardless of their assoc
 
 Array [Lees verder...](Learn-Config)
 
-<!-- CHAPTER END -->
+<!-- CHAPTER DOCGEN END -->

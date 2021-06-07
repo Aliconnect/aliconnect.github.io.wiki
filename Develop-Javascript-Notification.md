@@ -1,8 +1,5 @@
 # Develop-Javascript-Notification
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 ```html
 <!DOCTYPE html>
 <html>
@@ -100,8 +97,3 @@
 </body>
 </html>
 ```
-
-<!-- CHAPTER START -->
-
-
-<!-- CHAPTER END -->

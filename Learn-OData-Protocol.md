@@ -1,8 +1,5 @@
 # Overview
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 The OData Protocol is different from other REST-based web service approaches in that it provides a uniform way to describe both the data and the data model. This improves semantic interoperability between systems and allows an ecosystem to emerge.
 
 Towards that end, the OData Protocol follows these design principles:

@@ -1,8 +1,5 @@
 # Setup AimNode FTP
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 ## Setup Windows FTP gebruiker
 1. `Windows`+`R` Run: `compmgmt.msc`
 1. Folder `Systeemwerkset\Lokale gebruikers en groepen\Gebruikers`

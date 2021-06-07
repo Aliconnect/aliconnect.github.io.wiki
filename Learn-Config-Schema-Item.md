@@ -1,8 +1,5 @@
 # Schema Item
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 Toelichting
 
 # Configuration

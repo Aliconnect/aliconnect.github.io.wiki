@@ -1,8 +1,5 @@
 # Cookiebeleid
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 Door onze Services te blijven bezoeken of gebruiken, stemt u in met ons gebruik van cookies en soortgelijke technologieën voor de doeleinden die we in dit beleid beschrijven.
 
 ## Welke technologieën worden gebruikt?

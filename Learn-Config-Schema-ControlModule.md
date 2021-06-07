@@ -1,8 +1,5 @@
 # Schema ControlModule
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 Toelichting
 
 # Configuration

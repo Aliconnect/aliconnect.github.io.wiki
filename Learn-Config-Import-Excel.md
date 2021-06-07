@@ -1,8 +1,5 @@
 # Create Excel web API import
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 ## Create API call URL
 
 ```YAML

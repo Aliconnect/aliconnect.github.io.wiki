@@ -1,8 +1,5 @@
 # HTTP Response codes
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 # HTTP Response error codes
 - `400` : Bad Request
 - `401` : Unauthorized

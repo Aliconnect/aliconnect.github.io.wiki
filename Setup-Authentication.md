@@ -1,8 +1,5 @@
 # Setting up authentication
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 default
 - authorizationUrl: https://login.aliconnect.nl/api/oauth2
 - tokenUrl: https://login.aliconnect.nl/api/token

@@ -1,8 +1,5 @@
 # Systeem configuratie
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 # Instellen locatie api data server
 
 als optie in html

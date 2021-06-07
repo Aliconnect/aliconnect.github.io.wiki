@@ -1,8 +1,5 @@
 # JSON Web Token JWT
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
    The "iss" (issuer) claim identifies the principal that issued the
    JWT.  The processing of this claim is generally application specific.
    The "iss" value is a case-sensitive string containing a StringOrURI

@@ -1,6 +1,8 @@
 # Gebruikersvoorwaarden
 
 <!-- DOCGEN START -->
+
+![Gebruikersvoorwaarden](img/Explore-Terms-of-use.png)
 <!-- DOCGEN END -->
 
 # Contract

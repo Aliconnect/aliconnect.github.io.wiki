@@ -1,8 +1,5 @@
 # Login Local
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 ```js
 const aimConfig = {
   auth: {

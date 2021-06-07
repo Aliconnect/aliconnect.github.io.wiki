@@ -1,8 +1,5 @@
 # login
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
   </script>
 </head>
 <body>

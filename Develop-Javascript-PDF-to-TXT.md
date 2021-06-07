@@ -1,8 +1,5 @@
 # PDF 2 TEXT
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 ```html
 <!DOCTYPE html>
 <html lang="en">

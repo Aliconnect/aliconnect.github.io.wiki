@@ -1,8 +1,5 @@
 # Roadmap
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 
 ## Security
 1. [ ] Integratie van scope domain, schemas, fields, data

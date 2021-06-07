@@ -1,17 +1,14 @@
 # Explore
 
-<!-- DOCGEN START -->
 
-![Explore](img/Explore.png)
-<!-- DOCGEN END -->
-
-
-<!-- CHAPTER START -->
+<!-- DOCGEN START CHAPTER -->
 ## [Overview](Explore-Overview)
 
 Array [Lees verder...](Explore-Overview)
 
 ## [Gebruikersvoorwaarden](Explore-Terms-of-use)
+
+[![Gebruikersvoorwaarden](img/Explore-Terms-of-use.png)](Explore-Terms-of-use)
 
 # Contract [Lees verder...](Explore-Terms-of-use)
 
@@ -55,4 +52,4 @@ een verklaring waarin u vermeldt dat u er te goeder trouw van bent overtuigd dat
 
 URL Rewrite api altijd expliciet verwijzen naar index.php, anders onstaat een cors error. [Lees verder...](Explore-Development-issues)
 
-<!-- CHAPTER END -->
+<!-- CHAPTER DOCGEN END -->

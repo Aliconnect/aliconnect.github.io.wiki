@@ -1,8 +1,5 @@
 # YAML Rule Configuration
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 YAML Rule Configuration
 
 ```yaml

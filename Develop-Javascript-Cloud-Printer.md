@@ -1,8 +1,5 @@
 # Javascript Cloud Printer
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 
 ```html
 <!DOCTYPE html>

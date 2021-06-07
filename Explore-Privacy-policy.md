@@ -1,8 +1,5 @@
 # Uw privacy is belangrijk
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 De missie van Aliconnect is om professionals van over de hele wereld met elkaar in contact te brengen, zodat ze productiever en succesvoller kunnen worden. Bij deze missie staat centraal dat we transparantie bieden over welke gegevens we over u verzamelen, hoe deze gegevens worden gebruikt en met wie de gegevens worden gedeeld.
 
 Dit Privacybeleid is van toepassing wanneer u gebruikmaakt van onze Services (zie onderstaande beschrijving). We bieden onze gebruikers keuzes over de gegevens die we verzamelen, gebruiken en delen zoals is beschreven in dit Privacybeleid, het Cookiebeleid, de Instellingen en ons Helpcentrum.

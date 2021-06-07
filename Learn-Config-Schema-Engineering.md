@@ -1,10 +1,7 @@
 # Engineering
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
 
-
-<!-- CHAPTER START -->
+<!-- DOCGEN START CHAPTER -->
 ## [Config Schema Enterprise](Learn-Config-Schema-Enterprise)
 
 Toelichting [Lees verder...](Learn-Config-Schema-Enterprise)
@@ -52,4 +49,4 @@ Toelichting [Lees verder...](Learn-Config-Schema-Device)
 
 Toelichting [Lees verder...](Learn-Config-Schema-Attribute)
 
-<!-- CHAPTER END -->
+<!-- CHAPTER DOCGEN END -->

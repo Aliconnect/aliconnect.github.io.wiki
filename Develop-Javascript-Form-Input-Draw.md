@@ -1,8 +1,5 @@
 # Form Input Draw
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 
 # Basis voor een HTML file `index.html`
 

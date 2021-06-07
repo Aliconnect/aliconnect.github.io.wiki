@@ -1,8 +1,5 @@
 # Introduction
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 Services are encouraged to follow the URL construction conventions defined in this specification when possible as consistency promotes an ecosystem of reusable client components and libraries.
 
 ## Terminology

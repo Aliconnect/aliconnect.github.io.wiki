@@ -1,8 +1,5 @@
 # Schema Unit
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 Toelichting
 
 # Configuration

@@ -1,8 +1,5 @@
 # Extend aim
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 
 ```JS
 Aim.load({

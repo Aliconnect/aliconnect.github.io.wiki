@@ -1,8 +1,5 @@
 # How to write wiki documenten
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 Verwijzing naar bestanden in repositorie
 
 - `js/README.md` bestand `[README.md bestand](../tree/main/js)`

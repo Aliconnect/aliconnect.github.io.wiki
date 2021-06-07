@@ -1,8 +1,5 @@
 # Basic request
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 url object
 - method:
 - protocol:

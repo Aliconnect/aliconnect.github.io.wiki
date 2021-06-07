@@ -1,10 +1,7 @@
 # Develop
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
 
-
-<!-- CHAPTER START -->
+<!-- DOCGEN START CHAPTER -->
 ## [Develop Learn](Develop-Learn)
 
 Toelichting [Lees verder...](Develop-Learn)
@@ -274,4 +271,4 @@ const aimConfig = {
 
 Array [Lees verder...](Setup)
 
-<!-- CHAPTER END -->
+<!-- CHAPTER DOCGEN END -->

@@ -1,10 +1,7 @@
 # Config
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
 
-
-<!-- CHAPTER START -->
+<!-- DOCGEN START CHAPTER -->
 ## [Get Started](Learn-Config-Get-started)
 
 
@@ -14,4 +11,4 @@ Get Started [Lees verder...](Learn-Config-Get-started)
 
 Array [Lees verder...](Learn-Config-Schema)
 
-<!-- CHAPTER END -->
+<!-- CHAPTER DOCGEN END -->

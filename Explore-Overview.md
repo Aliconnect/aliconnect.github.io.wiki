@@ -1,10 +1,7 @@
 # Overview
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
 
-
-<!-- CHAPTER START -->
+<!-- DOCGEN START CHAPTER -->
 ## [Product overzicht](Explore-Overview-Product)
 
 Voor iedere type klant een afgestemd product [Lees verder...](Explore-Overview-Product)
@@ -13,4 +10,4 @@ Voor iedere type klant een afgestemd product [Lees verder...](Explore-Overview-P
 
 Authenticatie [Lees verder...](Explore-Authenticatie)
 
-<!-- CHAPTER END -->
+<!-- CHAPTER DOCGEN END -->

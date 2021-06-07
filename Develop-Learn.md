@@ -1,10 +1,7 @@
 # Develop Learn
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 Toelichting
-<!-- CHAPTER START -->
+<!-- DOCGEN START CHAPTER -->
 ## [Create Excel web API import](Learn-Config-Import-Excel)
 
 ## Create API call URL [Lees verder...](Learn-Config-Import-Excel)
@@ -123,4 +120,4 @@ met een eenvoudige text editor en dus altijd te lezen. We schrijven dus niet in 
 - documentatie in het project is altijd geschreven in een `README.md` bestand
  [Lees verder...](Learn-Documentatie-schrijven)
 
-<!-- CHAPTER END -->
+<!-- CHAPTER DOCGEN END -->

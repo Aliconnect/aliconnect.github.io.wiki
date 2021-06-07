@@ -1,8 +1,5 @@
 # Web.config
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 # Web.config
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>

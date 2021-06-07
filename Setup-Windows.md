@@ -1,10 +1,7 @@
 # Setup-Windows
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 Toelichting Setup-Windows
-<!-- CHAPTER START -->
+<!-- DOCGEN START CHAPTER -->
 ## [Windows logo key  + R, type `shell:startup`, the](Setup-Windows-Auto-start-application)
 
  [Lees verder...](Setup-Windows-Auto-start-application)
@@ -205,4 +202,4 @@ This trick can be used for all sorts of things, including syncing any folder wit
 ```
  [Lees verder...](Setup-Windows-Web.config)
 
-<!-- CHAPTER END -->
+<!-- CHAPTER DOCGEN END -->

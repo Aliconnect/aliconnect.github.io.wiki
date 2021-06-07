@@ -1,8 +1,5 @@
 # OData JSON Format
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 - a single primitive value
 - a collection of primitive values
 - a single complex type value

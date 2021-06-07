@@ -1,8 +1,5 @@
 # Schema Site
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 
 Schema Site
 

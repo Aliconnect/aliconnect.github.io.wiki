@@ -1,8 +1,5 @@
 # Automatic reboot and reload control software
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 ## Configure automatic donwload of software.
 
 Edit the `control.json` configuration file

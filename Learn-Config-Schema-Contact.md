@@ -1,8 +1,5 @@
 # Schema Contact
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 # Derived from Item
 
 ```yaml

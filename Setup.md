@@ -1,10 +1,7 @@
 # Setup
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
 
-
-<!-- CHAPTER START -->
+<!-- DOCGEN START CHAPTER -->
 ## [Setting up authentication](Setup-Authentication)
 
 default
@@ -47,4 +44,4 @@ Toelichting Setup-Windows [Lees verder...](Setup-Windows)
 
  [Lees verder...](Tutorial)
 
-<!-- CHAPTER END -->
+<!-- CHAPTER DOCGEN END -->

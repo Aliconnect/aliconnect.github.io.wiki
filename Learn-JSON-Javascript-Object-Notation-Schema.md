@@ -1,8 +1,5 @@
 # JSON Javascript Object Notation Schema getting started
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 
 For example:
 

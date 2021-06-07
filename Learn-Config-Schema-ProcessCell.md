@@ -1,8 +1,5 @@
 # Schema ProcessCell
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 
 Schema ProcessCell
 

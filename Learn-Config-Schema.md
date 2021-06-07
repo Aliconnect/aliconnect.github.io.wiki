@@ -1,10 +1,7 @@
 # Schema
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
 
-
-<!-- CHAPTER START -->
+<!-- DOCGEN START CHAPTER -->
 ## [Learn Config Schema Basics](Learn-Config-Schema-Basics)
 
 Toelichting [Lees verder...](Learn-Config-Schema-Basics)
@@ -25,4 +22,4 @@ Array [Lees verder...](Learn-Config-Schema-CRM)
 
 Array [Lees verder...](Learn-Config-Schema-Engineering)
 
-<!-- CHAPTER END -->
+<!-- CHAPTER DOCGEN END -->

@@ -1,8 +1,5 @@
 # Setup Firefox
 
-<!-- DOCGEN START -->
-<!-- DOCGEN END -->
-
 1. Visit `about:config` on your browser then search for `network.dns.native-is-localhost`
 1. The default value is `false`. Toggle to `true` and you'll be good to go
 1. risky: only localhost pages can be queried.
