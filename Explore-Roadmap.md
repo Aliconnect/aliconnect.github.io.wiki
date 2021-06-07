@@ -1,14 +1,11 @@
 # Roadmap
 
-
 Introductie
 
 ## Security
 1. [ ] Integratie van scope domain, schemas, fields, data
-
 1. [ ] rechten: sub=user, aud=host, aud+sub = alleen gebruiker, aud zonder sub (domain), geen aud geen sub = public.
 1. [ ] Let op client get, secret in response
-
 
 ## Object Manager
 1. [ ] AIM.Files
@@ -161,7 +158,6 @@ Introductie
 # Github
 1. [ ] documenteren werkwijze github, master, branche, hoe dashbord enz. Uiteindelijk filezilla, en hoe publish npm
 
-
 ## Digital Twin
 1. [ ] Config kleur wwn mesh?
 
@@ -209,12 +205,10 @@ Introductie
 1. [ ] EA data in AIM
 1. [ ] EA eisen, hoe werkt dit mbt status, koppelen aan AIM?
 
-
 ## Projects
 ### EHT
   1. [ ] project directeur Geert Quicken
   1. [ ] Geert-Jan van Oosterhout
-
 
 1. [ ] Afloop installeer app !! indien geen mobile webbrowser !!
 
@@ -277,7 +271,6 @@ Introductie
   1. [ ] SCADA Alert messages
   1. [ ] Functions with first uppercase are Object Function (new)
 
-
 ## Install / setup
 1. [ ] Beschrijven, instellen tijd synchronisatie op server
 
@@ -289,7 +282,6 @@ setup
 1. World Wide Web Services
 1. Application Development Feature
 1. CGI
-
 
 1. Localhost
 1. Web Platform Installer
@@ -303,6 +295,10 @@ setup
 1. `\aliconnect\node_modules\@aliconnect\sdk\api`
 1. URL Rewrite installeren, zoeken, add, install, accept
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Explore-Copyright-policy' class='prev'><span>←</span> <small>Explore-Copyright-policy</small></a><span> | </span><a href='Explore-Changelog' class='next'><small>Explore-Changelog</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Explore-Copyright-policy' class='prev'><span>←</span> <small>Explore-Copyright-policy</small></a>
+<span> | </span>
+<a href='Explore-Changelog' class='next'><small>Explore-Changelog</small> <span>→</span></a>
+</nav>
+<!-- END -->

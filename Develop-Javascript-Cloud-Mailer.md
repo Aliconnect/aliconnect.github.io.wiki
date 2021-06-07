@@ -1,6 +1,5 @@
 # Javascript Cloud Mailer
 
-
 Introductie
 
 ```html
@@ -104,6 +103,10 @@ Introductie
 </html>
 ```
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Develop-Javascript-Aliconnect-Login' class='prev'><span>←</span> <small>Develop Javascript Aliconnect Login</small></a><span> | </span><a href='Develop-Javascript-Cloud-Printer' class='next'><small>Develop Javascript Cloud Printer</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Develop-Javascript-Aliconnect-Login' class='prev'><span>←</span> <small>Develop Javascript Aliconnect Login</small></a>
+<span> | </span>
+<a href='Develop-Javascript-Cloud-Printer' class='next'><small>Develop Javascript Cloud Printer</small> <span>→</span></a>
+</nav>
+<!-- END -->

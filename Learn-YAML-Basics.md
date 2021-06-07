@@ -1,6 +1,5 @@
 # YAML Basics
 
-
 YAML Basics uitleg
 
 There’s another small quirk to YAML. All YAML files (regardless of their association with Ansible or not) can optionally begin with `---` and end with `...`. This is part of the YAML format and indicates the start and end of a document.
@@ -265,6 +264,10 @@ bar:
 
 What we have done there is inject a new object into foo, AND save it as an anchor, which we can then use to inject the same object into bar.
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Markdown' class='prev'><span>←</span> <small>Learn-Markdown</small></a><span> | </span><a href='Learn-Config' class='next'><small>Learn Config</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-Markdown' class='prev'><span>←</span> <small>Learn-Markdown</small></a>
+<span> | </span>
+<a href='Learn-Config' class='next'><small>Learn Config</small> <span>→</span></a>
+</nav>
+<!-- END -->

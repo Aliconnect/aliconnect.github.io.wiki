@@ -1,6 +1,5 @@
 # Overview
 
-
 The OData Protocol is different from other REST-based web service approaches in that it provides a uniform way to describe both the data and the data model. This improves semantic interoperability between systems and allows an ecosystem to emerge.
 
 Towards that end, the OData Protocol follows these design principles:
@@ -2614,7 +2613,6 @@ POST http://host/service/Customers('ALFKI')/SampleEntities.CreateOrder
 
 If-Match: W/"MjAxOS0wMy0yMVQxMzowNVo="
 
-
 {
  "items": [
 
@@ -2794,10 +2792,8 @@ Content-Type: application/http
 GET /service/Customers('ALFKI')
 Host: host
 
-
 --batch_36522ad7-fc75-4b56-8c71-56071383e77b
 Content-Type: multipart/mixed; boundary=changeset_77162fcd-b8da-41ac-a9f8-9357efbbd
-
 
 --changeset_77162fcd-b8da-41ac-a9f8-9357efbbd
 Content-Type: application/http
@@ -2830,7 +2826,6 @@ Content-Type: application/http
 
 GET /service/Products HTTP/1.1
 Host: host
-
 
 --batch_36522ad7-fc75-4b56-8c71-56071383e77b--
 
@@ -2868,7 +2863,6 @@ Content-Length: ###
 Content-Type: application/http
 Content-ID: 2
 
-
 POST $1/Orders HTTP/1.1
 Host: host
 Content-Type: application/json
@@ -2899,18 +2893,15 @@ GET /service/Employees(0) HTTP/1.1
 Host: host
 Accept: application/json
 
-
 --batch_36522ad7-fc75-4b56-8c71-56071383e77b
 Content-Type: application/http
 Content-ID: 2
-
 
 PATCH /service/Employees(0) HTTP/1.1
 Host: host
 Content-Type: application/json
 Content-Length: ###
 If-Match: $1
-
 
 {
 
@@ -2945,7 +2936,6 @@ OData-Version: 4.0
 Content-Length: ####
 Content-Type: multipart/mixed; boundary=b_243234_25424_ef_892u748
 
-
 --b_243234_25424_ef_892u748
 Content-Type: application/http
 
@@ -2958,20 +2948,16 @@ Content-Length: ###
 --b_243234_25424_ef_892u748
 Content-Type: multipart/mixed; boundary=cs_12u7hdkin252452345eknd_383673037
 
-
 --cs_12u7hdkin252452345eknd_383673037
 Content-Type: application/http
 Content-ID: 1
-
 
 HTTP/1.1 201 Created
 Content-Type: application/json
 Location: http://host/service.svc/Customer('POIUY')
 Content-Length: ###
 
-
 <JSON representation of the new Customer entity>
-
 
 --cs_12u7hdkin252452345eknd_383673037
 Content-Type: application/http
@@ -3007,7 +2993,6 @@ HTTP/1.1 202 Accepted
 Location: http://service-root/async-monitor-0
 Retry-After: ###
 
-
 When interrogating the monitor URL only the first request in the batch has finished processing and all the remaining requests are still being processed. Note that the actual multi-part batch response itself is contained in an application/http wrapper as it is a response to a status monitor resource:
 
 HTTP/1.1 200 Ok
@@ -3018,7 +3003,6 @@ HTTP/1.1 200 Ok
 OData-Version: 4.0
 Content-Length: ####
 Content-Type: multipart/mixed; boundary=b_243234_25424_ef_892u748
-
 
 --b_243234_25424_ef_892u748
 Content-Type: application/http
@@ -3036,7 +3020,6 @@ HTTP/1.1 202 Accepted
 Location: http://service-root/async-monitor
 Retry-After: ###
 
-
 --b_243234_25424_ef_892u748--
 
 After some time the client makes a second request using the returned monitor URL, not explicitly accepting application/http. The batch is completely processed and the response is the final result.
@@ -3048,10 +3031,8 @@ OData-Version: 4.0
 Content-Length: ####
 Content-Type: multipart/mixed; boundary=b_243234_25424_ef_892u748
 
-
 --b_243234_25424_ef_892u748
 Content-Type: multipart/mixed; boundary=cs_12u7hdkin252452345eknd_383673037
-
 
 --cs_12u7hdkin252452345eknd_383673037
 Content-Type: application/http
@@ -3069,7 +3050,6 @@ Content-ID: 2
 
 HTTP/1.1 204 No Content
 Host: host
-
 
 --cs_12u7hdkin252452345eknd_383673037--
 
@@ -3727,6 +3707,10 @@ Optional action and function parameters
 
 continue-on-error for operations on collections
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-OData-Protocol-Details' class='prev'><span>←</span> <small>Learn OData Protocol Details</small></a><span> | </span><a href='Learn-OData-URL-Conventions' class='next'><small>Learn OData URL Conventions</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-OData-Protocol-Details' class='prev'><span>←</span> <small>Learn OData Protocol Details</small></a>
+<span> | </span>
+<a href='Learn-OData-URL-Conventions' class='next'><small>Learn OData URL Conventions</small> <span>→</span></a>
+</nav>
+<!-- END -->

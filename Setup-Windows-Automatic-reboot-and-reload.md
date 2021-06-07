@@ -1,6 +1,5 @@
 # Automatic reboot and reload control software
 
-
 ## Configure automatic donwload of software.
 
 Edit the `control.json` configuration file
@@ -29,6 +28,10 @@ ws.request ({ url: "http://192.168.0.135/reboot()" }, function() {
 });
 ```
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Auto-start-application' class='prev'><span>←</span> <small>Setup Windows Auto start application</small></a><span> | </span><a href='Setup-Windows-Server-FTP' class='next'><small>Setup Windows Server FTP</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Setup-Windows-Auto-start-application' class='prev'><span>←</span> <small>Setup Windows Auto start application</small></a>
+<span> | </span>
+<a href='Setup-Windows-Server-FTP' class='next'><small>Setup Windows Server FTP</small> <span>→</span></a>
+</nav>
+<!-- END -->

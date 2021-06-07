@@ -1,6 +1,5 @@
 # Introduction
 
-
 Services are encouraged to follow the URL construction conventions defined in this specification when possible as consistency promotes an ecosystem of reusable client components and libraries.
 
 ## Terminology
@@ -646,7 +645,6 @@ Example 54: all products with a Name less than 'Milk':
 ```
 http://host/service/Products?$filter=Name lt 'Milk'
 ```
-
 
 ##### Less Than or Equal
 The `le` operator returns true if the left operand is less than or equal to the right operand, otherwise it returns false.
@@ -1800,6 +1798,8 @@ Example 138: JSON array of strings as parameter alias value – note that [, ], 
 http://host/service/Products/Model.WithIngredients(Ingredients=@i)?@i=["Carrots","Ginger","Oranges"]
 ```
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-OData-Protocol' class='prev'><span>←</span> <small>Learn OData Protocol</small></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-OData-Protocol' class='prev'><span>←</span> <small>Learn OData Protocol</small></a>
+</nav>
+<!-- END -->

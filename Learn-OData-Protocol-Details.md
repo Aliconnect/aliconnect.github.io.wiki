@@ -11,12 +11,10 @@ Aim.load({
 
 > Requests with path, data proerties headers += {"Content-Type":"application/json"}
 
-
 # Batch request
 
 First JSON batch request
 First you construct the JSON batch request for the previous example. In this scenario, the individual requests are not interdependent in any way and therefore can be placed into the batch request in any order.
-
 
 ```HTTP
 POST https://graph.microsoft.com/v1.0/$batch
@@ -65,7 +63,6 @@ return Aim.load({
 });
 ```
 Responses to the batched requests might appear in a different order. The id property can be used to correlate individual requests and responses.
-
 
 ```HTTP
 200 OK
@@ -165,6 +162,10 @@ If an individual request fails, any request that depends on that request fails w
 ## Bypassing URL length limitations with batching
 An additional use case for JSON batching is to bypass URL length limitations. In cases where the filter clause is complex, the URL length might surpass limitations built into browsers or other HTTP clients. You can use JSON batching as a workaround for running these requests because the lengthy URL simply becomes part of the request payload.
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-OData-Object-ID-Definition' class='prev'><span>←</span> <small>Learn OData Object ID Definition</small></a><span> | </span><a href='Learn-OData-Protocol' class='next'><small>Learn OData Protocol</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-OData-Object-ID-Definition' class='prev'><span>←</span> <small>Learn OData Object ID Definition</small></a>
+<span> | </span>
+<a href='Learn-OData-Protocol' class='next'><small>Learn OData Protocol</small> <span>→</span></a>
+</nav>
+<!-- END -->

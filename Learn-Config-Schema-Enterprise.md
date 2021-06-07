@@ -1,6 +1,5 @@
 # Config Schema Enterprise
 
-
 Toelichting
 
 # Configuration
@@ -97,6 +96,8 @@ components:
           filter: 1
 ```
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-Site' class='next'><small>Learn Config Schema Site</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-Config-Schema-Site' class='next'><small>Learn Config Schema Site</small> <span>→</span></a>
+</nav>
+<!-- END -->

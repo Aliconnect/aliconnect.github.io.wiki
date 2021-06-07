@@ -1,6 +1,5 @@
 # What Are Symbolic Links?
 
-
 This trick can be used for all sorts of things, including syncing any folder with programs like Dropbox, Google Drive, and OneDrive.
 
 There are two type of symbolic links: Hard and soft. Soft symbolic links work similarly to a standard shortcut. When you open a soft link to a folder, you will be redirected to the folder where the files are stored.  However, a hard link makes it appear as though the file or folder actually exists at the location of the symbolic link, and your applications won’t know any better. That makes hard symbolic links more useful in most situations.
@@ -25,14 +24,12 @@ Use /J to create a hard link pointing to a directory, also known as a directory 
 
 `mklink /J Link Target`
 
-
 So, for example, if you wanted to create a hard link at C:\LinkToFolder that pointed to C:\Users\Name\OriginalFolder, you’d run the following command:
 
 mklink /J C:\LinkToFolder C:\Users\Name\OriginalFolder
 You’ll need to put quotation marks around paths with spaces. For example, if the folders are instead named C:\Link To Folder and C:\Users\Name\Original Folder, you’d use the following command instead:
 
 mklink /J "C:\Link To Folder" "C:\Users\Name\Original Folder"
-
 
 If you see the message “You do not have sufficient privilege to perform this operation.”, you need to launch the Command Prompt as Administrator before running the command.
 
@@ -46,6 +43,10 @@ You can then right-click inside a different folder, point to the “Drop As” m
 How to Delete Symbolic Links
 To get rid of a symbolic link, you can simply delete it like you would any other file or directory. Just be careful to delete the link itself rather than the file or directory it’s linking to.
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Server-SSL' class='prev'><span>←</span> <small>Setup Windows Server SSL</small></a><span> | </span><a href='Setup-Windows-Web.config' class='next'><small>Setup Windows Web.config</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Setup-Windows-Server-SSL' class='prev'><span>←</span> <small>Setup Windows Server SSL</small></a>
+<span> | </span>
+<a href='Setup-Windows-Web.config' class='next'><small>Setup Windows Web.config</small> <span>→</span></a>
+</nav>
+<!-- END -->

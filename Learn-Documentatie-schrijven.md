@@ -1,6 +1,5 @@
 # Hoe schrijf je documentatie
 
-
 - We schrijven documentatie in een text formaat zodat deze gelezen kan worden platform onafhankelijk
 met een eenvoudige text editor en dus altijd te lezen. We schrijven dus niet in MS-Word.
 - Documentatie in de wiki wordt niet geinstalleerd op een systeem
@@ -9,6 +8,8 @@ met een eenvoudige text editor en dus altijd te lezen. We schrijven dus niet in 
 - bestandsnamen hebben nooit een `_` of een ` `, alle woorden zijn gescheiden door een `-` teken.
 - documentatie in het project is altijd geschreven in een `README.md` bestand
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Wiki-Write-document' class='prev'><span>←</span> <small>Learn Wiki Write document</small></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-Wiki-Write-document' class='prev'><span>←</span> <small>Learn Wiki Write document</small></a>
+</nav>
+<!-- END -->

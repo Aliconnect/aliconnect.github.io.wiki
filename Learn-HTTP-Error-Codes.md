@@ -1,6 +1,5 @@
 # HTTP Response codes
 
-
 Introductie
 
 # HTTP Response error codes
@@ -60,9 +59,10 @@ Introductie
 - `598` : Network read timeout error
 - `599` : Network connect timeout error"
 
-
-![Profile](images/mvankampen.jpg) <br> Max van Kampen <br> CEO, Founder, Alicon, Aliconnect <br> [max.van.kampen@alicon.nl](mailto:max.van.kampen@alicon.nl)
-
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Coding-Naming-conventions' class='prev'><span>←</span> <small>Learn-Coding-Naming-conventions</small></a><span> | </span><a href='Learn-Inline-Documentation' class='next'><small>Learn-Inline-Documentation</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-Coding-Naming-conventions' class='prev'><span>←</span> <small>Learn-Coding-Naming-conventions</small></a>
+<span> | </span>
+<a href='Learn-Inline-Documentation' class='next'><small>Learn-Inline-Documentation</small> <span>→</span></a>
+</nav>
+<!-- END -->

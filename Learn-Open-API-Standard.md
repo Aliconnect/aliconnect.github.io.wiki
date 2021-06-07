@@ -1,6 +1,5 @@
 # Open API Standard 3.0
 
-
 Introductie
 
 ### Swagger editor example
@@ -70,11 +69,9 @@ Ophalen van de API definitie
 
 [/{host}/api/v1/openapi.json](/api/v1/openapi.json)
 
-
 - [Open API Specification 3.0.0](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/3.0.0.md)
 - [Open API Specification 3.0.1](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/3.0.1.md)
 - [Open API Specification 3.0.2](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/3.0.2.md)
-
 
 ## Properties
 The following properties are taken directly from the JSON Schema definition and follow the same specifications:
@@ -95,7 +92,6 @@ In JSON Schema Draft 4, exclusiveMinimum and exclusiveMaximum work differently. 
 This was changed to have better keyword independence.
 
 Other than the JSON Schema subset fields, the following fields MAY be used for further schema documentation:
-
 
 ```
 "type": "integer",
@@ -160,7 +156,6 @@ number no enumeration
 	"enum": [ 1, 2, 3 ],
 ```
 "value" = 2
-
 
 ```
 	"type": "string",
@@ -241,15 +236,16 @@ textarea = string
 url = string
 checkbox = boolean
 
-
 files, textarea,url,checkbox,datetime,date,time,text,select,radio,div,email,tel,linkedin,twitter,hidden,options
-
 
 json1,emailaddress,address
 
-
 ![Profile](images/mvankampen.jpg) <br> Max van Kampen <br> CEO, Founder, Alicon, Aliconnect <br> [max.van.kampen@alicon.nl](mailto:max.van.kampen@alicon.nl)
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-OData' class='prev'><span>←</span> <small>Learn OData</small></a><span> | </span><a href='Learn-Open-SSL' class='next'><small>Learn Open SSL</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-OData' class='prev'><span>←</span> <small>Learn OData</small></a>
+<span> | </span>
+<a href='Learn-Open-SSL' class='next'><small>Learn Open SSL</small> <span>→</span></a>
+</nav>
+<!-- END -->

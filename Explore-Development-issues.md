@@ -1,6 +1,5 @@
 # TODO
 
-
 Introductie TODO
 
 URL Rewrite api altijd expliciet verwijzen naar index.php, anders onstaat een cors error.
@@ -14,7 +13,6 @@ beschrijven, hoe configureren. Hoe uitwerken, on hold;
 # Netwerk analyse
 status: on hold
 
-
 # Autostartup Aliconnector
 1. ga naar `%programdata%\Microsoft\Windows\Start Menu\Programs\StartUp`
 1. Maak snelkoppeling naar aliconnector.exe met commandline options
@@ -23,20 +21,17 @@ status: on hold
 1. in web.js staat menu download, popupmenu, `exportJson`. deze roept api aan met `request_type=download`
 1. API voert voormalige `build.php` uit. Deze build moet uitgezocht worden. Input voor build is AIM 2 (SDK 0) en output idem AIM 1.
 
-
 # import/upload excel
 1. prompt=upload
 1. new AIM.Upload (zie upload.js)
 1. Create panel
 1. Load excel file enz.
 
-
 Add folder to account
 ```sql
 exec account.get @accountname = 'test1@alicon.nl'
 exec item.setAttribute @itemID = 3487288, @Name = 'Master', @LinkID = 2790680, @Max = 999
 ```
-
 
 https://aliconnect.nl/chat/wall.html?wall=wall_1
 https://aliconnect.nl/chat/test.html
@@ -73,9 +68,7 @@ https://googleads.googleapis.com/vX
 Google Cloud Printer
 https://gist.github.com/iamniels/1cf24540a4d96afac98cfd04ecd0b5ef
 
-
 Change Atom Account_token
-
 
 `cd C:\Users\Max\AppData\Local\atom\app-1.51.0\resources\app.asar.unpacked\node_modules\dugite\git\mingw64\bin`
 `git config --global user.name maxvankampen`
@@ -84,7 +77,6 @@ Change Atom Account_token
 - hoeft denk ik niet
 1. `Configuratiescherm\Alle Configuratiescherm-onderdelen\Referentiebeheer`
 2. Wachtwoord github verwijderen
-
 
 1. Open je browser
 1. Ga naar url `https://github.com/settings/applications`
@@ -98,20 +90,16 @@ Change Atom Account_token
 1. Copy token naar login
 1. Sluit en Start Atom
 
-
 1. cross domain probleem. Als in de php file de functie array_filter niet goed is afgesloten met parameters bv array_filter([],[],) dan gaat het bij een normale caal goed maar bij een cross domain met header Authorize een cors fout
 
 1. Translate wordt ingeladen bij opstarten via script. Moet een httprequest worden. Tevens taal bijwerken bij het request. Als iemand een andere taal kiest dan dynamisch inlezen. Oh nee, dan pagin averversen, alles translate inlezen enz.
 
-
 1. style sheet voor OM netjes maken
-
 
 1. `FUNCTION [item].[schemaNameArray]` geeft schema array, deze waarde wordt in de API gebruikt voor het bepalen van de schema en Class. Aleen bestaande schema kunnen een schema naam zijn.
 
 1. HISTORY PAYMENT `select top 100 * from his.req order by createdDT DESC`
 1. `exec account.get @accountname='max@alicon.nl'`
-
 
 # Development issues
 
@@ -125,7 +113,6 @@ het betreft:
 
 - in de `access_token` zit een `iss` met bijvoorbeeld de waarde `aliconnect.nl/api`. Kunnen we deze niet gebruiken als url naar de api?
   - Nee dat kan niet want soms willen we de call doen naar een andere server met wel deze access_token. Denke aan een localhost e.d.
-
 
 - Bij een post word de submitter doorgegeven als een POST key met naam en waarde gelijk aan de waarde van de submitter.
 - Safari heeft geen submitter object. Deze waarde moeten we vasthouden door middels een click event de waarde op te slaan in een eigenschap van hher form element.
@@ -146,7 +133,6 @@ todo
 
 # Login.aliconnect.nl
 
-
 # Voorbeeld configuratie
 
 https://samples.aliconnect.nl/form/
@@ -159,12 +145,10 @@ Source: `root.php`
 
 https://aliconnect.nl/?request_type=docbuild
 
-
 # createElement
 
 - Why is the property username not handled as a setAttribute
   - Username is a property of Element. el.username is set and not setAttribute. Use `Username` or `userName` as attribute name.
-
 
   https://rws.aliconnect.nl/tms/a2m/webroot/index_om.html?prompt=config_edit#?prompt=config_edit
 
@@ -178,7 +162,6 @@ https://aliconnect.nl/?request_type=docbuild
 
   Nu wordt deze config gebruikt  bij aanroepen
   https://rws.aliconnect.nl/tms/a2m/webroot/api/System(3448914)?select=*
-
 
   url
 
@@ -249,6 +232,8 @@ https://aliconnect.nl/?request_type=docbuild
   }
   ```
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Explore-Changelog' class='prev'><span>←</span> <small>Explore-Changelog</small></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Explore-Changelog' class='prev'><span>←</span> <small>Explore-Changelog</small></a>
+</nav>
+<!-- END -->

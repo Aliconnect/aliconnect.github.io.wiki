@@ -1,6 +1,5 @@
 # YAML Rule Configuration
 
-
 YAML Rule Configuration
 
 ```yaml
@@ -8,7 +7,6 @@ YAML Rule Configuration
 ```
 
 # State model
-
 
 ```js
 state = state || init;
@@ -79,7 +77,6 @@ Verkeerslichten:
         - WAIT Verkeerslichten.tijd_geel_knipperen
         # tijd pas starten als de gewenste stand is bereikt????
 
-
     zet_op_geel_knipperen:
       entry:
         - Verkeerslichten.Verkeerslicht[].SetStand(geel_knipperen)
@@ -91,7 +88,6 @@ Verkeerslichten:
         WAIT
         WAIT Verkeerslichten.tijd_geel_knipperen;
         this.timerSet(this.tijd_geel_knipperen); // tijd pas starten als de gewenste stand is bereikt????
-
 
       exit:
         Verkeerslichten.Verkeerslicht[].SetStand(gedoofd)
@@ -245,9 +241,12 @@ Verkeerslichten:
           },
         },
 
-
 ```
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Import-Excel' class='prev'><span>←</span> <small>Learn-Config-Import-Excel</small></a><span> | </span><a href='Learn-Coding-Naming-conventions' class='next'><small>Learn-Coding-Naming-conventions</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-Config-Import-Excel' class='prev'><span>←</span> <small>Learn-Config-Import-Excel</small></a>
+<span> | </span>
+<a href='Learn-Coding-Naming-conventions' class='next'><small>Learn-Coding-Naming-conventions</small> <span>→</span></a>
+</nav>
+<!-- END -->

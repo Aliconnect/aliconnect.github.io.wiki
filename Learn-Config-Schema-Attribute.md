@@ -1,6 +1,5 @@
 # Schema Attribute
 
-
 Toelichting
 
 # Coonfig
@@ -187,6 +186,8 @@ components:
         # //AlarmHysteresis:title: Hysteresis type: number step: 0.1
 ```
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-Device' class='prev'><span>←</span> <small>Learn Config Schema Device</small></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-Config-Schema-Device' class='prev'><span>←</span> <small>Learn Config Schema Device</small></a>
+</nav>
+<!-- END -->

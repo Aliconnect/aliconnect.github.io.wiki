@@ -103,6 +103,8 @@ ref:
   script: https://aliconnect.github.io/alicon/js/client.js
 ```
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema' class='next'><small>Learn Config Schema</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-Config-Schema' class='next'><small>Learn Config Schema</small> <span>→</span></a>
+</nav>
+<!-- END -->

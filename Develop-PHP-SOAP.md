@@ -1,15 +1,12 @@
 # Develop PHP SOAP
 
-ArrayArrayArrayArrayArrayArray
 Introductie
 
 # Build control application
 
-
 # Server
 
 ```php
-<?php
 class aim {
 	public function test(){
 		return "Result";
@@ -29,7 +26,6 @@ die();
 # Client
 
 ```php
-<?php
 $aim = new SoapClient(null,$options = [
 	'location' 	=> 'http://localhost/sample/soap/server.php', // url of the soap server
 	'uri' 		=> 'http://localhost/sample/soap/client.php', // url of the soap client
@@ -41,8 +37,4 @@ $aim = new SoapClient(null,$options = [
 $result = $aim->test();
 die($result);
 //var_dump($aim);
-
 ```
-
-
-ArrayArrayArrayArrayArrayArrayArray

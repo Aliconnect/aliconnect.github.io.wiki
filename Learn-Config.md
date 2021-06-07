@@ -1,7 +1,6 @@
 # Config
 
-
-<!-- DOCGEN START CHAPTER -->
+<!-- START -->
 ## [Get Started](Learn-Config-Get-started)
 
 Get Started [Lees verder...](Learn-Config-Get-started)
@@ -10,5 +9,10 @@ Get Started [Lees verder...](Learn-Config-Get-started)
 
  [Lees verder...](Learn-Config-Schema)
 
-<!-- CHAPTER DOCGEN END --><!-- DOCGEN START --><nav class='doctop'><a href='Learn-YAML-Basics' class='prev'><span>←</span> <small>Learn-YAML-Basics</small></a></nav><!-- DOCGEN END -->
+<!-- END -->
 
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-YAML-Basics' class='prev'><span>←</span> <small>Learn-YAML-Basics</small></a>
+</nav>
+<!-- END -->

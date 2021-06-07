@@ -1,6 +1,5 @@
 # Basic request
 
-
 url object
 - method:
 - protocol:
@@ -20,7 +19,6 @@ protocol://hostname:port/Product(1)/id/Abcdefghijklmnop?$top=10&$orderby=Name
 ```
 
 - `page Id` Base64 encoded url f.e. `https://alicon.aliconnect.nl/api/Product(2)`
-
 
 ```js
 aim.request('/Product(1)?$top=10&$orderby=Name');
@@ -58,11 +56,9 @@ $result = aim::request([
 ]);
 ```
 
-
 ```js
 aim.request('https://aliconnect.nl/api/Product(1)?top=10&select=Title,Subject&search=kampen');
 ```
-
 
 # Basic request
 
@@ -95,7 +91,6 @@ Default fields for all objects within AIM
 - `LastModifiedDateTime`: `datetime` Last modified datetime
 - `LastModifiedBy`: `object` Account reference last modifier of this object
 - `IsSelected`: `boolean` Object is selected / active
-
 
 Example
 
@@ -163,7 +158,6 @@ GET https://alicon.aliconnect.nl/api/Webpage(456555)?select=Title,Subject HTTP/1
 
 [](https://alicon.aliconnect.nl/api/Webpage(456555)?select=Title,Subject)
 
-
 ## Definition
 
 ```yml
@@ -181,7 +175,6 @@ components:
           type: div
           title: Body
 ```
-
 
 # Security
 
@@ -225,7 +218,6 @@ components:
     Product:
       security: *basic_security
 ```
-
 
 ```yml
 components:
@@ -294,7 +286,6 @@ GET https://alicon.aliconnect.nl/api/Webpage(2753247)/children?select=Title,Subj
 }
 ```
 
-
 ```
 GET https://alicon.aliconnect.nl/api/Webpage(2753247)/children?select=Title,Subject&level=2 HTTP/1.1
 ```
@@ -347,20 +338,17 @@ GET https://alicon.aliconnect.nl/api/Webpage HTTP/1.1
 ```
 [https://alicon.aliconnect.nl/api/Webpage](https://alicon.aliconnect.nl/api/Webpage)
 
-
 ```
 GET https://alicon.aliconnect.nl/api/Website(2753246) HTTP/1.1
 ```
 
 (https://alicon.aliconnect.nl/api/Website(2753246))[https://alicon.aliconnect.nl/api/Website(2753246)/children?$select=Title,Subject,Summary,HasAttachements,HasChildren,MasterID,State&$filter=FinishDateTime+IS+NULL]
 
-
 [https://alicon.aliconnect.nl/api/Website(12341)](https://alicon.aliconnect.nl/api/Website(1234)). sadfasdfasd
 
 asdfasdfasd
 
 [https://alicon.aliconnect.nl/api/Website(12341)/children](https://alicon.aliconnect.nl/api/Website(1234)/children) fsadfasd
-
 
 # Custom tables
 
@@ -378,6 +366,10 @@ components:
         filter: [Country,State,Township,Locality,Sublocality,PostalCodePrefix,BusinessAddressCity]
 ```
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-JSON-Web-Token-JWT' class='prev'><span>←</span> <small>Learn-JSON-Web-Token-JWT</small></a><span> | </span><a href='Learn-OData' class='next'><small>Learn OData</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-JSON-Web-Token-JWT' class='prev'><span>←</span> <small>Learn-JSON-Web-Token-JWT</small></a>
+<span> | </span>
+<a href='Learn-OData' class='next'><small>Learn OData</small> <span>→</span></a>
+</nav>
+<!-- END -->

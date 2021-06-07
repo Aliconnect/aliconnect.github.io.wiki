@@ -1,6 +1,5 @@
 # Setup Windows SNMP Service
 
-
 ## Windows Server 2012
 1. Run `Programmas en onderdelen`
 1. `Windows onderdelen in- of uitschakelen`
@@ -32,6 +31,10 @@
 
 ![Profile](https://aliconnect.nl/api/docs/images/mvankampen.jpg) <br> Max van Kampen <br> CEO, Founder, Alicon, Aliconnect <br> [max.van.kampen@alicon.nl](mailto:max.van.kampen@alicon.nl)
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Server-IIS' class='prev'><span>←</span> <small>Setup Windows Server IIS</small></a><span> | </span><a href='Setup-Windows-Server-SSL' class='next'><small>Setup Windows Server SSL</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Setup-Windows-Server-IIS' class='prev'><span>←</span> <small>Setup Windows Server IIS</small></a>
+<span> | </span>
+<a href='Setup-Windows-Server-SSL' class='next'><small>Setup Windows Server SSL</small> <span>→</span></a>
+</nav>
+<!-- END -->

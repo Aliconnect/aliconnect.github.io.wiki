@@ -1,6 +1,5 @@
 # Setup PHP Windows IIS Webserver
 
-
 ### Aanmaken Regels
 1. Panel left
     1. Windows Defender Firewall ...
@@ -34,7 +33,6 @@
 1. download 2.1 https://www.iis.net/downloads/microsoft/url-rewrite
 1. Run `Windows`+`R`: `rewrite_amd64.msi`
 1. Complete Setup
-
 
 # Setup Microsoft Drivers 5.8 (x64) for PHP v7.4 for SQL Server in IIS
 1. Search for PHP v7.4
@@ -132,7 +130,6 @@ Voorkom DefaultAppPool probleem
 
 Give that user Read, Execute, List Permissions on the directory needed, then login via the newly created user.
 
-
 # YAML1
 
 https://pecl.php.net/package/yaml/2.0.4/windows
@@ -158,6 +155,10 @@ upload_tmp_dir=D:\php\temp
 session.save_path=D:\php\session
 ```
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Server-FTP' class='prev'><span>←</span> <small>Setup Windows Server FTP</small></a><span> | </span><a href='Setup-Windows-Server-SNMP-Service' class='next'><small>Setup Windows Server SNMP Service</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Setup-Windows-Server-FTP' class='prev'><span>←</span> <small>Setup Windows Server FTP</small></a>
+<span> | </span>
+<a href='Setup-Windows-Server-SNMP-Service' class='next'><small>Setup Windows Server SNMP Service</small> <span>→</span></a>
+</nav>
+<!-- END -->

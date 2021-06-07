@@ -1,6 +1,5 @@
 # Learn Config Schema Basics
 
-
 Toelichting
 
 # Basic HTML
@@ -113,6 +112,8 @@ aim().schemas('Contact1', {
 /** js end **/
 ```
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-Item' class='next'><small>Learn Config Schema Item</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-Config-Schema-Item' class='next'><small>Learn Config Schema Item</small> <span>→</span></a>
+</nav>
+<!-- END -->

@@ -1,12 +1,13 @@
 # Welkom
 
-<!-- DOCGEN START -->
+<!-- START -->
 
 ![Welkom](img/Home.png)
-<!-- DOCGEN END -->
+
+<!-- END -->
 
 Onze missie is om organisaties _efficiënter_ en _effectiever_ te laten samenwerken en de strategie daarvoor is te zorgen voor de _hoogste kwaliteit_ van informatie binnen een organisatie. De absolute waarheid, overal en op ieder moment.
-<!-- DOCGEN START CHAPTER -->
+<!-- START -->
 ## [Explore](Explore)
 
 Uitleg over explore [Lees verder...](Explore)
@@ -19,4 +20,4 @@ Uitleg over explore [Lees verder...](Explore)
 
  [Lees verder...](Develop)
 
-<!-- CHAPTER DOCGEN END -->Array
+<!-- END -->

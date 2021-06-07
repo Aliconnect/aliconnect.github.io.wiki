@@ -1,19 +1,16 @@
 # Setup Windows
 
 Toelichting Setup-Windows
-<!-- DOCGEN START CHAPTER -->
+<!-- START -->
 ## [Windows logo key  + R, type `shell:startup`, the](Setup-Windows-Auto-start-application)
-
 
  [Lees verder...](Setup-Windows-Auto-start-application)
 
 ## [Automatic reboot and reload control software](Setup-Windows-Automatic-reboot-and-reload)
 
-
 ## Configure automatic donwload of software. [Lees verder...](Setup-Windows-Automatic-reboot-and-reload)
 
 ## [Setup AimNode FTP](Setup-Windows-Server-FTP)
-
 
 ## Setup Windows FTP gebruiker
 1. `Windows`+`R` Run: `compmgmt.msc`
@@ -29,7 +26,6 @@ Toelichting Setup-Windows
 
 ## [Setup PHP Windows IIS Webserver](Setup-Windows-Server-IIS)
 
-
 ### Aanmaken Regels
 1. Panel left
     1. Windows Defender Firewall ...
@@ -41,7 +37,6 @@ Toelichting Setup-Windows
     1. TBD [Lees verder...](Setup-Windows-Server-IIS)
 
 ## [Setup Windows SNMP Service](Setup-Windows-Server-SNMP-Service)
-
 
 ## Windows Server 2012
 1. Run `Programmas en onderdelen`
@@ -72,7 +67,6 @@ Toelichting Setup-Windows
 
 ## [Setup AimNode SSL](Setup-Windows-Server-SSL)
 
-
 ## Aanvraag certificaat
 1. IIS
   1. Server-Certificaten
@@ -92,11 +86,9 @@ Toelichting Setup-Windows
 
 ## [What Are Symbolic Links?](Setup-Windows-Symbolic-Links)
 
-
 This trick can be used for all sorts of things, including syncing any folder with programs like Dropbox, Google Drive, and OneDrive. [Lees verder...](Setup-Windows-Symbolic-Links)
 
 ## [Web.config](Setup-Windows-Web.config)
-
 
 # Web.config
 ```xml
@@ -209,5 +201,12 @@ This trick can be used for all sorts of things, including syncing any folder wit
 </configuration>
 ``` [Lees verder...](Setup-Windows-Web.config)
 
-<!-- CHAPTER DOCGEN END --><!-- DOCGEN START --><nav class='doctop'><a href='Setup-Office-Word-Web-app' class='prev'><span>←</span> <small>Setup Office Word Web app</small></a><span> | </span><a href='Systeem-configuratie' class='next'><small>Systeem configuratie</small> <span>→</span></a></nav><!-- DOCGEN END -->
+<!-- END -->
 
+<!-- START -->
+<nav class='doctop'>
+<a href='Setup-Office-Word-Web-app' class='prev'><span>←</span> <small>Setup Office Word Web app</small></a>
+<span> | </span>
+<a href='Systeem-configuratie' class='next'><small>Systeem configuratie</small> <span>→</span></a>
+</nav>
+<!-- END -->

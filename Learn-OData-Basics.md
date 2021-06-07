@@ -962,6 +962,8 @@ HTTP/1.1 204 No Content
 
 ![Profile](images/mvankampen.jpg) <br> Max van Kampen <br> CEO, Founder, Alicon, Aliconnect <br> [max.van.kampen@alicon.nl](mailto:max.van.kampen@alicon.nl)
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-OData-JSON-Format' class='next'><small>Learn OData JSON Format</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-OData-JSON-Format' class='next'><small>Learn OData JSON Format</small> <span>→</span></a>
+</nav>
+<!-- END -->

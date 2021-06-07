@@ -1,6 +1,5 @@
 # JSON Web Token JWT
 
-
    The "iss" (issuer) claim identifies the principal that issued the
    JWT.  The processing of this claim is generally application specific.
    The "iss" value is a case-sensitive string containing a StringOrURI
@@ -60,7 +59,6 @@
    `azp`
    OPTIONAL. Authorized party - the party to which the ID Token was issued. If present, it MUST contain the OAuth 2.0 Client ID of this party. This Claim is only needed when the ID Token has a single audience value and that audience is different than the authorized party. It MAY be included even when the authorized party is the same as the sole audience. The azp value is a case sensitive string containing a StringOrURI value.
 
-
 ```JSON
 {
     "iss": "https://server.example.com",
@@ -73,7 +71,6 @@
     "acr": "urn:mace:incommon:iap:silver"
 }
 ```
-
 
 [https://openid.net/specs/openid-connect-core-1_0.html]()
 
@@ -170,7 +167,6 @@ This code is only send to a predifined `redirect_uri`. Does not contain any secr
 - `jku`: JWK Set URL
 - `x5t#S256	X.509`: Certificate SHA-256 Thumbprint
 
-
 ## Example aliconnect.nl
 ```json
 {
@@ -183,7 +179,6 @@ This code is only send to a predifined `redirect_uri`. Does not contain any secr
     "scope": "website:read",
 }
 ```
-
 
 ## Example
 ```json
@@ -207,9 +202,12 @@ This code is only send to a predifined `redirect_uri`. Does not contain any secr
 # More information
 - [JWT specification](https://www.iana.org/assignments/jwt/jwt.xhtml)
 
-
 ![Profile](images/mvankampen.jpg) <br> Max van Kampen <br> CEO, Founder, Alicon, Aliconnect <br> [max.van.kampen@alicon.nl](mailto:max.van.kampen@alicon.nl)
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-JSON-Javascript-Object-Notation-Schema' class='prev'><span>←</span> <small>Learn-JSON-Javascript-Object-Notation-Schema</small></a><span> | </span><a href='Learn-Mastering-the-URL' class='next'><small>Learn-Mastering-the-URL</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-JSON-Javascript-Object-Notation-Schema' class='prev'><span>←</span> <small>Learn-JSON-Javascript-Object-Notation-Schema</small></a>
+<span> | </span>
+<a href='Learn-Mastering-the-URL' class='next'><small>Learn-Mastering-the-URL</small> <span>→</span></a>
+</nav>
+<!-- END -->

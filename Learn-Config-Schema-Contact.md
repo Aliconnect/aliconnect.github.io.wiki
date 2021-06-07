@@ -1,6 +1,7 @@
 # Schema Contact
 
-ArrayArrayArrayArrayArrayArray
+Introductie
+
 # Derived from Item
 
 ```yaml
@@ -70,7 +71,6 @@ components:
               title: Focus
               color: rgb(50,50,200)
 ```
-
 
 # Company properties
 
@@ -216,6 +216,4 @@ components:
         Children:
           type: array
 ```
-
-
-ArrayArrayArrayArrayArrayArrayArray
+ArrayArrayArrayArrayArrayArray

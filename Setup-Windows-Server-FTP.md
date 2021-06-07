@@ -1,6 +1,5 @@
 # Setup AimNode FTP
 
-
 ## Setup Windows FTP gebruiker
 1. `Windows`+`R` Run: `compmgmt.msc`
 1. Folder `Systeemwerkset\Lokale gebruikers en groepen\Gebruikers`
@@ -12,7 +11,6 @@
 1. Gebruiker moet wachtwoord bij volgende aanmelding wijzigen: `no`
 1. Wachtwoord verloopt nooit: `yes`
 1. `Maken`
-
 
 # Setup IIS
 
@@ -32,6 +30,10 @@
 
 ![Profile](https://aliconnect.nl/api/docs/images/mvankampen.jpg) <br> Max van Kampen <br> CEO, Founder, Alicon, Aliconnect <br> [max.van.kampen@alicon.nl](mailto:max.van.kampen@alicon.nl)
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Automatic-reboot-and-reload' class='prev'><span>←</span> <small>Setup Windows Automatic reboot and reload</small></a><span> | </span><a href='Setup-Windows-Server-IIS' class='next'><small>Setup Windows Server IIS</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Setup-Windows-Automatic-reboot-and-reload' class='prev'><span>←</span> <small>Setup Windows Automatic reboot and reload</small></a>
+<span> | </span>
+<a href='Setup-Windows-Server-IIS' class='next'><small>Setup Windows Server IIS</small> <span>→</span></a>
+</nav>
+<!-- END -->

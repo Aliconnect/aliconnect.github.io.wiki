@@ -1,6 +1,5 @@
 # Schema Unit
 
-
 Toelichting
 
 # Configuration
@@ -14,6 +13,10 @@ components:
       color: rgb(254,120,110)
 ```
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Schema-ProcessCell' class='prev'><span>←</span> <small>Learn Config Schema ProcessCell</small></a><span> | </span><a href='Learn-Config-Schema-EquipmentModule' class='next'><small>Learn Config Schema EquipmentModule</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-Config-Schema-ProcessCell' class='prev'><span>←</span> <small>Learn Config Schema ProcessCell</small></a>
+<span> | </span>
+<a href='Learn-Config-Schema-EquipmentModule' class='next'><small>Learn Config Schema EquipmentModule</small> <span>→</span></a>
+</nav>
+<!-- END -->

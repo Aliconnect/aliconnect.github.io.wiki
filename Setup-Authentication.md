@@ -1,10 +1,8 @@
 # Setting up authentication
 
-
 default
 - authorizationUrl: https://login.aliconnect.nl/api/oauth2
 - tokenUrl: https://login.aliconnect.nl/api/token
-
 
 config.json
 ```json
@@ -58,7 +56,6 @@ aim.login({
 - `refresh_token`
 - `state`
 
-
 # client config structure
 - `headers`:
 - `auth`:
@@ -71,6 +68,8 @@ aim.login({
   - `refresh_token`
   - `state`
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Development-Workstation' class='next'><small>Setup Development Workstation</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Setup-Development-Workstation' class='next'><small>Setup Development Workstation</small> <span>→</span></a>
+</nav>
+<!-- END -->

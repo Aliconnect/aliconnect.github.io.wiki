@@ -1,6 +1,5 @@
 # OData JSON Format
 
-
 - a single primitive value
 - a collection of primitive values
 - a single complex type value
@@ -2156,7 +2155,6 @@ OData-Version: 4.01
 Content-Type: application/json
 Content-Length: ###
 
-
 {
 
  "requests": [
@@ -2300,7 +2298,6 @@ HTTP/1.1 202 Accepted
 Location: http://service-root/async-monitor-0
 Retry-After: ###
 
-
 When interrogating the monitor URL only the first request in the batch has finished processing and all the remaining requests are still being processed. The service signals that asynchronous processing is “finished” and returns a partial result with the first response and a next link. The client did not explicitly accept application/http, so the response is “unwrapped” and only indicates with the AsyncResult header that it is a response to a status monitor resource:
 
 HTTP/1.1 200 Ok
@@ -2308,7 +2305,6 @@ AsyncResult: 200
 OData-Version: 4.01
 Content-Length: ####
 Content-Type: application/json
-
 
 {
 
@@ -2334,7 +2330,6 @@ HTTP/1.1 202 Accepted
 Location: http://service-root/async-monitor-1
 Retry-After: ###
 
-
 After some time a GET request to the monitor resource returns the remainder of the result.
 
 HTTP/1.1 200 Ok
@@ -2343,7 +2338,6 @@ OData-Version: 4.01
 
 Content-Length: ####
 Content-Type: application/json
-
 
 {
 
@@ -2395,7 +2389,6 @@ HTTP/1.1 200 OK
 OData-Version: 4.01
 Content-Length: ####
 Content-Type: application/json
-
 
 {
 
@@ -2584,6 +2577,10 @@ This section is provided as a service to the application developers, information
 
 For JSON-relevant security implications please cf. at least the relevant subsections of [RFC8259] as starting point.
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-OData-Basics' class='prev'><span>←</span> <small>Learn OData Basics</small></a><span> | </span><a href='Learn-OData-Object-ID-Definition' class='next'><small>Learn OData Object ID Definition</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-OData-Basics' class='prev'><span>←</span> <small>Learn OData Basics</small></a>
+<span> | </span>
+<a href='Learn-OData-Object-ID-Definition' class='next'><small>Learn OData Object ID Definition</small> <span>→</span></a>
+</nav>
+<!-- END -->

@@ -1,6 +1,5 @@
 # Change Log
 
-
 Introductie
 
 # 2020/08
@@ -18,7 +17,6 @@ Introductie
   - scope gebruiker wordt weggeschreven onder `scope_requested`
     - wordt verder gebrukt als `scope_id`
 1. [ ] Meenemen docs uit alle domeinen per domein
-
 
 # 2020/09 Version 2
 1. [ ] Aan het werk aan de login pagina als gevolg van wijzigingen in de opbouw config.yaml.
@@ -146,7 +144,6 @@ Introductie
     1. [ ] Security Configuration, UI
     1. [ ] Field Security Configuration, UI
 
-
 # 2021
 1. [ ] Server
   1. [ ] 2008 opheffen
@@ -243,6 +240,10 @@ Introductie
 1. [x] ws bevat from_id
 1. [x] ChildIndex
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Explore-Roadmap' class='prev'><span>←</span> <small>Explore-Roadmap</small></a><span> | </span><a href='Explore-Development-issues' class='next'><small>Explore-Development-issues</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Explore-Roadmap' class='prev'><span>←</span> <small>Explore-Roadmap</small></a>
+<span> | </span>
+<a href='Explore-Development-issues' class='next'><small>Explore-Development-issues</small> <span>→</span></a>
+</nav>
+<!-- END -->

@@ -1,6 +1,5 @@
 # How to write wiki documenten
 
-
 Verwijzing naar bestanden in repositorie
 
 - `js/README.md` bestand `[README.md bestand](../tree/main/js)`
@@ -9,7 +8,6 @@ Verwijzing naar bestanden in repositorie
 Verwijzing naar bestanden in aliconnect api
 
 - `aliconnect/api/wiki/Learn-Coding-Naming-conventions` bestand `[Learn-Coding-Naming-conventions](../../api/wiki/Learn-Coding-Naming-conventions)`
-
 
 # Verwijzing naar released js file online
 
@@ -23,7 +21,6 @@ Verwijzing naar bestanden in aliconnect api
 - `https://sdk.aliconnect.nl/api/js/aim.js`
 - `https://sdk.aliconnect.nl/qnode/js/qnode.js`
 
-
 # Node js ontwikkeling localhost
 
 werkt online en local
@@ -36,6 +33,10 @@ werkt online en local
 
 git clone https://github.com/aliconnect/qnode.wiki.git
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-RegEx' class='prev'><span>←</span> <small>Learn RegEx</small></a><span> | </span><a href='Learn-Documentatie-schrijven' class='next'><small>Learn Documentatie schrijven</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-RegEx' class='prev'><span>←</span> <small>Learn RegEx</small></a>
+<span> | </span>
+<a href='Learn-Documentatie-schrijven' class='next'><small>Learn Documentatie schrijven</small> <span>→</span></a>
+</nav>
+<!-- END -->

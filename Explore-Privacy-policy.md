@@ -1,6 +1,5 @@
 # Uw privacy is belangrijk
 
-
 De missie van Aliconnect is om professionals van over de hele wereld met elkaar in contact te brengen, zodat ze productiever en succesvoller kunnen worden. Bij deze missie staat centraal dat we transparantie bieden over welke gegevens we over u verzamelen, hoe deze gegevens worden gebruikt en met wie de gegevens worden gedeeld.
 
 Dit Privacybeleid is van toepassing wanneer u gebruikmaakt van onze Services (zie onderstaande beschrijving). We bieden onze gebruikers keuzes over de gegevens die we verzamelen, gebruiken en delen zoals is beschreven in dit Privacybeleid, het Cookiebeleid, de Instellingen en ons Helpcentrum.
@@ -391,6 +390,10 @@ U kunt contact met ons opnemen of andere opties gebruiken om klachten op te loss
 
 Als u vragen of klachten hebt over dit Beleid, kunt u eerst online contact opnemen met Aliconnect. U kunt ons ook per post bereiken. Als uw klacht niet is opgelost nadat u contact met ons hebt opgenomen, beschikt u over aanvullende opties. Ingezetenen van de Aangewezen landen en andere regio’s hebben mogelijk ook het recht om hier contact op te nemen met onze Data Protection Officer. Indien de klacht hiermee niet wordt opgelost, hebben Ingezetenen van de Aangewezen landen en andere regio’s meer opties volgens hun wetgeving.
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Explore-Terms-of-use' class='prev'><span>←</span> <small>Explore-Terms-of-use</small></a><span> | </span><a href='Explore-Cookie-policy' class='next'><small>Explore-Cookie-policy</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Explore-Terms-of-use' class='prev'><span>←</span> <small>Explore-Terms-of-use</small></a>
+<span> | </span>
+<a href='Explore-Cookie-policy' class='next'><small>Explore-Cookie-policy</small> <span>→</span></a>
+</nav>
+<!-- END -->

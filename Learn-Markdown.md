@@ -1,6 +1,5 @@
 # Markdown
 
-
 Markdown uitleg
 
 # Examples
@@ -117,7 +116,6 @@ I think you should use an
 I think you should use an
 `<addr>` element here instead.
 
-
 # AIM and GitHub Flavored Markdown
 
 GitHub.com uses its own version of the Markdown syntax that provides an additional set of useful features, many of which make it easier to work with content on GitHub.com.
@@ -137,7 +135,6 @@ Note that some features of GitHub Flavored Markdown are only available in the de
 - [x] this is a complete item
 - [ ] this is an incomplete item
 
-
 If you include a task list in the first comment of an Issue, you will get a handy progress indicator in your issue list. It also works in Pull Requests!
 
 ## Tables
@@ -154,7 +151,6 @@ First Header | Second Header
 Content from cell 1 | Content from cell 2
 Content in the first column | Content in the second column
 
-
 ## Automatic linking for URLs
 Any URL (like `http://www.github.com/`) will be automatically converted into a clickable link as http://www.github.com/.
 
@@ -163,7 +159,6 @@ Any word wrapped with two tildes (like `~~this~~`) will appear ~~crossed out~~.
 
 ## Underline (only available within AIM)
 Any word wrapped with one tildes (like `~this~`) will appear ~underlined~.
-
 
 # Syntax highlighting
 Here’s an example of how you can use syntax highlighting with GitHub Flavored Markdown:
@@ -177,7 +172,6 @@ function fancyAlert(arg) {
 }
 &#96;&#96;&#96;
 ```
-
 
 ## HTML
 ```HTML
@@ -293,7 +287,6 @@ Terminates Program, Function block call
 RETURN
 ```
 
-
 ```ST
 IF condition THEN
     Statement;
@@ -320,7 +313,6 @@ ELSE
     statement;
 END_CASE;
 
-
 ```
 
 ## Javascript
@@ -339,7 +331,6 @@ new Date();
 decodeURIComponent('test');
 elTest.onclick = (event)=>{}
 
-
 AIM.obj.obj.fn();
 Aim.obj.obj.fn();
 Alarm = 10;
@@ -353,17 +344,13 @@ if (a == 1) {
 } else if {
   daar = null;
 } else {
-
 }
 AIM.object.attribute = "string"; // Object definitions
 function functionName (a,b) {
-
 }
 functionName = (a,b) => {
-
 }
 var b = functionName('string', 1) {
-
 }
 ```
 
@@ -401,6 +388,8 @@ string: string
 number: 1
 ```
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-YAML-Basics' class='next'><small>Learn-YAML-Basics</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-YAML-Basics' class='next'><small>Learn-YAML-Basics</small> <span>→</span></a>
+</nav>
+<!-- END -->

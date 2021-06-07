@@ -1,6 +1,5 @@
 # Setup AimNode SSL
 
-
 ## Aanvraag certificaat
 1. IIS
   1. Server-Certificaten
@@ -23,20 +22,17 @@
         1. *.aliconnect.nl
         1. `D:\aliconnect\cert\__aliconnect_nl.zip`
 
-
     1. IIS - Servercertificaten
       1. Certificaat aanraag Voltooien
         1. Bestandsnaam: aliconnect_nl.crt
         1. *.aliconnect.nl (let op dit moet gelijk zijn aan het certificaat aanvraag)
         1. Persoonlijk
 
-
         1. Open daarna Default Web Site
         1. Bindingen
         1. https 443 bewerken SSL-certificaat: *.aliconnect.nl
 
         Hierna moet IIS werken onderstaande is niet nodig
-
 
     1. Run `Windows`+`R`: `mmc`
       1. `/Consolebasis`
@@ -97,6 +93,10 @@
 
 ![Profile](https://aliconnect.nl/api/docs/images/mvankampen.jpg) <br> Max van Kampen <br> CEO, Founder, Alicon, Aliconnect <br> [max.van.kampen@alicon.nl](mailto:max.van.kampen@alicon.nl)
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Setup-Windows-Server-SNMP-Service' class='prev'><span>←</span> <small>Setup Windows Server SNMP Service</small></a><span> | </span><a href='Setup-Windows-Symbolic-Links' class='next'><small>Setup Windows Symbolic Links</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Setup-Windows-Server-SNMP-Service' class='prev'><span>←</span> <small>Setup Windows Server SNMP Service</small></a>
+<span> | </span>
+<a href='Setup-Windows-Symbolic-Links' class='next'><small>Setup Windows Symbolic Links</small> <span>→</span></a>
+</nav>
+<!-- END -->

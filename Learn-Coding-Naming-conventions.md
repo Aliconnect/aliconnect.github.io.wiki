@@ -1,6 +1,5 @@
 # Learn-Coding-Naming-conventions
 
-
 Introductie
 
 # Requirements
@@ -44,6 +43,10 @@ Introductie
 - property type string: lowerCamelCase
 - property type number: lowerCamelCase
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Rules' class='prev'><span>←</span> <small>Learn-Config-Rules</small></a><span> | </span><a href='Learn-HTTP-Error-Codes' class='next'><small>Learn-HTTP-Error-Codes</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-Config-Rules' class='prev'><span>←</span> <small>Learn-Config-Rules</small></a>
+<span> | </span>
+<a href='Learn-HTTP-Error-Codes' class='next'><small>Learn-HTTP-Error-Codes</small> <span>→</span></a>
+</nav>
+<!-- END -->

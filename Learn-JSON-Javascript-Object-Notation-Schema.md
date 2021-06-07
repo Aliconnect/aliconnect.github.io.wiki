@@ -2,7 +2,6 @@
 
 For example:
 
-
 ```json
 {
   "productId": 1,
@@ -342,6 +341,10 @@ We’ve certainly expanded on the concept of a product since our earliest sample
 
 ![Profile](images/mvankampen.jpg) <br> Max van Kampen <br> CEO, Founder, Alicon, Aliconnect <br> [max.van.kampen@alicon.nl](mailto:max.van.kampen@alicon.nl)
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Inline-Documentation' class='prev'><span>←</span> <small>Learn-Inline-Documentation</small></a><span> | </span><a href='Learn-JSON-Web-Token-JWT' class='next'><small>Learn-JSON-Web-Token-JWT</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-Inline-Documentation' class='prev'><span>←</span> <small>Learn-Inline-Documentation</small></a>
+<span> | </span>
+<a href='Learn-JSON-Web-Token-JWT' class='next'><small>Learn-JSON-Web-Token-JWT</small> <span>→</span></a>
+</nav>
+<!-- END -->

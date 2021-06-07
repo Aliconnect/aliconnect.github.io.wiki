@@ -1,6 +1,5 @@
 # Regex
 
-
 Introductie
 
 # Special Characters
@@ -27,6 +26,10 @@ Introductie
 - `\i`: matches any character that may be the first character of an XML name
 - `\c`: matches any character that may occur after the first character in an XML name.
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Learn-Open-SSL' class='prev'><span>←</span> <small>Learn Open SSL</small></a><span> | </span><a href='Learn-Wiki-Write-document' class='next'><small>Learn Wiki Write document</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-Open-SSL' class='prev'><span>←</span> <small>Learn Open SSL</small></a>
+<span> | </span>
+<a href='Learn-Wiki-Write-document' class='next'><small>Learn Wiki Write document</small> <span>→</span></a>
+</nav>
+<!-- END -->

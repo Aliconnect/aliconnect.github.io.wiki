@@ -1,6 +1,5 @@
 # Hoe maak ik de app installeerbaar
 
-
 - The web app is not already installed
 - Meets a user engagement heuristic
 - Be served over HTTPS
@@ -49,6 +48,10 @@ openemen bestand `/sw.js`
 // zie api/js/sw.js
 ```
 
-
-<!-- DOCGEN START --><nav class='doctop'><a href='Develop-Location-of-files' class='prev'><span>←</span> <small>Develop Location of files</small></a><span> | </span><a href='Develop-PHP' class='next'><small>Develop PHP</small> <span>→</span></a></nav><!-- DOCGEN END -->
-
+<!-- START -->
+<nav class='doctop'>
+<a href='Develop-Location-of-files' class='prev'><span>←</span> <small>Develop Location of files</small></a>
+<span> | </span>
+<a href='Develop-PHP' class='next'><small>Develop PHP</small> <span>→</span></a>
+</nav>
+<!-- END -->

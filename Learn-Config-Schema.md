@@ -1,19 +1,15 @@
 # Schema
 
-
-<!-- DOCGEN START CHAPTER -->
+<!-- START -->
 ## [Learn Config Schema Basics](Learn-Config-Schema-Basics)
-
 
 Toelichting [Lees verder...](Learn-Config-Schema-Basics)
 
 ## [Schema Item](Learn-Config-Schema-Item)
 
-
 Toelichting [Lees verder...](Learn-Config-Schema-Item)
 
 ## [Schema Folder](Learn-Config-Schema-Folder)
-
 
 Toelichting [Lees verder...](Learn-Config-Schema-Folder)
 
@@ -25,5 +21,10 @@ Toelichting [Lees verder...](Learn-Config-Schema-Folder)
 
  [Lees verder...](Learn-Config-Schema-Engineering)
 
-<!-- CHAPTER DOCGEN END --><!-- DOCGEN START --><nav class='doctop'><a href='Learn-Config-Get-started' class='prev'><span>←</span> <small>Learn-Config-Get-started</small></a></nav><!-- DOCGEN END -->
+<!-- END -->
 
+<!-- START -->
+<nav class='doctop'>
+<a href='Learn-Config-Get-started' class='prev'><span>←</span> <small>Learn-Config-Get-started</small></a>
+</nav>
+<!-- END -->
