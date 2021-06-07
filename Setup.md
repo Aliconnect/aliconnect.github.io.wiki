@@ -1,8 +1,16 @@
 # Setup
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Develop-PHP'><span>←</span> <small>Develop PHP</small></a>
+&nbsp
+</nav>
+<!-- DOCGEN END -->
+
 Introductie
 <!-- DOCGEN START CHAPTER -->
 ## [Setting up authentication](Setup-Authentication)
+
 
 default
 - authorizationUrl: https://login.aliconnect.nl/api/oauth2
@@ -10,11 +18,13 @@ default
 
 ## [Setup-Development-Workstation](Setup-Development-Workstation)
 
+
 ```
 git config --global core.excludesfile %USERPROFILE%\.gitignore
 ``` [Lees verder...](Setup-Development-Workstation)
 
 ## [Setup Firefox](Setup-Firefox)
+
 
 1. Visit `about:config` on your browser then search for `network.dns.native-is-localhost`
 1. The default value is `false`. Toggle to `true` and you'll be good to go
@@ -22,11 +32,12 @@ git config --global core.excludesfile %USERPROFILE%\.gitignore
 
 ## [Recovery Procedure AIM Core Development PC](Setup-Office-PC)
 
+
     1. Windows2008
-    1. Windows2012
- [Lees verder...](Setup-Office-PC)
+    1. Windows2012 [Lees verder...](Setup-Office-PC)
 
 ## [Create Word web add-in](Setup-Office-Word-Web-app)
+
 
 Introductie Word web add-in [Lees verder...](Setup-Office-Word-Web-app)
 
@@ -36,10 +47,18 @@ Toelichting Setup-Windows [Lees verder...](Setup-Windows)
 
 ## [Systeem configuratie](Systeem-configuratie)
 
+
 Introductie [Lees verder...](Systeem-configuratie)
 
 ## [Tutorial](Tutorial)
 
+
  [Lees verder...](Tutorial)
 
-<!-- CHAPTER DOCGEN END -->
+<!-- CHAPTER DOCGEN END --><!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Develop-PHP'><span>←</span> <small>Develop PHP</small></a>
+&nbsp
+</nav>
+<!-- DOCGEN END -->
+

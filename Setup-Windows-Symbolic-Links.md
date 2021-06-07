@@ -1,5 +1,14 @@
 # What Are Symbolic Links?
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Setup-Windows-Server-SSL'><span>←</span> <small>Setup Windows Server SSL</small></a>
+&nbsp
+<a href='Setup-Windows-Web.config' style='float:right;'><small>Setup Windows Web.config</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 This trick can be used for all sorts of things, including syncing any folder with programs like Dropbox, Google Drive, and OneDrive.
 
 There are two type of symbolic links: Hard and soft. Soft symbolic links work similarly to a standard shortcut. When you open a soft link to a folder, you will be redirected to the folder where the files are stored.  However, a hard link makes it appear as though the file or folder actually exists at the location of the symbolic link, and your applications won’t know any better. That makes hard symbolic links more useful in most situations.
@@ -44,3 +53,13 @@ You can then right-click inside a different folder, point to the “Drop As” m
 
 How to Delete Symbolic Links
 To get rid of a symbolic link, you can simply delete it like you would any other file or directory. Just be careful to delete the link itself rather than the file or directory it’s linking to.
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Setup-Windows-Server-SSL'><span>←</span> <small>Setup Windows Server SSL</small></a>
+&nbsp
+<a href='Setup-Windows-Web.config' style='float:right;'><small>Setup Windows Web.config</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

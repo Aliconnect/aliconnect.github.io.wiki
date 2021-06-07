@@ -1,5 +1,14 @@
 # YAML Rule Configuration
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-Config-Import-Excel'><span>←</span> <small>Learn-Config-Import-Excel</small></a>
+&nbsp
+<a href='Learn-Coding-Naming-conventions' style='float:right;'><small>Learn-Coding-Naming-conventions</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 YAML Rule Configuration
 
 ```yaml
@@ -246,3 +255,13 @@ Verkeerslichten:
 
 
 ```
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-Config-Import-Excel'><span>←</span> <small>Learn-Config-Import-Excel</small></a>
+&nbsp
+<a href='Learn-Coding-Naming-conventions' style='float:right;'><small>Learn-Coding-Naming-conventions</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

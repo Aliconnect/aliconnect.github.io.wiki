@@ -1,5 +1,14 @@
 # Create Word web add-in
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Setup-Office-PC'><span>←</span> <small>Setup Office PC</small></a>
+&nbsp
+<a href='Setup-Windows' style='float:right;'><small>Setup Windows</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 Introductie Word web add-in
 
 ## Maak een gedeelde werkmap
@@ -214,3 +223,13 @@ try {
 } catch (err) { }
 
 ```
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Setup-Office-PC'><span>←</span> <small>Setup Office PC</small></a>
+&nbsp
+<a href='Setup-Windows' style='float:right;'><small>Setup Windows</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

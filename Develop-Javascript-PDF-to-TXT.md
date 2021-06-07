@@ -1,5 +1,13 @@
 # PDF 2 TEXT
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Develop-Javascript-Notification'><span>←</span> <small>Develop Javascript Notification</small></a>
+&nbsp
+</nav>
+<!-- DOCGEN END -->
+
+
 Introductie
 
 ```html
@@ -86,3 +94,12 @@ $().on('ready', event => {
 sdfasdfassdf
 
 asdfasdfas
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Develop-Javascript-Notification'><span>←</span> <small>Develop Javascript Notification</small></a>
+&nbsp
+</nav>
+<!-- DOCGEN END -->
+

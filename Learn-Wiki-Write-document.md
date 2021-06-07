@@ -1,5 +1,14 @@
 # How to write wiki documenten
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-RegEx'><span>←</span> <small>Learn RegEx</small></a>
+&nbsp
+<a href='Learn-Documentatie-schrijven' style='float:right;'><small>Learn Documentatie schrijven</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 Verwijzing naar bestanden in repositorie
 
 - `js/README.md` bestand `[README.md bestand](../tree/main/js)`
@@ -34,3 +43,13 @@ werkt online en local
 - `/v1` verwijst naar `/aliconnect/node_modules/@aliconnect`
 
 git clone https://github.com/aliconnect/qnode.wiki.git
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-RegEx'><span>←</span> <small>Learn RegEx</small></a>
+&nbsp
+<a href='Learn-Documentatie-schrijven' style='float:right;'><small>Learn Documentatie schrijven</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

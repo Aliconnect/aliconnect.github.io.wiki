@@ -1,5 +1,14 @@
 # Systeem configuratie
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Setup-Windows'><span>←</span> <small>Setup Windows</small></a>
+&nbsp
+<a href='Tutorial' style='float:right;'><small>Tutorial</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 Introductie
 
 # Instellen locatie api data server
@@ -45,3 +54,13 @@ alles werkt nu uitgaande van 1 client configuratie. Uiteindelijk willen we kunne
 Die ieder hun eigen authenticatie certificaat hebben.
 Data moet opgehaald worden op een server en krijgt een `@id` terug. Deze bevat een origin.
 De origin verwijst naar een data server en bij iedere origin hoort een login certificaat.
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Setup-Windows'><span>←</span> <small>Setup Windows</small></a>
+&nbsp
+<a href='Tutorial' style='float:right;'><small>Tutorial</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

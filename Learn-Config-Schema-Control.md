@@ -1,5 +1,14 @@
 # Schema Control
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-Config-Schema-ControlModule'><span>←</span> <small>Learn Config Schema ControlModule</small></a>
+&nbsp
+<a href='Learn-Config-Schema-ControlIO' style='float:right;'><small>Learn Config Schema ControlIO</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 Toelichting
 
 # Config
@@ -131,3 +140,13 @@ components:
           title: Max Engineering Value
           type: number
 ```
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-Config-Schema-ControlModule'><span>←</span> <small>Learn Config Schema ControlModule</small></a>
+&nbsp
+<a href='Learn-Config-Schema-ControlIO' style='float:right;'><small>Learn Config Schema ControlIO</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

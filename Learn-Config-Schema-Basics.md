@@ -1,5 +1,13 @@
 # Learn Config Schema Basics
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+&nbsp
+<a href='Learn-Config-Schema-Item' style='float:right;'><small>Learn Config Schema Item</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 Toelichting
 
 # Basic HTML
@@ -111,3 +119,12 @@ aim().schemas('Contact1', {
 });
 /** js end **/
 ```
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+&nbsp
+<a href='Learn-Config-Schema-Item' style='float:right;'><small>Learn Config Schema Item</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

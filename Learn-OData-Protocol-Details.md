@@ -1,5 +1,12 @@
 # Extend aim
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-OData-Object-ID-Definition'><span>←</span> <small>Learn OData Object ID Definition</small></a>
+&nbsp
+<a href='Learn-OData-Protocol' style='float:right;'><small>Learn OData Protocol</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
 
 ```JS
 Aim.load({
@@ -165,3 +172,13 @@ If an individual request fails, any request that depends on that request fails w
 
 ## Bypassing URL length limitations with batching
 An additional use case for JSON batching is to bypass URL length limitations. In cases where the filter clause is complex, the URL length might surpass limitations built into browsers or other HTTP clients. You can use JSON batching as a workaround for running these requests because the lengthy URL simply becomes part of the request payload.
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-OData-Object-ID-Definition'><span>←</span> <small>Learn OData Object ID Definition</small></a>
+&nbsp
+<a href='Learn-OData-Protocol' style='float:right;'><small>Learn OData Protocol</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

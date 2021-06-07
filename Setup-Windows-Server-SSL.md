@@ -1,5 +1,14 @@
 # Setup AimNode SSL
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Setup-Windows-Server-SNMP-Service'><span>←</span> <small>Setup Windows Server SNMP Service</small></a>
+&nbsp
+<a href='Setup-Windows-Symbolic-Links' style='float:right;'><small>Setup Windows Symbolic Links</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 ## Aanvraag certificaat
 1. IIS
   1. Server-Certificaten
@@ -95,3 +104,13 @@
 1. `CHECK SERVER`
 
 ![Profile](https://aliconnect.nl/api/docs/images/mvankampen.jpg) <br> Max van Kampen <br> CEO, Founder, Alicon, Aliconnect <br> [max.van.kampen@alicon.nl](mailto:max.van.kampen@alicon.nl)
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Setup-Windows-Server-SNMP-Service'><span>←</span> <small>Setup Windows Server SNMP Service</small></a>
+&nbsp
+<a href='Setup-Windows-Symbolic-Links' style='float:right;'><small>Setup Windows Symbolic Links</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

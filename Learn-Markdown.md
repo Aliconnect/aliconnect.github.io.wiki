@@ -1,5 +1,13 @@
 # Markdown
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+&nbsp
+<a href='Learn-YAML-Basics' style='float:right;'><small>Learn-YAML-Basics</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 Markdown uitleg
 
 # Examples
@@ -399,3 +407,12 @@ AIM::object->attribute = "string"; // Object definitions
 string: string
 number: 1
 ```
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+&nbsp
+<a href='Learn-YAML-Basics' style='float:right;'><small>Learn-YAML-Basics</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

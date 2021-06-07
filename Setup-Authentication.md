@@ -1,5 +1,13 @@
 # Setting up authentication
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+&nbsp
+<a href='Setup-Development-Workstation' style='float:right;'><small>Setup Development Workstation</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 default
 - authorizationUrl: https://login.aliconnect.nl/api/oauth2
 - tokenUrl: https://login.aliconnect.nl/api/token
@@ -69,3 +77,12 @@ aim.login({
 
   - `refresh_token`
   - `state`
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+&nbsp
+<a href='Setup-Development-Workstation' style='float:right;'><small>Setup Development Workstation</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

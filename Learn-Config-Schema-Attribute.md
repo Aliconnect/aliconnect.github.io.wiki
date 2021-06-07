@@ -1,5 +1,13 @@
 # Schema Attribute
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-Config-Schema-Device'><span>←</span> <small>Learn Config Schema Device</small></a>
+&nbsp
+</nav>
+<!-- DOCGEN END -->
+
+
 Toelichting
 
 # Coonfig
@@ -185,3 +193,12 @@ components:
         # //AlarmHighCount:title: High Alarm Count type: number
         # //AlarmHysteresis:title: Hysteresis type: number step: 0.1
 ```
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-Config-Schema-Device'><span>←</span> <small>Learn Config Schema Device</small></a>
+&nbsp
+</nav>
+<!-- DOCGEN END -->
+

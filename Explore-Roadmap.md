@@ -1,5 +1,14 @@
 # Roadmap
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Explore-Copyright-policy'><span>←</span> <small>Explore-Copyright-policy</small></a>
+&nbsp
+<a href='Explore-Changelog' style='float:right;'><small>Explore-Changelog</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 Introductie
 
 ## Security
@@ -301,3 +310,13 @@ setup
 1. Alias api
 1. `\aliconnect\node_modules\@aliconnect\sdk\api`
 1. URL Rewrite installeren, zoeken, add, install, accept
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Explore-Copyright-policy'><span>←</span> <small>Explore-Copyright-policy</small></a>
+&nbsp
+<a href='Explore-Changelog' style='float:right;'><small>Explore-Changelog</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

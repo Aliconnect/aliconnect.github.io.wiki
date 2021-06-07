@@ -1,5 +1,14 @@
 # Regex
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-Open-SSL'><span>←</span> <small>Learn Open SSL</small></a>
+&nbsp
+<a href='Learn-Wiki-Write-document' style='float:right;'><small>Learn Wiki Write document</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 Introductie
 
 # Special Characters
@@ -25,3 +34,13 @@ Introductie
 - `\v`: matches _vertical whitespace_, which includes all characters treated as line breaks in the Unicode standard. It is the same as `[\n\cK\f\r\x85\x{2028}\x{2029}]`
 - `\i`: matches any character that may be the first character of an XML name
 - `\c`: matches any character that may occur after the first character in an XML name.
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-Open-SSL'><span>←</span> <small>Learn Open SSL</small></a>
+&nbsp
+<a href='Learn-Wiki-Write-document' style='float:right;'><small>Learn Wiki Write document</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

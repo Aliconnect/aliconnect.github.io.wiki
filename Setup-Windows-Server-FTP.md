@@ -1,5 +1,14 @@
 # Setup AimNode FTP
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Setup-Windows-Automatic-reboot-and-reload'><span>←</span> <small>Setup Windows Automatic reboot and reload</small></a>
+&nbsp
+<a href='Setup-Windows-Server-IIS' style='float:right;'><small>Setup Windows Server IIS</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 ## Setup Windows FTP gebruiker
 1. `Windows`+`R` Run: `compmgmt.msc`
 1. Folder `Systeemwerkset\Lokale gebruikers en groepen\Gebruikers`
@@ -30,3 +39,13 @@
     1. `Voltooien`
 
 ![Profile](https://aliconnect.nl/api/docs/images/mvankampen.jpg) <br> Max van Kampen <br> CEO, Founder, Alicon, Aliconnect <br> [max.van.kampen@alicon.nl](mailto:max.van.kampen@alicon.nl)
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Setup-Windows-Automatic-reboot-and-reload'><span>←</span> <small>Setup Windows Automatic reboot and reload</small></a>
+&nbsp
+<a href='Setup-Windows-Server-IIS' style='float:right;'><small>Setup Windows Server IIS</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

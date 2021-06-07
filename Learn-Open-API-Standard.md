@@ -1,5 +1,14 @@
 # Open API Standard 3.0
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-OData'><span>←</span> <small>Learn OData</small></a>
+&nbsp
+<a href='Learn-Open-SSL' style='float:right;'><small>Learn Open SSL</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 Introductie
 
 ### Swagger editor example
@@ -248,3 +257,13 @@ json1,emailaddress,address
 
 
 ![Profile](images/mvankampen.jpg) <br> Max van Kampen <br> CEO, Founder, Alicon, Aliconnect <br> [max.van.kampen@alicon.nl](mailto:max.van.kampen@alicon.nl)
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-OData'><span>←</span> <small>Learn OData</small></a>
+&nbsp
+<a href='Learn-Open-SSL' style='float:right;'><small>Learn Open SSL</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

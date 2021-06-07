@@ -1,5 +1,14 @@
 # Form Input Draw
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Develop-Javascript-Cloud-Printer'><span>←</span> <small>Develop Javascript Cloud Printer</small></a>
+&nbsp
+<a href='Develop-Javascript-Notification' style='float:right;'><small>Develop Javascript Notification</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 Introductie
 
 # Basis voor een HTML file `index.html`
@@ -47,3 +56,13 @@ const properties = {
 }
 /** js end **/
 ```
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Develop-Javascript-Cloud-Printer'><span>←</span> <small>Develop Javascript Cloud Printer</small></a>
+&nbsp
+<a href='Develop-Javascript-Notification' style='float:right;'><small>Develop Javascript Notification</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

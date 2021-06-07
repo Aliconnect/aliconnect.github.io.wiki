@@ -1,5 +1,13 @@
 # Login Local
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+&nbsp
+<a href='Develop-Javascript-Cloud-Mailer' style='float:right;'><small>Develop Javascript Cloud Mailer</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 Local login uitleg
 
 ```js
@@ -264,3 +272,12 @@ window.addEventListener('load', async event => {
 /** js start **/
 /** js end **/
 ```
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+&nbsp
+<a href='Develop-Javascript-Cloud-Mailer' style='float:right;'><small>Develop Javascript Cloud Mailer</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

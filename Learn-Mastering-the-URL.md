@@ -1,5 +1,14 @@
 # Basic request
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-JSON-Web-Token-JWT'><span>←</span> <small>Learn-JSON-Web-Token-JWT</small></a>
+&nbsp
+<a href='Learn-OData' style='float:right;'><small>Learn OData</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 url object
 - method:
 - protocol:
@@ -376,3 +385,13 @@ components:
         - [BusinessPhones1,MobilePhones1]
         filter: [Country,State,Township,Locality,Sublocality,PostalCodePrefix,BusinessAddressCity]
 ```
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-JSON-Web-Token-JWT'><span>←</span> <small>Learn-JSON-Web-Token-JWT</small></a>
+&nbsp
+<a href='Learn-OData' style='float:right;'><small>Learn OData</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

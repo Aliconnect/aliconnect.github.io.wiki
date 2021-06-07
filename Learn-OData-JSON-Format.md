@@ -1,5 +1,14 @@
 # OData JSON Format
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-OData-Basics'><span>←</span> <small>Learn OData Basics</small></a>
+&nbsp
+<a href='Learn-OData-Object-ID-Definition' style='float:right;'><small>Learn OData Object ID Definition</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 - a single primitive value
 - a collection of primitive values
 - a single complex type value
@@ -2582,3 +2591,13 @@ This specification raises no security issues.
 This section is provided as a service to the application developers, information providers, and users of OData version 4.0 giving some references to starting points for securing OData services as specified. OData is a REST-full multi-format service that depends on other services and thus inherits both sides of the coin, security enhancements and concerns alike from the latter.
 
 For JSON-relevant security implications please cf. at least the relevant subsections of [RFC8259] as starting point.
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-OData-Basics'><span>←</span> <small>Learn OData Basics</small></a>
+&nbsp
+<a href='Learn-OData-Object-ID-Definition' style='float:right;'><small>Learn OData Object ID Definition</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

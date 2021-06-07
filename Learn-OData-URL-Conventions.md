@@ -1,5 +1,13 @@
 # Introduction
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-OData-Protocol'><span>←</span> <small>Learn OData Protocol</small></a>
+&nbsp
+</nav>
+<!-- DOCGEN END -->
+
+
 Services are encouraged to follow the URL construction conventions defined in this specification when possible as consistency promotes an ecosystem of reusable client components and libraries.
 
 ## Terminology
@@ -1798,3 +1806,12 @@ Example 138: JSON array of strings as parameter alias value – note that [, ], 
 ```
 http://host/service/Products/Model.WithIngredients(Ingredients=@i)?@i=["Carrots","Ginger","Oranges"]
 ```
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-OData-Protocol'><span>←</span> <small>Learn OData Protocol</small></a>
+&nbsp
+</nav>
+<!-- DOCGEN END -->
+

@@ -1,5 +1,14 @@
 # Setup PHP Windows IIS Webserver
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Setup-Windows-Server-FTP'><span>←</span> <small>Setup Windows Server FTP</small></a>
+&nbsp
+<a href='Setup-Windows-Server-SNMP-Service' style='float:right;'><small>Setup Windows Server SNMP Service</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 ### Aanmaken Regels
 1. Panel left
     1. Windows Defender Firewall ...
@@ -156,3 +165,13 @@ error_log=D:\aliconnect\webroot\log\php_errors.log
 upload_tmp_dir=D:\php\temp
 session.save_path=D:\php\session
 ```
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Setup-Windows-Server-FTP'><span>←</span> <small>Setup Windows Server FTP</small></a>
+&nbsp
+<a href='Setup-Windows-Server-SNMP-Service' style='float:right;'><small>Setup Windows Server SNMP Service</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

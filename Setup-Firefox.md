@@ -1,7 +1,26 @@
 # Setup Firefox
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Setup-Development-Workstation'><span>←</span> <small>Setup Development Workstation</small></a>
+&nbsp
+<a href='Setup-Office-PC' style='float:right;'><small>Setup Office PC</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 1. Visit `about:config` on your browser then search for `network.dns.native-is-localhost`
 1. The default value is `false`. Toggle to `true` and you'll be good to go
 1. risky: only localhost pages can be queried.
 
 ![Profile](https://aliconnect.nl/api/docs/images/mvankampen.jpg) <br> Max van Kampen <br> CEO, Founder, Alicon, Aliconnect <br> [max.van.kampen@alicon.nl](mailto:max.van.kampen@alicon.nl)
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Setup-Development-Workstation'><span>←</span> <small>Setup Development Workstation</small></a>
+&nbsp
+<a href='Setup-Office-PC' style='float:right;'><small>Setup Office PC</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

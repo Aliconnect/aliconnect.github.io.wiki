@@ -1,5 +1,14 @@
 # Javascript Cloud Printer
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Develop-Javascript-Cloud-Mailer'><span>←</span> <small>Develop Javascript Cloud Mailer</small></a>
+&nbsp
+<a href='Develop-Javascript-Form-Input-Draw' style='float:right;'><small>Develop Javascript Form Input Draw</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 Introductie
 
 
@@ -59,3 +68,13 @@ Introductie
 </body>
 </html>
 ```
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Develop-Javascript-Cloud-Mailer'><span>←</span> <small>Develop Javascript Cloud Mailer</small></a>
+&nbsp
+<a href='Develop-Javascript-Form-Input-Draw' style='float:right;'><small>Develop Javascript Form Input Draw</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

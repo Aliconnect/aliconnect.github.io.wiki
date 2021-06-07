@@ -1,5 +1,14 @@
 # Develop Javascript Notification
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Develop-Javascript-Form-Input-Draw'><span>←</span> <small>Develop Javascript Form Input Draw</small></a>
+&nbsp
+<a href='Develop-Javascript-PDF-to-TXT' style='float:right;'><small>Develop Javascript PDF to TXT</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 Introductie
 
 ```html
@@ -99,3 +108,13 @@ Introductie
 </body>
 </html>
 ```
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Develop-Javascript-Form-Input-Draw'><span>←</span> <small>Develop Javascript Form Input Draw</small></a>
+&nbsp
+<a href='Develop-Javascript-PDF-to-TXT' style='float:right;'><small>Develop Javascript PDF to TXT</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

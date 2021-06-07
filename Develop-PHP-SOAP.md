@@ -1,5 +1,12 @@
 # Develop PHP SOAP
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+&nbsp
+</nav>
+<!-- DOCGEN END -->
+
+
 Introductie
 
 # Build control application
@@ -42,3 +49,11 @@ die($result);
 //var_dump($aim);
 
 ```
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+&nbsp
+</nav>
+<!-- DOCGEN END -->
+

@@ -1,5 +1,11 @@
 # Get Started
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+&nbsp
+<a href='Learn-Config-Schema' style='float:right;'><small>Learn Config Schema</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
 
 Get Started
 
@@ -103,3 +109,12 @@ ref:
 ref:
   script: https://aliconnect.github.io/alicon/js/client.js
 ```
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+&nbsp
+<a href='Learn-Config-Schema' style='float:right;'><small>Learn Config Schema</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

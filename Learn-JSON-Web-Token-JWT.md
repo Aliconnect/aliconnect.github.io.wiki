@@ -1,5 +1,14 @@
 # JSON Web Token JWT
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-JSON-Javascript-Object-Notation-Schema'><span>←</span> <small>Learn-JSON-Javascript-Object-Notation-Schema</small></a>
+&nbsp
+<a href='Learn-Mastering-the-URL' style='float:right;'><small>Learn-Mastering-the-URL</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
    The "iss" (issuer) claim identifies the principal that issued the
    JWT.  The processing of this claim is generally application specific.
    The "iss" value is a case-sensitive string containing a StringOrURI
@@ -208,3 +217,13 @@ This code is only send to a predifined `redirect_uri`. Does not contain any secr
 
 
 ![Profile](images/mvankampen.jpg) <br> Max van Kampen <br> CEO, Founder, Alicon, Aliconnect <br> [max.van.kampen@alicon.nl](mailto:max.van.kampen@alicon.nl)
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Learn-JSON-Javascript-Object-Notation-Schema'><span>←</span> <small>Learn-JSON-Javascript-Object-Notation-Schema</small></a>
+&nbsp
+<a href='Learn-Mastering-the-URL' style='float:right;'><small>Learn-Mastering-the-URL</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

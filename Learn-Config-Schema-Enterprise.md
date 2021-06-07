@@ -1,5 +1,13 @@
 # Config Schema Enterprise
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+&nbsp
+<a href='Learn-Config-Schema-Site' style='float:right;'><small>Learn Config Schema Site</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 Toelichting
 
 # Configuration
@@ -95,3 +103,12 @@ components:
           format: hidden
           filter: 1
 ```
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+&nbsp
+<a href='Learn-Config-Schema-Site' style='float:right;'><small>Learn Config Schema Site</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

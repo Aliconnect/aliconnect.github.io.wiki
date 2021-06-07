@@ -1,5 +1,14 @@
 # Change Log
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Explore-Roadmap'><span>←</span> <small>Explore-Roadmap</small></a>
+&nbsp
+<a href='Explore-Development-issues' style='float:right;'><small>Explore-Development-issues</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 Introductie
 
 # 2020/08
@@ -241,3 +250,13 @@ Introductie
 1. [x] HTML opbouw nieuwe format met children eigenschap in appendTag
 1. [x] ws bevat from_id
 1. [x] ChildIndex
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+<a href='Explore-Roadmap'><span>←</span> <small>Explore-Roadmap</small></a>
+&nbsp
+<a href='Explore-Development-issues' style='float:right;'><small>Explore-Development-issues</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+

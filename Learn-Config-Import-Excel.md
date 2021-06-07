@@ -1,5 +1,13 @@
 # Create Excel web API import
 
+<!-- DOCGEN START -->
+<nav class='doctop'>
+&nbsp
+<a href='Learn-Config-Rules' style='float:right;'><small>Learn-Config-Rules</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
+
 Introductie
 
 ## Create API call URL
@@ -75,3 +83,12 @@ in
     ...
 ```
 1.
+
+
+<!-- DOCGEN START -->
+<nav class='doctop'>
+&nbsp
+<a href='Learn-Config-Rules' style='float:right;'><small>Learn-Config-Rules</small> <span>→</span></a>
+</nav>
+<!-- DOCGEN END -->
+
