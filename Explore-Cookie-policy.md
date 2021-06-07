@@ -1,7 +1,7 @@
 # Cookiebeleid
 
 <!-- DOCGEN START -->
-<nav class='doctop'>
+<nav class='doctop' style='display:flex;'>
 <a href='Explore-Privacy-policy'><span>←</span> <small>Explore-Privacy-policy</small></a>
 <span></span>
 <a href='Explore-Copyright-policy' style='margin-left:auto;'><small>Explore-Copyright-policy</small> <span>→</span></a>
