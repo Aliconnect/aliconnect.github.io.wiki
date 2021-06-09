@@ -1,5 +1,7 @@
 # Schema EquipmentModule
 
+<!-- START --><nav class='doctop'><a href='Learn-Config-Schema-Unit' class='prev'><span>←</span> <small>Unit</small></a><span> | </span><a href='Learn-Config-Schema-ControlModule' class='next'><small>ControlModule</small> <span>→</span></a></nav><!-- END -->
+
 Toelichting
 
 # Configuration
@@ -73,10 +75,5 @@ components:
           title: Community
 ```
 
-<!-- START -->
-<nav class='doctop'>
-<a href='Learn-Config-Schema-Unit' class='prev'><span>←</span> <small>Learn Config Schema Unit</small></a>
-<span> | </span>
-<a href='Learn-Config-Schema-ControlModule' class='next'><small>Learn Config Schema ControlModule</small> <span>→</span></a>
-</nav>
-<!-- END -->
+<!-- START --><nav class='doctop'><a href='Learn-Config-Schema-Unit' class='prev'><span>←</span> <small>Unit</small></a><span> | </span><a href='Learn-Config-Schema-ControlModule' class='next'><small>ControlModule</small> <span>→</span></a></nav><!-- END -->
+

@@ -1,5 +1,7 @@
 # Schema Control
 
+<!-- START --><nav class='doctop'><a href='Learn-Config-Schema-ControlModule' class='prev'><span>←</span> <small>ControlModule</small></a><span> | </span><a href='Learn-Config-Schema-ControlIO' class='next'><small>ControlIO</small> <span>→</span></a></nav><!-- END -->
+
 Toelichting
 
 # Config
@@ -132,10 +134,5 @@ components:
           type: number
 ```
 
-<!-- START -->
-<nav class='doctop'>
-<a href='Learn-Config-Schema-ControlModule' class='prev'><span>←</span> <small>Learn Config Schema ControlModule</small></a>
-<span> | </span>
-<a href='Learn-Config-Schema-ControlIO' class='next'><small>Learn Config Schema ControlIO</small> <span>→</span></a>
-</nav>
-<!-- END -->
+<!-- START --><nav class='doctop'><a href='Learn-Config-Schema-ControlModule' class='prev'><span>←</span> <small>ControlModule</small></a><span> | </span><a href='Learn-Config-Schema-ControlIO' class='next'><small>ControlIO</small> <span>→</span></a></nav><!-- END -->
+

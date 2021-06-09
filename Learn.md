@@ -1,24 +1,20 @@
 # Learn
 
 <!-- START -->
-## [Markdown](Learn-Markdown)
-
-Markdown uitleg [Lees verder...](Learn-Markdown)
-
-## [YAML Basics](Learn-YAML-Basics)
-
-YAML Basics uitleg [Lees verder...](Learn-YAML-Basics)
 
 ## [Config](Learn-Config)
 
  [Lees verder...](Learn-Config)
 
+## [YAML Basics](Learn-YAML-Basics)
+
+ [Lees verder...](Learn-YAML-Basics)
+
+## [Markdown](Learn-Markdown)
+
+ [Lees verder...](Learn-Markdown)
+
 <!-- END -->
 
-<!-- START -->
-<nav class='doctop'>
-<a href='Explore' class='prev'><span>←</span> <small>Explore</small></a>
-<span> | </span>
-<a href='Develop' class='next'><small>Develop</small> <span>→</span></a>
-</nav>
-<!-- END -->
+<!-- START --><nav class='doctop'><a href='Home-Explore' class='prev'><span>←</span> <small>Explore</small></a><span> | </span><a href='Home-Develop' class='next'><small>Develop</small> <span>→</span></a></nav><!-- END -->
+

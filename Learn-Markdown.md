@@ -1,5 +1,7 @@
 # Markdown
 
+<!-- START --><nav class='doctop'><a href='Learn-YAML-Basics' class='prev'><span>←</span> <small>YAML Basics</small></a></nav><!-- END -->
+
 Markdown uitleg
 
 # Examples
@@ -125,12 +127,12 @@ Note that some features of GitHub Flavored Markdown are only available in the de
 ## Task Lists
 
 ```
-- [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
+- [x] @mentions, #refs, [links](), **formatting**, and <del>tags supported
 - [x] list syntax required (any unordered or ordered list supported)
 - [x] this is a complete item
 - [ ] this is an incomplete item
 ```
-- [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
+- [x] @mentions, #refs, [links](), **formatting**, and <del>tags supported
 - [x] list syntax required (any unordered or ordered list supported)
 - [x] this is a complete item
 - [ ] this is an incomplete item
@@ -181,12 +183,12 @@ function fancyAlert(arg) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
-</head>
+
 <body>
   <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
     <a class="nav-link" href="https://aliconnect.nl" target="_blank">
-  </div>
-</nav>
+  
+
 ```
 
 ## SQL
@@ -388,8 +390,5 @@ string: string
 number: 1
 ```
 
-<!-- START -->
-<nav class='doctop'>
-<a href='Learn-YAML-Basics' class='next'><small>Learn-YAML-Basics</small> <span>→</span></a>
-</nav>
-<!-- END -->
+<!-- START --><nav class='doctop'><a href='Learn-YAML-Basics' class='prev'><span>←</span> <small>YAML Basics</small></a></nav><!-- END -->
+

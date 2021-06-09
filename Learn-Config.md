@@ -1,26 +1,24 @@
 # Config
 
 <!-- START -->
+
 ## [Get Started](Learn-Config-Get-started)
 
-Get Started [Lees verder...](Learn-Config-Get-started)
-
-## [Create Excel web API import](Learn-Config-Import-Excel)
-
-Introductie [Lees verder...](Learn-Config-Import-Excel)
-
-## [YAML Rule Configuration](Learn-Config-Rules)
-
-YAML Rule Configuration [Lees verder...](Learn-Config-Rules)
+ [Lees verder...](Learn-Config-Get-started)
 
 ## [Schema](Learn-Config-Schema)
 
  [Lees verder...](Learn-Config-Schema)
 
+## [Import](Learn-Config-Import)
+
+ [Lees verder...](Learn-Config-Import)
+
+## [Control](Learn-Config-Control)
+
+ [Lees verder...](Learn-Config-Control)
+
 <!-- END -->
 
-<!-- START -->
-<nav class='doctop'>
-<a href='Learn-YAML-Basics' class='prev'><span>←</span> <small>Learn-YAML-Basics</small></a>
-</nav>
-<!-- END -->
+<!-- START --><nav class='doctop'><a href='Learn-YAML-Basics' class='next'><small>YAML Basics</small> <span>→</span></a></nav><!-- END -->
+

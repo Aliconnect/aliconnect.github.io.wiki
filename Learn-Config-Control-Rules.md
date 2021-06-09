@@ -242,11 +242,3 @@ Verkeerslichten:
         },
 
 ```
-
-<!-- START -->
-<nav class='doctop'>
-<a href='Learn-Config-Import-Excel' class='prev'><span>←</span> <small>Learn-Config-Import-Excel</small></a>
-<span> | </span>
-<a href='Learn-Config-Schema' class='next'><small>Learn Config Schema</small> <span>→</span></a>
-</nav>
-<!-- END -->

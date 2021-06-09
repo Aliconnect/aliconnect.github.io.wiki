@@ -21,19 +21,19 @@ paths:
 
 ```php
 class Excel {
-	public function omzet () {
-		die('<!DOCTYPE html><html><body>
+  public function omzet () {
+    die('<!DOCTYPE html><html><body>
     <table>
-    <caption>Omzet gegevens</caption>
+    <caption>Omzet gegevens
     <thead>
-    <tr><td>Waarde</td></tr>
-	  </thead>
-	  <tbody>
-	    <tr><td>'.$waarde.'</td></tr>
-    </tbody>
-    </table></body></html>');
-		die();
-	}
+    <tr><td>Waarde
+    
+    <tbody>
+      <tr><td>'.$waarde.'
+    
+    ');
+    die();
+  }
 }
 ```
 
@@ -75,11 +75,3 @@ in
     ...
 ```
 1.
-
-<!-- START -->
-<nav class='doctop'>
-<a href='Learn-Config-Get-started' class='prev'><span>←</span> <small>Learn-Config-Get-started</small></a>
-<span> | </span>
-<a href='Learn-Config-Rules' class='next'><small>Learn-Config-Rules</small> <span>→</span></a>
-</nav>
-<!-- END -->

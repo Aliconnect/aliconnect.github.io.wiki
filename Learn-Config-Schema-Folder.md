@@ -1,5 +1,7 @@
 # Schema Folder
 
+<!-- START --><nav class='doctop'><a href='Learn-Config-Schema-Item' class='prev'><span>←</span> <small>Item</small></a><span> | </span><a href='Learn-Config-Schema-Contact' class='next'><small>Contact</small> <span>→</span></a></nav><!-- END -->
+
 Toelichting
 
 # Configuration
@@ -12,10 +14,5 @@ components:
       - Item
 ```
 
-<!-- START -->
-<nav class='doctop'>
-<a href='Learn-Config-Schema-Item' class='prev'><span>←</span> <small>Learn Config Schema Item</small></a>
-<span> | </span>
-<a href='Learn-Config-Schema-CRM' class='next'><small>Learn Config Schema CRM</small> <span>→</span></a>
-</nav>
-<!-- END -->
+<!-- START --><nav class='doctop'><a href='Learn-Config-Schema-Item' class='prev'><span>←</span> <small>Item</small></a><span> | </span><a href='Learn-Config-Schema-Contact' class='next'><small>Contact</small> <span>→</span></a></nav><!-- END -->
+

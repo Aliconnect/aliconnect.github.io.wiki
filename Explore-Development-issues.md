@@ -1,5 +1,7 @@
 # TODO
 
+<!-- START --><nav class='doctop'><a href='Explore-Changelog' class='prev'><span>←</span> <small>Changelog</small></a></nav><!-- END -->
+
 Introductie TODO
 
 URL Rewrite api altijd expliciet verwijzen naar index.php, anders onstaat een cors error.
@@ -203,37 +205,34 @@ https://aliconnect.nl/?request_type=docbuild
 
   ```json
   {
-  	"paths": {
+    "paths": {
       "/test(param)/tester(a,b,c)": {
-  			"get": {
-  				"operationId": "/test(param)/tester(a,b,c)",
-  				"parameters": [
-  					{
-  						"in": "path",
-  						"name": "param",
-  						"description": "Maximum number of records",
-  						"schema": {
-  							"type": "object",
-  							"properties": {
-  								"id": { "type": "integer", "format": "int64" },
-  								"name": { "type": "integer", "format": "string" }
-  							}
-  						}
-  					},
-  					{"in": "path", "name": "a", "description": "a", "schema": {"type": "string"}},
-  					{"in": "path", "name": "b", "description": "b", "schema": {"type": "string"}},
-  					{"in": "path", "name": "c", "description": "c", "schema": {"type": "string"}}
-  				],
-  				"responses": {"200": {"description": "successful operation"}},
-  				"security": [{"aliconnect_auth": ["read:web"]}]
-  			}
+        "get": {
+          "operationId": "/test(param)/tester(a,b,c)",
+          "parameters": [
+            {
+              "in": "path",
+              "name": "param",
+              "description": "Maximum number of records",
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "id": { "type": "integer", "format": "int64" },
+                  "name": { "type": "integer", "format": "string" }
+                }
+              }
+            },
+            {"in": "path", "name": "a", "description": "a", "schema": {"type": "string"}},
+            {"in": "path", "name": "b", "description": "b", "schema": {"type": "string"}},
+            {"in": "path", "name": "c", "description": "c", "schema": {"type": "string"}}
+          ],
+          "responses": {"200": {"description": "successful operation"}},
+          "security": [{"aliconnect_auth": ["read:web"]}]
+        }
       }
     }
   }
   ```
 
-<!-- START -->
-<nav class='doctop'>
-<a href='Explore-Changelog' class='prev'><span>←</span> <small>Explore-Changelog</small></a>
-</nav>
-<!-- END -->
+<!-- START --><nav class='doctop'><a href='Explore-Changelog' class='prev'><span>←</span> <small>Changelog</small></a></nav><!-- END -->
+

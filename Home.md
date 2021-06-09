@@ -1,8 +1,13 @@
 # AIM Aliconnect
+<!-- START -->
 
-AIM stands for Automation Integration Manager and is a development of [Alicon](https://alicon.aliconnect.nl) and designed by [Max van Kampen](https://www.linkedin.com/in/maxvankampen/).
+![AIM Aliconnect](img/Home.png)
 
-We supply a cloud service on [aliconnect.nl](https://aliconnect.nl) that contains:
+<!-- END -->
+
+AIM stands for Automation Integration Manager and is a development of [Alicon](//alicon.aliconnect.nl) and designed by [Max van Kampen](https://www.linkedin.com/in/maxvankampen/).
+
+We supply a cloud service on [aliconnect.nl](//aliconnect.nl) that contains:
 1. A data warehouse in the cloud that can preserve a client configurable datamodel. It includes object oriented inheritance for complex breakdown structures.
 1. A data management server with OData REST API and WebSocket service for realtime data access by client web applications and services
 1. Multifactorauthentication for secure and private data storage for accounts and companies
@@ -17,17 +22,13 @@ Our target is to offer this framework to developers over the world to supply a s
 
 > As for today this Framework is **under construction** and is **not for public use**. Our primairy target is to complete the authentication flow and domain registration. First release is te be expected end august 2021.
 
-<!-- START -->
-
-![Aliconnect](img/Home.png)
-
-<!-- END -->
-
 Onze missie is om organisaties _efficiënter_ en _effectiever_ te laten samenwerken en de strategie daarvoor is te zorgen voor de _hoogste kwaliteit_ van informatie binnen een organisatie. De absolute waarheid, overal en op ieder moment.
+
 <!-- START -->
+
 ## [Explore](Explore)
 
-Uitleg over explore [Lees verder...](Explore)
+ [Lees verder...](Explore)
 
 ## [Learn](Learn)
 
@@ -35,6 +36,6 @@ Uitleg over explore [Lees verder...](Explore)
 
 ## [Develop](Develop)
 
-Informatie voor ontwikkelaars vindt je in de [AIM Software Development Kit](//aliconnect.nl/sdk/wiki) [Lees verder...](Develop)
+ [Lees verder...](Develop)
 
 <!-- END -->

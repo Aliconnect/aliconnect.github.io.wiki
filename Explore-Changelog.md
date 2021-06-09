@@ -1,5 +1,7 @@
 # Change Log
 
+<!-- START --><nav class='doctop'><a href='Explore-Roadmap' class='prev'><span>←</span> <small>Roadmap</small></a><span> | </span><a href='Explore-Development-issues' class='next'><small>Development issues</small> <span>→</span></a></nav><!-- END -->
+
 Introductie
 
 # 2020/08
@@ -240,10 +242,5 @@ Introductie
 1. [x] ws bevat from_id
 1. [x] ChildIndex
 
-<!-- START -->
-<nav class='doctop'>
-<a href='Explore-Roadmap' class='prev'><span>←</span> <small>Explore-Roadmap</small></a>
-<span> | </span>
-<a href='Explore-Development-issues' class='next'><small>Explore-Development-issues</small> <span>→</span></a>
-</nav>
-<!-- END -->
+<!-- START --><nav class='doctop'><a href='Explore-Roadmap' class='prev'><span>←</span> <small>Roadmap</small></a><span> | </span><a href='Explore-Development-issues' class='next'><small>Development issues</small> <span>→</span></a></nav><!-- END -->
+

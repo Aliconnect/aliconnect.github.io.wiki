@@ -1,5 +1,7 @@
 # Config Schema Enterprise
 
+<!-- START --><nav class='doctop'><a href='Learn-Config-Schema-Company' class='prev'><span>←</span> <small>Company</small></a><span> | </span><a href='Learn-Config-Schema-Site' class='next'><small>Site</small> <span>→</span></a></nav><!-- END -->
+
 Toelichting
 
 # Configuration
@@ -96,8 +98,5 @@ components:
           filter: 1
 ```
 
-<!-- START -->
-<nav class='doctop'>
-<a href='Learn-Config-Schema-Site' class='next'><small>Learn Config Schema Site</small> <span>→</span></a>
-</nav>
-<!-- END -->
+<!-- START --><nav class='doctop'><a href='Learn-Config-Schema-Company' class='prev'><span>←</span> <small>Company</small></a><span> | </span><a href='Learn-Config-Schema-Site' class='next'><small>Site</small> <span>→</span></a></nav><!-- END -->
+
