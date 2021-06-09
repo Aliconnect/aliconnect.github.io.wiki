@@ -78,6 +78,8 @@ in
 
 <!-- START -->
 <nav class='doctop'>
+<a href='Learn-Config-Get-started' class='prev'><span>←</span> <small>Learn-Config-Get-started</small></a>
+<span> | </span>
 <a href='Learn-Config-Rules' class='next'><small>Learn-Config-Rules</small> <span>→</span></a>
 </nav>
 <!-- END -->

@@ -105,6 +105,6 @@ ref:
 
 <!-- START -->
 <nav class='doctop'>
-<a href='Learn-Config-Schema' class='next'><small>Learn Config Schema</small> <span>→</span></a>
+<a href='Learn-Config-Import-Excel' class='next'><small>Learn-Config-Import-Excel</small> <span>→</span></a>
 </nav>
 <!-- END -->

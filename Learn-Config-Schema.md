@@ -25,6 +25,6 @@ Toelichting [Lees verder...](Learn-Config-Schema-Folder)
 
 <!-- START -->
 <nav class='doctop'>
-<a href='Learn-Config-Get-started' class='prev'><span>←</span> <small>Learn-Config-Get-started</small></a>
+<a href='Learn-Config-Rules' class='prev'><span>←</span> <small>Learn-Config-Rules</small></a>
 </nav>
 <!-- END -->
