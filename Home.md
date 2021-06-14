@@ -12,6 +12,23 @@
 - [Setup Windows Server IIS](//github.com/aliconnect/sdk/wiki/Setup-Windows-Server-IIS)
 - [Setup Windows Server SQL](//github.com/aliconnect/sdk/wiki/Setup-Windows-Server-SQL)
 
+## Referenties
+
+- [Alicon](/alicon-nl/alicon-nl.github.io/wiki)
+- [SDK](/aliconnect/sdk/blob/main/README.md)
+- [SDK](/aliconnect/sdk)
+- [SDK](/aliconnect/sdk/tree/main)
+
+- [qnode](/aliconnect/qnode/wiki)
+- [qnode setup pc](/aliconnect/qnode/wiki/Learn-Setup-Panel-PC)
+
+- [Schiphol](/schiphol-nl/station)
+- [Schiphol](/schiphol-nl/station/tree/main/)
+
+
+
+
+
 AIM stands for Automation Integration Manager and is a development of [Alicon](//alicon.aliconnect.nl) and designed by [Max van Kampen](https://www.linkedin.com/in/maxvankampen/).
 
 We supply a cloud service on [aliconnect.nl](//aliconnect.nl) that contains:
