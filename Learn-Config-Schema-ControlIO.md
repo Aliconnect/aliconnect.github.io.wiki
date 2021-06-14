@@ -1,7 +1,5 @@
 # Schema ControlIO
 
-<!-- START --><nav class='doctop'><a href='Learn-Config-Schema-Control' class='prev'><span>←</span> <small>Control</small></a><span> | </span><a href='Learn-Config-Schema-Device' class='next'><small>Device</small> <span>→</span></a></nav><!-- END -->
-
 Toelichting
 
 # Configuration
@@ -13,6 +11,3 @@ components:
       allOf:
         - Control
 ```
-
-<!-- START --><nav class='doctop'><a href='Learn-Config-Schema-Control' class='prev'><span>←</span> <small>Control</small></a><span> | </span><a href='Learn-Config-Schema-Device' class='next'><small>Device</small> <span>→</span></a></nav><!-- END -->
-

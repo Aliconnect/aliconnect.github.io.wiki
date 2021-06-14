@@ -1,7 +1,5 @@
 # Schema Control
 
-<!-- START --><nav class='doctop'><a href='Learn-Config-Schema-ControlModule' class='prev'><span>←</span> <small>ControlModule</small></a><span> | </span><a href='Learn-Config-Schema-ControlIO' class='next'><small>ControlIO</small> <span>→</span></a></nav><!-- END -->
-
 Toelichting
 
 # Config
@@ -133,6 +131,3 @@ components:
           title: Max Engineering Value
           type: number
 ```
-
-<!-- START --><nav class='doctop'><a href='Learn-Config-Schema-ControlModule' class='prev'><span>←</span> <small>ControlModule</small></a><span> | </span><a href='Learn-Config-Schema-ControlIO' class='next'><small>ControlIO</small> <span>→</span></a></nav><!-- END -->
-

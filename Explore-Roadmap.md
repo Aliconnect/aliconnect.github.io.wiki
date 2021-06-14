@@ -1,7 +1,5 @@
 # Roadmap
 
-<!-- START --><nav class='doctop'><a href='Explore-Legal' class='prev'><span>←</span> <small>Legal</small></a><span> | </span><a href='Explore-Changelog' class='next'><small>Changelog</small> <span>→</span></a></nav><!-- END -->
-
 Introductie
 
 ## Security
@@ -296,6 +294,3 @@ setup
 1. Alias api
 1. `\aliconnect\node_modules\@aliconnect\sdk\api`
 1. URL Rewrite installeren, zoeken, add, install, accept
-
-<!-- START --><nav class='doctop'><a href='Explore-Legal' class='prev'><span>←</span> <small>Legal</small></a><span> | </span><a href='Explore-Changelog' class='next'><small>Changelog</small> <span>→</span></a></nav><!-- END -->
-

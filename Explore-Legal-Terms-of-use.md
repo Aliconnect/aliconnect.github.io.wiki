@@ -1,7 +1,5 @@
 # Gebruikersvoorwaarden
 
-<!-- START --><nav class='doctop'><a href='Explore-Legal-Privacy-policy' class='next'><small>Privacy policy</small> <span>→</span></a></nav><!-- END -->
-
 Wanneer u onze Services gebruikt, stemt u in met al deze voorwaarden. Op uw gebruik van onze Services zijn ook ons Cookiebeleid en ons Privacybeleid van toepassing. Hierin wordt beschreven hoe we uw persoonlijke gegevens verzamelen, gebruiken, delen en opslaan.
 
 Indien u op Nu lid worden, Lid worden van Aliconnect, Inschrijven of een soortgelijke link klikt of zich registreert voor, zich toegang verschaft tot of gebruikmaakt van onze services (zie onderstaande beschrijving), stemt u ermee in dat u een juridisch bindend contract aangaat met Aliconnect (zelfs indien u onze Services namens een bedrijf gebruikt). Wanneer u niet instemt met dit contact (‘Contract’ of ‘Gebruikersovereenkomst’), dient u niet op Nu lid worden (of een soortgelijke link) te klikken en dient u zich geen toegang te verschaffen tot de Services of deze anderszins te gebruiken. Als u dit contract wilt beëindigen, kunt u dit op elk gewenst moment doen door uw account te sluiten en onze Services niet langer te openen of te gebruiken.
@@ -289,6 +287,3 @@ We respecteren de intellectuele eigendomsrechten van anderen. We vereisen dat do
 Onze contactgegevens. Ons Helpcentrum bevat ook informatie over onze Services.
 
 Indien u algemene vragen hebt, kunt u online contact met ons opnemen. Voor juridische kennisgevingen of betekening van dagvaardigingen kunt u schrijven naar deze adressen.
-
-<!-- START --><nav class='doctop'><a href='Explore-Legal-Privacy-policy' class='next'><small>Privacy policy</small> <span>→</span></a></nav><!-- END -->
-

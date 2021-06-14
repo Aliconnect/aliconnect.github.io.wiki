@@ -1,7 +1,5 @@
 # Klachten met betrekking tot content die op de Aliconnect-website is geplaatst
 
-<!-- START --><nav class='doctop'><a href='Explore-Legal-Cookie-policy' class='prev'><span>←</span> <small>Cookie policy</small></a></nav><!-- END -->
-
 een verklaring waarin u vermeldt dat u er te goeder trouw van bent overtuigd dat het betwiste gebruik niet geoorloofd is door de eigenaar van het auteursrecht, de agent, of de wet; en
 
 een verklaring, opgesteld op straffe van meineed, dat de informatie in uw kennisgeving correct en accuraat is en dat u de eigenaar bent van het auteursrecht, of bevoegd bent te handelen namens de eigenaar van het auteursrecht.
@@ -37,6 +35,3 @@ Handelsmerkbeleid van Aliconnect
 Beleid inzake misleidende profielen van Aliconnect
 
 Opmerking inzake content van Associated Press op Aliconnect: tekst, foto’s, afbeeldingen, audio en/of videomateriaal van Associated Press mag niet worden gepubliceerd, uitgezonden, herschreven voor uitzending of publicatie, of rechtstreeks of indirect opnieuw worden gedistribueerd via enig medium. Noch deze AP-materialen noch enig deel hiervan mogen worden opgeslagen op een computer, behalve voor persoonlijk, niet-commercieel gebruik. Gebruikers mogen substantiële delen van de AP-materialen op deze website niet downloaden of reproduceren. AP zal niet aansprakelijk worden gesteld voor vertragingen, onnauwkeurigheden, fouten of omissies met betrekking tot content of de verzending of bezorging hiervan, of schade die hieruit volgt.
-
-<!-- START --><nav class='doctop'><a href='Explore-Legal-Cookie-policy' class='prev'><span>←</span> <small>Cookie policy</small></a></nav><!-- END -->
-

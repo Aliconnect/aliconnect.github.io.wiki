@@ -1,7 +1,5 @@
 # Schema Attribute
 
-<!-- START --><nav class='doctop'><a href='Learn-Config-Schema-Device' class='prev'><span>←</span> <small>Device</small></a></nav><!-- END -->
-
 Toelichting
 
 # Coonfig
@@ -187,6 +185,3 @@ components:
         # //AlarmHighCount:title: High Alarm Count type: number
         # //AlarmHysteresis:title: Hysteresis type: number step: 0.1
 ```
-
-<!-- START --><nav class='doctop'><a href='Learn-Config-Schema-Device' class='prev'><span>←</span> <small>Device</small></a></nav><!-- END -->
-

@@ -1,9 +1,16 @@
 # AIM Aliconnect
-<!-- START -->
 
-![AIM Aliconnect](img/Home.png)
-
-<!-- END -->
+- [`//github.com/aliconnect/aliconnect.github.io/wiki`](//github.com/aliconnect/aliconnect.github.io/wiki)
+- [`//aliconnect.github.io/sdk`](//aliconnect.github.io/sdk) Github page
+- [`//aliconnect.github.io/sdk/samples/doc`](//aliconnect.github.io/sdk/samples/doc)
+- [`//github.com/aliconnect/sdk`](//github.com/aliconnect/sdk) Bij geen Github page
+- [`//github.com/aliconnect/sdk/wiki`](//github.com/aliconnect/sdk/wiki)
+- [`//github.com/aliconnect/sdk/wiki/Wiki-Hyperlinks`](//github.com/aliconnect/sdk/wiki/Wiki-Hyperlinks)
+- [`https://schiphol-nl.github.io`](https://schiphol-nl.github.io)
+- [`//github.com/schiphol-nl/schiphol-nl.github.io/wiki`](//github.com/schiphol-nl/schiphol-nl.github.io/wiki)
+- [`//github.com/schiphol-nl/station`](//github.com/schiphol-nl/station)
+- [Setup Windows Server IIS](//github.com/aliconnect/sdk/wiki/Setup-Windows-Server-IIS)
+- [Setup Windows Server SQL](//github.com/aliconnect/sdk/wiki/Setup-Windows-Server-SQL)
 
 AIM stands for Automation Integration Manager and is a development of [Alicon](//alicon.aliconnect.nl) and designed by [Max van Kampen](https://www.linkedin.com/in/maxvankampen/).
 
@@ -23,19 +30,3 @@ Our target is to offer this framework to developers over the world to supply a s
 > As for today this Framework is **under construction** and is **not for public use**. Our primairy target is to complete the authentication flow and domain registration. First release is te be expected end august 2021.
 
 Onze missie is om organisaties _efficiënter_ en _effectiever_ te laten samenwerken en de strategie daarvoor is te zorgen voor de _hoogste kwaliteit_ van informatie binnen een organisatie. De absolute waarheid, overal en op ieder moment.
-
-<!-- START -->
-
-## [Explore](Explore)
-
- [Lees verder...](Explore)
-
-## [Learn](Learn)
-
- [Lees verder...](Learn)
-
-## [Develop](Develop)
-
- [Lees verder...](Develop)
-
-<!-- END -->

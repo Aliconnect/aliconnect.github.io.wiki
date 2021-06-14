@@ -1,7 +1,5 @@
 # Schema Item
 
-<!-- START --><nav class='doctop'><a href='Learn-Config-Schema-Folder' class='next'><small>Folder</small> <span>→</span></a></nav><!-- END -->
-
 Toelichting
 
 # Configuration
@@ -90,6 +88,3 @@ components:
         ID:
           readOnly: true
 ```
-
-<!-- START --><nav class='doctop'><a href='Learn-Config-Schema-Folder' class='next'><small>Folder</small> <span>→</span></a></nav><!-- END -->
-

@@ -1,7 +1,5 @@
 # TODO
 
-<!-- START --><nav class='doctop'><a href='Explore-Changelog' class='prev'><span>←</span> <small>Changelog</small></a></nav><!-- END -->
-
 Introductie TODO
 
 URL Rewrite api altijd expliciet verwijzen naar index.php, anders onstaat een cors error.
@@ -233,6 +231,3 @@ https://aliconnect.nl/?request_type=docbuild
     }
   }
   ```
-
-<!-- START --><nav class='doctop'><a href='Explore-Changelog' class='prev'><span>←</span> <small>Changelog</small></a></nav><!-- END -->
-

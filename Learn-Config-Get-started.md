@@ -1,7 +1,5 @@
 # Get Started
 
-<!-- START --><nav class='doctop'><a href='Learn-Config-Schema' class='next'><small>Schema</small> <span>→</span></a></nav><!-- END -->
-
 Get Started
 
 # Info
@@ -104,6 +102,3 @@ ref:
 ref:
   script: https://aliconnect.github.io/alicon/js/client.js
 ```
-
-<!-- START --><nav class='doctop'><a href='Learn-Config-Schema' class='next'><small>Schema</small> <span>→</span></a></nav><!-- END -->
-

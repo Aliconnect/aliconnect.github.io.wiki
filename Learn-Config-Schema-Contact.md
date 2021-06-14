@@ -1,7 +1,5 @@
 # Schema Contact
 
-<!-- START --><nav class='doctop'><a href='Learn-Config-Schema-Folder' class='prev'><span>←</span> <small>Folder</small></a><span> | </span><a href='Learn-Config-Schema-Company' class='next'><small>Company</small> <span>→</span></a></nav><!-- END -->
-
 Introductie
 
 # Derived from Item
@@ -219,6 +217,3 @@ components:
           type: array
 ```
 ArrayArrayArrayArrayArrayArray
-
-<!-- START --><nav class='doctop'><a href='Learn-Config-Schema-Folder' class='prev'><span>←</span> <small>Folder</small></a><span> | </span><a href='Learn-Config-Schema-Company' class='next'><small>Company</small> <span>→</span></a></nav><!-- END -->
-

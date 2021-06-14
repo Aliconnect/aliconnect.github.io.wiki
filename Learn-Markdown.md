@@ -1,7 +1,5 @@
 # Markdown
 
-<!-- START --><nav class='doctop'><a href='Learn-YAML-Basics' class='prev'><span>←</span> <small>YAML Basics</small></a></nav><!-- END -->
-
 Markdown uitleg
 
 # Examples
@@ -389,6 +387,3 @@ AIM::object->attribute = "string"; // Object definitions
 string: string
 number: 1
 ```
-
-<!-- START --><nav class='doctop'><a href='Learn-YAML-Basics' class='prev'><span>←</span> <small>YAML Basics</small></a></nav><!-- END -->
-

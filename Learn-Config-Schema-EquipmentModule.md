@@ -1,7 +1,5 @@
 # Schema EquipmentModule
 
-<!-- START --><nav class='doctop'><a href='Learn-Config-Schema-Unit' class='prev'><span>←</span> <small>Unit</small></a><span> | </span><a href='Learn-Config-Schema-ControlModule' class='next'><small>ControlModule</small> <span>→</span></a></nav><!-- END -->
-
 Toelichting
 
 # Configuration
@@ -74,6 +72,3 @@ components:
           legend: SNMP
           title: Community
 ```
-
-<!-- START --><nav class='doctop'><a href='Learn-Config-Schema-Unit' class='prev'><span>←</span> <small>Unit</small></a><span> | </span><a href='Learn-Config-Schema-ControlModule' class='next'><small>ControlModule</small> <span>→</span></a></nav><!-- END -->
-
