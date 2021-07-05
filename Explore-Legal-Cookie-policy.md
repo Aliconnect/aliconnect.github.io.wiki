@@ -62,13 +62,7 @@ Meer informatie over plug-ins vindt u in ons Privacybeleid.
 
 ## Reclame
 
-Met cookies en soortgelijke technologieën kunnen we u effectiever relevante advertenties tonen, zowel op als buiten de Services, en de prestaties van deze advertenties meten. We gebruiken deze technologieën om te bepalen of content aan u is getoond en of iemand die een advertentie heeft gezien, later is teruggekomen en een actie heeft uitgevoerd (zoals het downloaden van een witboek of het doen van een aankoop) op een andere website. Ook onze partners of dienstverleners kunnen deze technologieën gebruiken om te bepalen of we een advertentie of een bijdrage hebben laten zien en wat de resultaten hiervan waren of om ons informatie te verschaffen over hoe u omgaat met advertenties.
-
-We kunnen ook samenwerken met onze klanten en partners om u een advertentie op of buiten Aliconnect te tonen, bijvoorbeeld nadat u een bezoek aan een website of toepassing van een klant of partner hebt gebracht. Via deze technologieën kunnen we samengevoegde gegevens verstrekken aan klanten en partners.
-
-Meer informatie over het gebruik van cookies en soortgelijke technologieën voor advertentiedoeleinden vindt u in artikel 2.4 van het Privacybeleid.
-
-Raadpleeg artikel 1.4 van het Privacybeleid voor meer informatie.
+Wij tonen geen reclame
 
 ## Prestaties, statistieken en onderzoek
 
@@ -78,7 +72,7 @@ Wij of onze dienstverleners gebruiken deze technologieën om producten, functies
 
 We gebruiken deze technologieën ook om samengevoegde gegevens te bieden aan onze klanten en partners als onderdeel van onze Services.
 
-Als u Aliconnect-lid bent maar in een browser bent afgemeld bij uw account, kan Aliconnect uw interactie met onze services in die browser nog gedurende 30 dagen volgen om gebruiksstatistieken voor onze services te genereren. Deze statistieken kunnen we in samengevoegde vorm doorgeven aan onze adverterende klanten.
+Als u Aliconnect-lid bent maar in een browser bent afgemeld bij uw account, kan Aliconnect uw interactie met onze services in die browser nog gedurende 30 dagen volgen om gebruiksstatistieken voor onze services te genereren.
 
 # Welke derden gebruiken deze technologieën in verband met onze Services?
 
@@ -94,8 +88,6 @@ U kunt zelf kiezen hoe Aliconnect cookies en soortgelijke technologieën mag geb
 
 ## Uitschrijven voor gerichte marketing
 
-Zoals is beschreven in artikel 2.4 van het Privacybeleid, kunt u zelf bepalen welke gepersonaliseerde advertenties u ziet.
-
 Aliconnect-leden kunnen hun instellingen hier aanpassen.
 
 Besturingselementen voor Bezoekers vindt u hier.
@@ -109,15 +101,3 @@ In de meeste browsers kunt u cookies regelen via de instellingen, waarin u uw to
 # Wat is Do Not Track (DNT)?
 
 DNT is een concept dat door toezichthouders, met name de Amerikaanse Federal Trade Commission (FTC), voor de internetbranche is gepromoot voor het ontwikkelen en implementeren van een mechanisme waarmee internetgebruikers via hun browserinstellingen kunnen bepalen of hun onlineactiviteiten op websites mogen worden gevolgd. Daarom reageert Aliconnect in het algemeen niet op Do Not Track-signalen.
-
-# Andere nuttige hulpbronnen
-
-We houden ons aan de zelfregulerende principes voor op interesse gebaseerde reclame en nemen deel aan initiatieven in de branche die het mogelijk maken voor Leden om zich hiervoor af te melden. Hiermee wordt u niet uitgeschreven voor de ontvangst van alle advertenties. U blijft andere advertenties ontvangen van adverteerders die niet zijn opgenomen in deze zelfregulerende tools. Daarnaast kunt u advertenties ontvangen die niet voor u zijn gepersonaliseerd.
-
-Klik op de volgende links als u meer wilt weten over het gebruik van cookies door adverteerders:
-
-- Internet Advertising Bureau (VS)
-
-- European Interactive Digital Advertising Alliance (EU)
-
-- Internet Advertising Bureau (EU)

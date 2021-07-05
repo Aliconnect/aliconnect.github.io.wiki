@@ -1,3 +1,0 @@
-# Authenticatie
-
-Authenticatie
